@@ -1,25 +1,26 @@
 {
  "archiveRepo": "https://github.com/Markus-web/lobbaan-archive",
  "changes": {
+  "added": 3,
   "edited": 1
  },
- "date": "2026-11-30",
- "generatedAt": "2026-11-30T01:45:15.436Z",
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T01:45:16.084Z",
  "sources": [
   {
-   "bytes": 1368273,
-   "fetchedAt": "2026-11-30T01:45:15.436Z",
+   "bytes": 1370377,
+   "fetchedAt": "2026-12-01T01:45:16.084Z",
    "httpStatus": 200,
    "ok": true,
-   "records": 1389,
-   "sha256": "13d5253485140780a0a55f967be08405a141ec305c7a9532c17b8ec965615a38",
-   "snapshotKey": "snapshots/2026-11-27/register-notification.json.gz",
+   "records": 1392,
+   "sha256": "5b0566651464c67a21888bd256d7843f492639595461dea34944fba28167b87c",
+   "snapshotKey": "snapshots/2026-12-01/register-notification.json.gz",
    "source": "register-notification",
    "url": "https://public.api.avoimuusrekisteri.fi/open-data-register-notification"
   },
   {
    "bytes": 36722472,
-   "fetchedAt": "2026-11-30T01:45:23.302Z",
+   "fetchedAt": "2026-12-01T01:45:25.121Z",
    "httpStatus": 200,
    "note": "Bulk endpoint failed (HTTP 500); assembled from 6 per-term endpoints.",
    "ok": true,
@@ -31,7 +32,7 @@
   },
   {
    "bytes": 60008,
-   "fetchedAt": "2026-11-30T01:46:14.642Z",
+   "fetchedAt": "2026-12-01T01:46:23.775Z",
    "httpStatus": 200,
    "ok": true,
    "records": 82,
@@ -42,7 +43,7 @@
   },
   {
    "bytes": 2,
-   "fetchedAt": "2026-11-30T01:46:14.774Z",
+   "fetchedAt": "2026-12-01T01:46:23.972Z",
    "httpStatus": 200,
    "note": "Implausibly few records; removals not inferred.",
    "ok": true,
@@ -55,7 +56,7 @@
   },
   {
    "bytes": 1744,
-   "fetchedAt": "2026-11-30T01:46:14.798Z",
+   "fetchedAt": "2026-12-01T01:46:23.995Z",
    "httpStatus": 200,
    "ok": true,
    "records": 6,
@@ -66,7 +67,7 @@
   },
   {
    "bytes": 2962683,
-   "fetchedAt": "2026-11-30T01:46:14.856Z",
+   "fetchedAt": "2026-12-01T01:46:24.051Z",
    "httpStatus": 200,
    "ok": true,
    "records": 4551,
@@ -77,7 +78,7 @@
   },
   {
    "error": "fetch failed",
-   "fetchedAt": "2026-11-30T01:46:16.070Z",
+   "fetchedAt": "2026-12-01T01:46:25.233Z",
    "ok": false,
    "partial": true,
    "records": 0,
@@ -85,19 +86,19 @@
    "url": "https://www.kansalaisaloite.fi/api/v1/initiatives"
   },
   {
-   "bytes": 703920,
-   "fetchedAt": "2026-11-30T01:46:22.151Z",
+   "bytes": 702398,
+   "fetchedAt": "2026-12-01T01:46:31.347Z",
    "httpStatus": 200,
-   "note": "Finnish head offices from the export of 2026-11-29T21:00:00.078+00:00 (18112 organisations, 119073533 bytes, SHA-256 c7adfbdcbc9fcc58d37e9b5d8fcb8477548cae43ba43ee49594231ab5b69c3c2).",
+   "note": "Finnish head offices from the export of 2026-11-30T21:00:00.021+00:00 (18148 organisations, 119327462 bytes, SHA-256 1738458cc1149425040a8adbb816ee3bd26a83d2edaa25cd1b0aecc5c6fe5728).",
    "ok": true,
-   "records": 400,
-   "sha256": "c531701a0f23125472a619dbed0008131c45fd453289a24061b2a043e345f4c1",
-   "snapshotKey": "snapshots/2026-11-30/eu-register.json.gz",
+   "records": 399,
+   "sha256": "5fb5216d84c015d2437095c45ff73f894dd0f0402e87a7e51e618b5940191c37",
+   "snapshotKey": "snapshots/2026-12-01/eu-register.json.gz",
    "source": "eu-register",
    "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest"
   },
   {
-   "fetchedAt": "2026-11-30T01:47:26.946Z",
+   "fetchedAt": "2026-12-01T01:46:42.506Z",
    "note": "Feeds not reached: iltalehti (fetch failed).",
    "ok": true,
    "partial": true,
@@ -106,11 +107,11 @@
    "url": "https://www.vtv.fi/feed/ https://www.hs.fi/rss/politiikka.xml https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_UUTISET https://www.iltalehti.fi/rss/uutiset.xml https://www.verkkouutiset.fi/feed/"
   },
   {
-   "fetchedAt": "2026-11-30T01:53:46.390Z",
-   "note": "Rotating refresh: 700 of 1379 business IDs, 41 failed (network: 41); stopped after 41 failures in a row.",
+   "fetchedAt": "2026-12-01T01:54:02.281Z",
+   "note": "Rotating refresh: 700 of 1382 business IDs, 47 failed (network: 47); stopped after 47 failures in a row.",
    "ok": true,
    "partial": true,
-   "records": 5,
+   "records": 8,
    "source": "prh-ytj",
    "url": "https://avoindata.prh.fi/opendata-ytj-api/v3"
   }
