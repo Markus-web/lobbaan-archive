@@ -2289,6 +2289,241 @@
     },
     "firstSeen": "2026-11-08",
     "hash": "b0cca9b86e3881d4ed171ea856e199c9f0e9fd45676f9edb315a8cb300c068f0",
+    "observedVia": "live",
+    "until": "2026-12-01"
+   },
+   {
+    "changedFields": [
+     "companyForms",
+     "companySituations",
+     "endDate",
+     "euId",
+     "lastModified",
+     "names",
+     "registeredEntries",
+     "tradeRegisterStatus"
+    ],
+    "data": {
+     "addresses": [
+      {
+       "buildingNumber": "5",
+       "postCode": "20750",
+       "postOffices": [
+        {
+         "city": "TURKU",
+         "languageCode": "1",
+         "municipalityCode": "853"
+        },
+        {
+         "city": "ÅBO",
+         "languageCode": "2",
+         "municipalityCode": "853"
+        }
+       ],
+       "registrationDate": "2010-04-01",
+       "source": "0",
+       "street": "Teijonkatu",
+       "type": 2
+      }
+     ],
+     "businessId": "1026918-5",
+     "companyForms": [
+      {
+       "descriptions": [
+        {
+         "description": "Aktiebolag",
+         "languageCode": "2"
+        },
+        {
+         "description": "Limited company",
+         "languageCode": "3"
+        },
+        {
+         "description": "Osakeyhtiö",
+         "languageCode": "1"
+        }
+       ],
+       "endDate": "2026-11-23",
+       "registrationDate": "1996-03-08",
+       "source": "1",
+       "type": "16",
+       "version": 1
+      }
+     ],
+     "companySituations": [],
+     "endDate": "2026-11-23",
+     "lastModified": "2026-11-25T00:17:17",
+     "mainBusinessLine": {
+      "descriptions": [
+       {
+        "description": "Muu muualla luokittelematon monenlaisten tuotteiden valmistus",
+        "languageCode": "1"
+       },
+       {
+        "description": "Other miscellaneous manufacturing n.e.c.",
+        "languageCode": "3"
+       },
+       {
+        "description": "Övrig tillverkning av diverse produkter som inte klassificerats på annat håll",
+        "languageCode": "2"
+       }
+      ],
+      "registrationDate": "2026-01-01",
+      "source": "2",
+      "type": "32999",
+      "typeCodeSet": "TOIMI4"
+     },
+     "names": [
+      {
+       "endDate": "2026-11-23",
+       "name": "Sabloni Oy",
+       "registrationDate": "1996-03-08",
+       "source": "1",
+       "type": "1",
+       "version": 1
+      },
+      {
+       "endDate": "2026-11-23",
+       "name": "NoVett",
+       "registrationDate": "2002-07-08",
+       "source": "1",
+       "type": "3",
+       "version": 1
+      }
+     ],
+     "registeredEntries": [
+      {
+       "authority": "2",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "endDate": "2026-11-22",
+       "register": "1",
+       "registrationDate": "1996-03-08",
+       "type": "1"
+      },
+      {
+       "authority": "2",
+       "descriptions": [
+        {
+         "description": "Ceased",
+         "languageCode": "3"
+        },
+        {
+         "description": "Lakannut",
+         "languageCode": "1"
+        },
+        {
+         "description": "Upphört",
+         "languageCode": "2"
+        }
+       ],
+       "register": "1",
+       "registrationDate": "2026-11-23",
+       "type": "4"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "endDate": "2026-10-20",
+       "register": "4",
+       "registrationDate": "1995-11-13",
+       "type": "1"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "endDate": "2006-12-31",
+       "register": "5",
+       "registrationDate": "1995-10-02",
+       "type": "55"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Liiketoiminnasta arvonlisäverovelvollinen",
+         "languageCode": "1"
+        },
+        {
+         "description": "Momsskyldig för rörelseverksamhet",
+         "languageCode": "2"
+        },
+        {
+         "description": "VAT-liable for business activity",
+         "languageCode": "3"
+        }
+       ],
+       "endDate": "2006-12-31",
+       "register": "6",
+       "registrationDate": "1995-09-01",
+       "type": "80"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "endDate": "2006-12-31",
+       "register": "7",
+       "registrationDate": "1995-11-01",
+       "type": "41"
+      }
+     ],
+     "registrationDate": "1996-03-08",
+     "status": "2",
+     "tradeRegisterStatus": "4"
+    },
+    "firstSeen": "2026-12-01",
+    "hash": "27728b33027d38b724ee91b1ca6bcee841eca7c4f33d4e7f461faf1b76a4f80e",
     "observedVia": "live"
    }
   ]
