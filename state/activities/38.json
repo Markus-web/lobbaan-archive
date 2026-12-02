@@ -6813,6 +6813,80 @@
    }
   ]
  },
+ "KAR-26-8564-T": {
+  "key": "KAR-26-8564-T",
+  "versions": [
+   {
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2026-07-02",
+     "companyId": "2570590-4",
+     "companyName": "Karnac Oy",
+     "companyType": "company_id",
+     "createdAt": "2026-12-02",
+     "diaryNumber": "KAR-26-8564-T",
+     "id": 8564,
+     "isEdited": true,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Muualla luokittelemattomat rahoituspalvelut (pl. vakuutus- ja eläkevakuutustoiminta)",
+     "otherCompanyId": null,
+     "previousYearFinancials": {
+      "activityNotificationId": 8564,
+      "createdAt": "2026-12-02",
+      "id": 761,
+      "lobbying": {
+       "employeeTotal": null,
+       "externalLobbyingGuidanceCosts": null,
+       "manYears": "",
+       "marketingCosts": "",
+       "representationCosts": ""
+      },
+      "lobbyingGuidance": {
+       "revenue": 12000
+      }
+     },
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": true,
+      "createdAt": "2024-06-20",
+      "id": 5,
+      "reportingEndDate": "2026-06-30T00:00:00.000Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2026-01-01T00:00:00.000Z",
+      "signUpEndDate": "2026-08-31T00:00:00.000Z",
+      "signUpStartDate": "2026-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 5,
+     "topics": [
+      {
+       "activityNotificationId": 8564,
+       "activityType": "guidance",
+       "contactTopicOther": "Tuki asiakkaan omatoimiseen suhdetoimintaan ja sen suunnitteluun.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [],
+       "createdAt": "2026-12-02",
+       "customerCompanyId": "3488536-1",
+       "customerCompanyName": "Arctial Group Oy",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35538,
+       "supportQuality": "Päättäjien kartoitus, toimenpidesuositukset ja toteutuksen tuki koskien Kokkolan alumiinitehdashankkeen investointiedellytyksiä.",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-02",
+    "hash": "8707babc4a3ef61469d1d3afb8839ce001cff45fc6630aebce8152debdc18a71",
+    "observedVia": "live"
+   }
+  ]
+ },
  "KAU-26-5155-T": {
   "key": "KAU-26-5155-T",
   "versions": [
