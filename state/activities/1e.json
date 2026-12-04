@@ -20974,6 +20974,168 @@
    }
   ]
  },
+ "RAE-26-8566-T": {
+  "key": "RAE-26-8566-T",
+  "versions": [
+   {
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2026-08-03",
+     "companyId": "3006953-5",
+     "companyName": "Raecom Oy",
+     "companyType": "company_id",
+     "createdAt": "2026-12-03",
+     "diaryNumber": "RAE-26-8566-T",
+     "id": 8566,
+     "isEdited": true,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Suhdetoiminta ja viestintä",
+     "otherCompanyId": null,
+     "previousYearFinancials": {
+      "activityNotificationId": 8566,
+      "createdAt": "2026-12-03",
+      "id": 763,
+      "lobbying": {
+       "employeeTotal": null,
+       "externalLobbyingGuidanceCosts": null,
+       "manYears": "",
+       "marketingCosts": "",
+       "representationCosts": ""
+      },
+      "lobbyingGuidance": {
+       "revenue": 9000
+      }
+     },
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": true,
+      "createdAt": "2024-06-20",
+      "id": 5,
+      "reportingEndDate": "2026-06-30T00:00:00.000Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2026-01-01T00:00:00.000Z",
+      "signUpEndDate": "2026-08-31T00:00:00.000Z",
+      "signUpStartDate": "2026-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 5,
+     "topics": [
+      {
+       "activityNotificationId": 8566,
+       "activityType": "guidance",
+       "contactTopicOther": "EPBD:n kansallinen toimeenpano, Asuinrakennusten energia-avustus",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [],
+       "createdAt": "2026-12-03",
+       "customerCompanyId": "0202296-7",
+       "customerCompanyName": "Sähköteknisen kaupan liitto ry",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35542,
+       "supportQuality": "Ajankohtaiskatsaus",
+       "title": null
+      },
+      {
+       "activityNotificationId": 8566,
+       "activityType": "guidance",
+       "contactTopicOther": "Ajankohtaiset EU-lainsäädäntöhankkeet, mm. akkuasetus, metsäkato",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [],
+       "createdAt": "2026-12-03",
+       "customerCompanyId": "3115082-9",
+       "customerCompanyName": "Legrand Finland Oy",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35543,
+       "supportQuality": "Ajankohtaiskatsaus",
+       "title": null
+      },
+      {
+       "activityNotificationId": 8566,
+       "activityType": "guidance",
+       "contactTopicOther": "Ajankohtaisen EU-aloitteet liittyen BESS-järjestelmiin, RoHS",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [],
+       "createdAt": "2026-12-03",
+       "customerCompanyId": "3249847-2",
+       "customerCompanyName": "Cactos Oy",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35544,
+       "supportQuality": "Ajankohtaiskatsaus",
+       "title": null
+      },
+      {
+       "activityNotificationId": 8566,
+       "activityType": "guidance",
+       "contactTopicOther": "Ajankohtaiset EU-aloitteet ja lainsäädäntö, mm. metsäkato, EPBD",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [],
+       "createdAt": "2026-12-03",
+       "customerCompanyId": "1093668-9",
+       "customerCompanyName": "Rasi ry",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35545,
+       "supportQuality": "Ajankohtaiskatsaus",
+       "title": null
+      },
+      {
+       "activityNotificationId": 8566,
+       "activityType": "contact_for_customer",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2026-12-03",
+        "en": null,
+        "fi": "Hallituksen esitys laiksi rakentamislain muuttamisesta",
+        "id": 4922,
+        "projectId": "YM002:00/2025",
+        "sv": "Regeringens proposition om ändring av bygglagen"
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 35546,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 4503,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35546,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 4504,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2026-12-03",
+       "customerCompanyId": "0519456-1",
+       "customerCompanyName": "Ympäristöministeriö",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35546,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-04",
+    "hash": "a7d148b8c7e9d6d9dfdb8ccb6d13c4af378d4bdb9da3608ef5db1a4f35d602ff",
+    "observedVia": "live"
+   }
+  ]
+ },
  "RAI-26-7531-T": {
   "key": "RAI-26-7531-T",
   "versions": [
