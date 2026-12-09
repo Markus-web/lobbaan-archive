@@ -1,15 +1,12 @@
 {
  "archiveRepo": "https://github.com/Markus-web/lobbaan-archive",
- "changes": {
-  "added": 1,
-  "edited": 7
- },
- "date": "2026-12-08",
- "generatedAt": "2026-12-08T12:12:36.135Z",
+ "changes": {},
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T01:45:17.080Z",
  "sources": [
   {
    "bytes": 1372064,
-   "fetchedAt": "2026-12-08T12:12:36.135Z",
+   "fetchedAt": "2026-12-09T01:45:17.080Z",
    "httpStatus": 200,
    "ok": true,
    "records": 1394,
@@ -20,7 +17,7 @@
   },
   {
    "bytes": 36723162,
-   "fetchedAt": "2026-12-08T12:12:44.397Z",
+   "fetchedAt": "2026-12-09T01:45:23.733Z",
    "httpStatus": 200,
    "note": "Bulk endpoint failed (HTTP 500); assembled from 6 per-term endpoints.",
    "ok": true,
@@ -32,7 +29,7 @@
   },
   {
    "bytes": 60008,
-   "fetchedAt": "2026-12-08T12:13:51.130Z",
+   "fetchedAt": "2026-12-09T01:46:27.783Z",
    "httpStatus": 200,
    "ok": true,
    "records": 82,
@@ -43,7 +40,7 @@
   },
   {
    "bytes": 2,
-   "fetchedAt": "2026-12-08T12:13:51.415Z",
+   "fetchedAt": "2026-12-09T01:46:27.864Z",
    "httpStatus": 200,
    "note": "Implausibly few records; removals not inferred.",
    "ok": true,
@@ -56,7 +53,7 @@
   },
   {
    "bytes": 1744,
-   "fetchedAt": "2026-12-08T12:13:51.562Z",
+   "fetchedAt": "2026-12-09T01:46:27.934Z",
    "httpStatus": 200,
    "ok": true,
    "records": 6,
@@ -67,7 +64,7 @@
   },
   {
    "bytes": 2962683,
-   "fetchedAt": "2026-12-08T12:13:51.695Z",
+   "fetchedAt": "2026-12-09T01:46:27.967Z",
    "httpStatus": 200,
    "ok": true,
    "records": 4551,
@@ -78,7 +75,7 @@
   },
   {
    "error": "fetch failed",
-   "fetchedAt": "2026-12-08T12:13:53.412Z",
+   "fetchedAt": "2026-12-09T01:46:29.482Z",
    "ok": false,
    "partial": true,
    "records": 0,
@@ -86,30 +83,32 @@
    "url": "https://www.kansalaisaloite.fi/api/v1/initiatives"
   },
   {
-   "bytes": 703354,
-   "fetchedAt": "2026-12-08T12:14:00.920Z",
+   "bytes": 701988,
+   "fetchedAt": "2026-12-09T01:46:35.595Z",
    "httpStatus": 200,
-   "note": "Finnish head offices from the export of 2026-12-07T21:00:00.032+00:00 (18197 organisations, 119788225 bytes, SHA-256 14b7d94379cd189acaf52af626a23e6480bf24c4f1a818d658dc85616f36c0cb).",
+   "note": "Finnish head offices from the export of 2026-12-08T21:00:00.022+00:00 (18184 organisations, 119732040 bytes, SHA-256 dd0b1837a9e58416503d4aad0f0f9893e2ca9d84147ec58224a764bd55874b88).",
    "ok": true,
-   "records": 398,
-   "sha256": "1bfd4f56c975b966cde0e111f509bbb16e2fa86b59ca4d0b67813225ef3dda5f",
-   "snapshotKey": "snapshots/2026-12-08/eu-register.json.gz",
+   "records": 396,
+   "sha256": "039651897e86f58ffbc04b1af310ec835984077304aa9393acbd23743c279b18",
+   "snapshotKey": "snapshots/2026-12-09/eu-register.json.gz",
    "source": "eu-register",
    "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest"
   },
   {
-   "fetchedAt": "2026-12-08T12:14:25.800Z",
+   "fetchedAt": "2026-12-09T01:46:46.579Z",
+   "note": "Feeds not reached: iltalehti (fetch failed).",
    "ok": true,
+   "partial": true,
    "records": 11,
    "source": "news",
    "url": "https://www.vtv.fi/feed/ https://www.hs.fi/rss/politiikka.xml https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_UUTISET https://www.iltalehti.fi/rss/uutiset.xml https://www.verkkouutiset.fi/feed/"
   },
   {
-   "fetchedAt": "2026-12-08T12:20:59.653Z",
-   "note": "Rotating refresh: 700 of 1384 business IDs, 0 failed.",
+   "fetchedAt": "2026-12-09T01:51:44.614Z",
+   "note": "Rotating refresh: 700 of 1384 business IDs, 33 failed (network: 33); stopped after 33 failures in a row.",
    "ok": true,
    "partial": true,
-   "records": 328,
+   "records": 10,
    "source": "prh-ytj",
    "url": "https://avoindata.prh.fi/opendata-ytj-api/v3"
   }
