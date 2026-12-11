@@ -283,6 +283,41 @@
     },
     "firstSeen": "2026-10-29",
     "hash": "8f06b1812733e90b610dcc6cc1a58249b3c241819ca053eeaa479720417f4265",
+    "observedVia": "live",
+    "until": "2026-12-11"
+   },
+   {
+    "changedFields": [
+     "votingInProgress"
+    ],
+    "data": {
+     "acceptanceIdentifier": null,
+     "endDate": "2026-12-08",
+     "financialSupport": false,
+     "financialSupportURL": null,
+     "id": "https://www.kansalaisaloite.fi/api/v1/initiatives/17490",
+     "name": {
+      "fi": "Vaaliehdokkaiden tahallisesti väärien ja harhaanjohtavien tosiseikkaväitteiden kieltäminen vaalikampanjoissa",
+      "sv": null
+     },
+     "primaryLanguage": "fi",
+     "proposalType": "PREPARATION",
+     "startDate": "2026-06-08",
+     "state": "ACCEPTED",
+     "stateDate": "2026-06-11T14:39:55+03:00",
+     "supportStatementsInWeb": false,
+     "supportStatementsOnPaper": false,
+     "supportStatementsRemoved": null,
+     "url": {
+      "fi": "https://www.kansalaisaloite.fi/fi/aloite/17490",
+      "sv": "https://www.kansalaisaloite.fi/sv/initiativ/17490"
+     },
+     "verificationPassed": false,
+     "verified": null,
+     "votingInProgress": false
+    },
+    "firstSeen": "2026-12-11",
+    "hash": "dbe32743542d61572750d4be0f790119213667e31267b1f8659c69bf715691b5",
     "observedVia": "live"
    }
   ]
@@ -319,6 +354,77 @@
     },
     "firstSeen": "2026-11-20",
     "hash": "6dc10ae9c8f16205f3cbc70c310c91be83e23e80c662bcb8947039ca12388c7f",
+    "observedVia": "live",
+    "until": "2026-12-11"
+   },
+   {
+    "changedFields": [
+     "supportStatementsOnPaper"
+    ],
+    "data": {
+     "acceptanceIdentifier": null,
+     "endDate": "2027-05-16",
+     "financialSupport": false,
+     "financialSupportURL": null,
+     "id": "https://www.kansalaisaloite.fi/api/v1/initiatives/18330",
+     "name": {
+      "fi": "Kansalaisaloite kansanedustajien sopeutumisrahan poistamiseksi",
+      "sv": null
+     },
+     "primaryLanguage": "fi",
+     "proposalType": "PREPARATION",
+     "startDate": "2026-11-16",
+     "state": "ACCEPTED",
+     "stateDate": "2026-11-11T16:30:03+02:00",
+     "supportStatementsInWeb": false,
+     "supportStatementsOnPaper": true,
+     "supportStatementsRemoved": null,
+     "url": {
+      "fi": "https://www.kansalaisaloite.fi/fi/aloite/18330",
+      "sv": "https://www.kansalaisaloite.fi/sv/initiativ/18330"
+     },
+     "verificationPassed": false,
+     "verified": null,
+     "votingInProgress": true
+    },
+    "firstSeen": "2026-12-11",
+    "hash": "aacc4d225e984f89bdfa7e6875eae6a01af3f42f05bc9c142c1f2fb87dd00c7d",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "https://www.kansalaisaloite.fi/api/v1/initiatives/18422": {
+  "key": "https://www.kansalaisaloite.fi/api/v1/initiatives/18422",
+  "versions": [
+   {
+    "data": {
+     "acceptanceIdentifier": null,
+     "endDate": "2027-06-09",
+     "financialSupport": false,
+     "financialSupportURL": null,
+     "id": "https://www.kansalaisaloite.fi/api/v1/initiatives/18422",
+     "name": {
+      "fi": "Ylen rahoitus 200 miljoonaan euroon – Yle ei saa kilpailla markkinarahoitteisia medioita vastaan",
+      "sv": null
+     },
+     "primaryLanguage": "fi",
+     "proposalType": "PREPARATION",
+     "startDate": "2026-12-09",
+     "state": "ACCEPTED",
+     "stateDate": "2026-12-02T09:08:02+02:00",
+     "supportStatementsInWeb": false,
+     "supportStatementsOnPaper": false,
+     "supportStatementsRemoved": null,
+     "url": {
+      "fi": "https://www.kansalaisaloite.fi/fi/aloite/18422",
+      "sv": "https://www.kansalaisaloite.fi/sv/initiativ/18422"
+     },
+     "verificationPassed": false,
+     "verified": null,
+     "votingInProgress": true
+    },
+    "firstSeen": "2026-12-11",
+    "hash": "41e11902c262b393926cade5f14ab3fa092ce0cb35bba427af57aacc40f8d7f3",
     "observedVia": "live"
    }
   ]

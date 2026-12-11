@@ -355,6 +355,77 @@
     },
     "firstSeen": "2026-11-20",
     "hash": "27edb865485a6fdfddf6c66dd433e0de635d5aa2afb2c375f0079d51e19a9ff9",
+    "observedVia": "live",
+    "until": "2026-12-11"
+   },
+   {
+    "changedFields": [
+     "votingInProgress"
+    ],
+    "data": {
+     "acceptanceIdentifier": null,
+     "endDate": "2027-06-01",
+     "financialSupport": false,
+     "financialSupportURL": null,
+     "id": "https://www.kansalaisaloite.fi/api/v1/initiatives/18322",
+     "name": {
+      "fi": "Kansanedustajaehdokkaiden psykologisten testien ja soveltuvuusarvioinin säätäminen pakolliseksi",
+      "sv": null
+     },
+     "primaryLanguage": "fi",
+     "proposalType": "PREPARATION",
+     "startDate": "2026-12-01",
+     "state": "ACCEPTED",
+     "stateDate": "2026-11-12T17:41:07+02:00",
+     "supportStatementsInWeb": false,
+     "supportStatementsOnPaper": true,
+     "supportStatementsRemoved": null,
+     "url": {
+      "fi": "https://www.kansalaisaloite.fi/fi/aloite/18322",
+      "sv": "https://www.kansalaisaloite.fi/sv/initiativ/18322"
+     },
+     "verificationPassed": false,
+     "verified": null,
+     "votingInProgress": true
+    },
+    "firstSeen": "2026-12-11",
+    "hash": "b57d5e43cdcfe318758f6d4b951e9b619d3a67bda9a7c19c786e5e29f819e6b7",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "https://www.kansalaisaloite.fi/api/v1/initiatives/18410": {
+  "key": "https://www.kansalaisaloite.fi/api/v1/initiatives/18410",
+  "versions": [
+   {
+    "data": {
+     "acceptanceIdentifier": null,
+     "endDate": "2027-06-04",
+     "financialSupport": false,
+     "financialSupportURL": null,
+     "id": "https://www.kansalaisaloite.fi/api/v1/initiatives/18410",
+     "name": {
+      "fi": "Peruspankkipalvelut turvattava kaikille Suomen kansalaisille asuinpaikasta riippumatta",
+      "sv": null
+     },
+     "primaryLanguage": "fi",
+     "proposalType": "LAW",
+     "startDate": "2026-12-04",
+     "state": "ACCEPTED",
+     "stateDate": "2026-12-01T10:02:37+02:00",
+     "supportStatementsInWeb": false,
+     "supportStatementsOnPaper": true,
+     "supportStatementsRemoved": null,
+     "url": {
+      "fi": "https://www.kansalaisaloite.fi/fi/aloite/18410",
+      "sv": "https://www.kansalaisaloite.fi/sv/initiativ/18410"
+     },
+     "verificationPassed": false,
+     "verified": null,
+     "votingInProgress": true
+    },
+    "firstSeen": "2026-12-11",
+    "hash": "559d3e12677b311312257f687b870d209b9b32339de80c4f397a696ccf33ef8b",
     "observedVia": "live"
    }
   ]

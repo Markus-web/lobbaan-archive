@@ -1,14 +1,15 @@
 {
  "archiveRepo": "https://github.com/Markus-web/lobbaan-archive",
  "changes": {
-  "edited": 17
+  "added": 11,
+  "edited": 7
  },
- "date": "2026-12-10",
- "generatedAt": "2026-12-10T15:46:58.832Z",
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T01:45:16.257Z",
  "sources": [
   {
    "bytes": 1372064,
-   "fetchedAt": "2026-12-10T15:46:58.832Z",
+   "fetchedAt": "2026-12-11T01:45:16.257Z",
    "httpStatus": 200,
    "ok": true,
    "records": 1394,
@@ -19,7 +20,7 @@
   },
   {
    "bytes": 36723162,
-   "fetchedAt": "2026-12-10T15:47:07.358Z",
+   "fetchedAt": "2026-12-11T01:45:23.790Z",
    "httpStatus": 200,
    "note": "Bulk endpoint failed (HTTP 500); assembled from 6 per-term endpoints.",
    "ok": true,
@@ -31,7 +32,7 @@
   },
   {
    "bytes": 60008,
-   "fetchedAt": "2026-12-10T15:48:07.419Z",
+   "fetchedAt": "2026-12-11T01:46:15.083Z",
    "httpStatus": 200,
    "ok": true,
    "records": 82,
@@ -42,7 +43,7 @@
   },
   {
    "bytes": 2,
-   "fetchedAt": "2026-12-10T15:48:07.643Z",
+   "fetchedAt": "2026-12-11T01:46:15.265Z",
    "httpStatus": 200,
    "note": "Implausibly few records; removals not inferred.",
    "ok": true,
@@ -55,7 +56,7 @@
   },
   {
    "bytes": 1744,
-   "fetchedAt": "2026-12-10T15:48:07.828Z",
+   "fetchedAt": "2026-12-11T01:46:15.298Z",
    "httpStatus": 200,
    "ok": true,
    "records": 6,
@@ -66,7 +67,7 @@
   },
   {
    "bytes": 2962683,
-   "fetchedAt": "2026-12-10T15:48:07.995Z",
+   "fetchedAt": "2026-12-11T01:46:15.352Z",
    "httpStatus": 200,
    "ok": true,
    "records": 4551,
@@ -76,39 +77,42 @@
    "url": "https://public.api.avoimuusrekisteri.fi/open-data-target/targets"
   },
   {
-   "error": "fetch failed",
-   "fetchedAt": "2026-12-10T15:48:09.624Z",
-   "ok": false,
-   "partial": true,
-   "records": 0,
+   "bytes": 1651542,
+   "fetchedAt": "2026-12-11T01:46:16.863Z",
+   "ok": true,
+   "records": 1964,
+   "sha256": "f06bad2f831fbf21c77abba8b144c1312994b97ced8eda4354e12e980eebd9b3",
+   "snapshotKey": "snapshots/2026-12-11/kansalaisaloite-initiatives.json.gz",
    "source": "kansalaisaloite-initiatives",
    "url": "https://www.kansalaisaloite.fi/api/v1/initiatives"
   },
   {
-   "bytes": 700424,
-   "fetchedAt": "2026-12-10T15:48:18.103Z",
+   "bytes": 699244,
+   "fetchedAt": "2026-12-11T01:46:18.893Z",
    "httpStatus": 200,
-   "note": "Finnish head offices from the export of 2026-12-09T21:00:00.041+00:00 (18196 organisations, 119836658 bytes, SHA-256 6a7588291f1374d4a5a3d3733632d1b09da248b6ff6e18f56379921013e1e1c9).",
+   "note": "Finnish head offices from the export of 2026-12-10T21:00:00.019+00:00 (18228 organisations, 120035531 bytes, SHA-256 739c36bf0596af1d625eb2ae31cf262d7ad996d02814edab56321aa0eaa39979).",
    "ok": true,
    "records": 395,
-   "sha256": "2a617340a44cce5d112fe17153dd5ceab989c9791ccdeead74e2bf6743cd6901",
-   "snapshotKey": "snapshots/2026-12-10/eu-register.json.gz",
+   "sha256": "84b19982fc68fd4be46b4e0920e79e71420f7cd8c26d6bce8f72608833bfe1fc",
+   "snapshotKey": "snapshots/2026-12-11/eu-register.json.gz",
    "source": "eu-register",
    "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest"
   },
   {
-   "fetchedAt": "2026-12-10T15:48:49.079Z",
+   "fetchedAt": "2026-12-11T01:47:02.204Z",
+   "note": "Feeds not reached: iltalehti (fetch failed).",
    "ok": true,
+   "partial": true,
    "records": 11,
    "source": "news",
    "url": "https://www.vtv.fi/feed/ https://www.hs.fi/rss/politiikka.xml https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_UUTISET https://www.iltalehti.fi/rss/uutiset.xml https://www.verkkouutiset.fi/feed/"
   },
   {
-   "fetchedAt": "2026-12-10T15:54:53.436Z",
-   "note": "Rotating refresh: 700 of 1384 business IDs, 0 failed.",
+   "fetchedAt": "2026-12-11T01:52:10.807Z",
+   "note": "Rotating refresh: 700 of 1384 business IDs, 34 failed (network: 34); stopped after 34 failures in a row.",
    "ok": true,
    "partial": true,
-   "records": 328,
+   "records": 11,
    "source": "prh-ytj",
    "url": "https://avoindata.prh.fi/opendata-ytj-api/v3"
   }
