@@ -1,0 +1,117 @@
+{
+ "archiveRepo": "https://github.com/Markus-web/lobbaan-archive",
+ "changes": {},
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T01:45:18.012Z",
+ "sources": [
+  {
+   "bytes": 1372115,
+   "fetchedAt": "2026-12-12T01:45:18.012Z",
+   "httpStatus": 200,
+   "ok": true,
+   "records": 1394,
+   "sha256": "2e00e6f31ed6a41bbf0c83c1aa4bc416e1e0dcf55cd573c11428e1f5b1b42a43",
+   "snapshotKey": "snapshots/2026-12-11/register-notification.json.gz",
+   "source": "register-notification",
+   "url": "https://public.api.avoimuusrekisteri.fi/open-data-register-notification"
+  },
+  {
+   "bytes": 36723162,
+   "fetchedAt": "2026-12-12T01:45:24.663Z",
+   "httpStatus": 200,
+   "note": "Bulk endpoint failed (HTTP 500); assembled from 6 per-term endpoints.",
+   "ok": true,
+   "records": 5850,
+   "sha256": "824940b4ab102b6937c94dcaf470db4cb20b12f836f6f7bc71fa5235caba4758",
+   "snapshotKey": "snapshots/2026-12-07/activity-notification.json.gz",
+   "source": "activity-notification",
+   "url": "https://public.api.avoimuusrekisteri.fi/open-data-activity-notification"
+  },
+  {
+   "bytes": 60008,
+   "fetchedAt": "2026-12-12T01:46:13.126Z",
+   "httpStatus": 200,
+   "ok": true,
+   "records": 82,
+   "sha256": "9a24c15a66469f957fe01029a8b9073a6a18e2e93d588010852662d3d6566c5b",
+   "snapshotKey": "snapshots/2026-11-27/exit-notification.json.gz",
+   "source": "exit-notification",
+   "url": "https://public.api.avoimuusrekisteri.fi/open-data-exit-notification"
+  },
+  {
+   "bytes": 2,
+   "fetchedAt": "2026-12-12T01:46:13.190Z",
+   "httpStatus": 200,
+   "note": "Implausibly few records; removals not inferred.",
+   "ok": true,
+   "partial": true,
+   "records": 0,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "snapshotKey": "snapshots/2026-10-29/penalty-payments.json.gz",
+   "source": "penalty-payments",
+   "url": "https://public.api.avoimuusrekisteri.fi/open-data-penalty-payments"
+  },
+  {
+   "bytes": 1744,
+   "fetchedAt": "2026-12-12T01:46:13.301Z",
+   "httpStatus": 200,
+   "ok": true,
+   "records": 6,
+   "sha256": "f9d2a83c7f770b75b84fecbddfb5b9702d8fccce52042a3735aef985dd517a83",
+   "snapshotKey": "snapshots/2026-10-29/term.json.gz",
+   "source": "term",
+   "url": "https://public.api.avoimuusrekisteri.fi/open-data-term"
+  },
+  {
+   "bytes": 2962683,
+   "fetchedAt": "2026-12-12T01:46:13.321Z",
+   "httpStatus": 200,
+   "ok": true,
+   "records": 4551,
+   "sha256": "8eb3be2cbbb0984fc7d30f2d0fb395de1eeb1b4e7635895ac56c116bd09c2457",
+   "snapshotKey": "snapshots/2026-11-25/targets.json.gz",
+   "source": "targets",
+   "url": "https://public.api.avoimuusrekisteri.fi/open-data-target/targets"
+  },
+  {
+   "bytes": 1652388,
+   "fetchedAt": "2026-12-12T01:46:15.032Z",
+   "ok": true,
+   "records": 1965,
+   "sha256": "abc5d1b5bcf69a1375bd1e59a0b4ff6bb28f592fed4856acfbece22684886bfe",
+   "snapshotKey": "snapshots/2026-12-12/kansalaisaloite-initiatives.json.gz",
+   "source": "kansalaisaloite-initiatives",
+   "url": "https://www.kansalaisaloite.fi/api/v1/initiatives"
+  },
+  {
+   "bytes": 700724,
+   "fetchedAt": "2026-12-12T01:46:17.073Z",
+   "httpStatus": 200,
+   "note": "Finnish head offices from the export of 2026-12-11T21:00:00.029+00:00 (18259 organisations, 120300280 bytes, SHA-256 ee14151e3f7142bd58e74e1d8323682cd47afae74b6b638530eb2c0282316731).",
+   "ok": true,
+   "records": 396,
+   "sha256": "d16f6816a8b3b4fd9b885a15ccad2985ddc5648b272549427ddf1151640cea98",
+   "snapshotKey": "snapshots/2026-12-12/eu-register.json.gz",
+   "source": "eu-register",
+   "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest"
+  },
+  {
+   "fetchedAt": "2026-12-12T01:46:28.264Z",
+   "note": "Feeds not reached: iltalehti (fetch failed).",
+   "ok": true,
+   "partial": true,
+   "records": 12,
+   "source": "news",
+   "url": "https://www.vtv.fi/feed/ https://www.hs.fi/rss/politiikka.xml https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_UUTISET https://www.iltalehti.fi/rss/uutiset.xml https://www.verkkouutiset.fi/feed/"
+  },
+  {
+   "fetchedAt": "2026-12-12T01:52:26.433Z",
+   "note": "Rotating refresh: 700 of 1384 business IDs, 39 failed (429: 1, network: 38); stopped after 39 failures in a row.",
+   "ok": true,
+   "partial": true,
+   "records": 13,
+   "source": "prh-ytj",
+   "url": "https://avoindata.prh.fi/opendata-ytj-api/v3"
+  }
+ ]
+}
