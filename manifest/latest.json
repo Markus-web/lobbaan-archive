@@ -1,14 +1,14 @@
 {
  "archiveRepo": "https://github.com/Markus-web/lobbaan-archive",
  "changes": {
-  "edited": 13
+  "edited": 1
  },
- "date": "2026-12-13",
- "generatedAt": "2026-12-13T14:51:13.682Z",
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T01:45:16.098Z",
  "sources": [
   {
    "bytes": 1372115,
-   "fetchedAt": "2026-12-13T14:51:13.682Z",
+   "fetchedAt": "2026-12-14T01:45:16.098Z",
    "httpStatus": 200,
    "ok": true,
    "records": 1394,
@@ -19,7 +19,7 @@
   },
   {
    "bytes": 36723162,
-   "fetchedAt": "2026-12-13T14:51:24.539Z",
+   "fetchedAt": "2026-12-14T01:45:22.830Z",
    "httpStatus": 200,
    "note": "Bulk endpoint failed (HTTP 500); assembled from 6 per-term endpoints.",
    "ok": true,
@@ -31,7 +31,7 @@
   },
   {
    "bytes": 60008,
-   "fetchedAt": "2026-12-13T14:52:38.607Z",
+   "fetchedAt": "2026-12-14T01:46:09.200Z",
    "httpStatus": 200,
    "ok": true,
    "records": 82,
@@ -42,7 +42,7 @@
   },
   {
    "bytes": 2,
-   "fetchedAt": "2026-12-13T14:52:38.779Z",
+   "fetchedAt": "2026-12-14T01:46:09.250Z",
    "httpStatus": 200,
    "note": "Implausibly few records; removals not inferred.",
    "ok": true,
@@ -55,7 +55,7 @@
   },
   {
    "bytes": 1744,
-   "fetchedAt": "2026-12-13T14:52:38.913Z",
+   "fetchedAt": "2026-12-14T01:46:09.281Z",
    "httpStatus": 200,
    "ok": true,
    "records": 6,
@@ -66,7 +66,7 @@
   },
   {
    "bytes": 2962683,
-   "fetchedAt": "2026-12-13T14:52:39.039Z",
+   "fetchedAt": "2026-12-14T01:46:09.409Z",
    "httpStatus": 200,
    "ok": true,
    "records": 4551,
@@ -76,40 +76,42 @@
    "url": "https://public.api.avoimuusrekisteri.fi/open-data-target/targets"
   },
   {
-   "bytes": 1652388,
-   "fetchedAt": "2026-12-13T14:52:40.874Z",
+   "bytes": 1652387,
+   "fetchedAt": "2026-12-14T01:46:10.530Z",
    "ok": true,
    "records": 1965,
-   "sha256": "e51ed13bfd5e3c6dc41ea2d74a1f2c24ef4b9d35f19cf9c65fda4e176250713e",
-   "snapshotKey": "snapshots/2026-12-13/kansalaisaloite-initiatives.json.gz",
+   "sha256": "fbfadf2d5d0879ef1f38defb5da252673da564ad34a594d5647c3ab6ea9aa62c",
+   "snapshotKey": "snapshots/2026-12-14/kansalaisaloite-initiatives.json.gz",
    "source": "kansalaisaloite-initiatives",
    "url": "https://www.kansalaisaloite.fi/api/v1/initiatives"
   },
   {
-   "bytes": 700724,
-   "fetchedAt": "2026-12-13T14:52:50.173Z",
+   "bytes": 700742,
+   "fetchedAt": "2026-12-14T01:46:12.535Z",
    "httpStatus": 200,
-   "note": "Finnish head offices from the export of 2026-12-12T21:00:00.039+00:00 (18251 organisations, 120258217 bytes, SHA-256 4fba48d5b2f31c694b8aae37c161f4f2a49f5cecb0d1604c4d3cd434147dfaf6).",
+   "note": "Finnish head offices from the export of 2026-12-13T21:00:00.033+00:00 (18246 organisations, 120237433 bytes, SHA-256 5ef5d3566e9b4b5c2a887b2c79708b8de5c772f86aa4faf75ef1c2a88aba4888).",
    "ok": true,
    "records": 396,
-   "sha256": "d16f6816a8b3b4fd9b885a15ccad2985ddc5648b272549427ddf1151640cea98",
-   "snapshotKey": "snapshots/2026-12-12/eu-register.json.gz",
+   "sha256": "55ad6ae0f2530282b5f18a30f2332435518d40fdb46631350334e67020fdd8aa",
+   "snapshotKey": "snapshots/2026-12-14/eu-register.json.gz",
    "source": "eu-register",
    "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest"
   },
   {
-   "fetchedAt": "2026-12-13T14:54:38.858Z",
+   "fetchedAt": "2026-12-14T01:47:01.353Z",
+   "note": "Feeds not reached: iltalehti (fetch failed).",
    "ok": true,
+   "partial": true,
    "records": 12,
    "source": "news",
    "url": "https://www.vtv.fi/feed/ https://www.hs.fi/rss/politiikka.xml https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_UUTISET https://www.iltalehti.fi/rss/uutiset.xml https://www.verkkouutiset.fi/feed/"
   },
   {
-   "fetchedAt": "2026-12-13T15:00:40.881Z",
-   "note": "Rotating refresh: 700 of 1384 business IDs, 0 failed.",
+   "fetchedAt": "2026-12-14T01:52:49.151Z",
+   "note": "Rotating refresh: 700 of 1384 business IDs, 38 failed (network: 38); stopped after 38 failures in a row.",
    "ok": true,
    "partial": true,
-   "records": 353,
+   "records": 13,
    "source": "prh-ytj",
    "url": "https://avoindata.prh.fi/opendata-ytj-api/v3"
   }
