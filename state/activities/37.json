@@ -43641,6 +43641,80 @@
    }
   ]
  },
+ "SUS-26-8574-T": {
+  "key": "SUS-26-8574-T",
+  "versions": [
+   {
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2026-08-31",
+     "companyId": "2449084-1",
+     "companyName": "Susanna Koski",
+     "companyType": "company_id",
+     "createdAt": "2026-12-16",
+     "diaryNumber": "SUS-26-8574-T",
+     "id": 8574,
+     "isEdited": true,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Muu liikkeenjohdon konsultointi",
+     "otherCompanyId": null,
+     "previousYearFinancials": {
+      "activityNotificationId": 8574,
+      "createdAt": "2026-12-16",
+      "id": 766,
+      "lobbying": {
+       "employeeTotal": 1,
+       "externalLobbyingGuidanceCosts": 0,
+       "manYears": "less_than_one",
+       "marketingCosts": "less_than_1000",
+       "representationCosts": "less_than_1000"
+      },
+      "lobbyingGuidance": {
+       "revenue": 4350
+      }
+     },
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": true,
+      "createdAt": "2024-06-20",
+      "id": 5,
+      "reportingEndDate": "2026-06-30T00:00:00.000Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2026-01-01T00:00:00.000Z",
+      "signUpEndDate": "2026-08-31T00:00:00.000Z",
+      "signUpStartDate": "2026-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 5,
+     "topics": [
+      {
+       "activityNotificationId": 8574,
+       "activityType": "guidance",
+       "contactTopicOther": "Jäte-energia-alan ajankohtaisen lainsäädäntökysymykset kansallisesti ja EU:ssa (IAA, RFNBO, ETS ja CEA). Jätteen energiahyödyntämiseen liittyvät kansalliset toimet sekä ympäristönsuojelulaki, kiertotalouslaki, jätelaki 2 sekä kansallinen hukkalämpötulkinta.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [],
+       "createdAt": "2026-12-16",
+       "customerCompanyId": "2165379-9",
+       "customerCompanyName": "Westenergy Oy",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35675,
+       "supportQuality": "Selvitän asiaa valmistelevat virkamiehet ko. vastuuministeriössä ja poliittiset päätöksentekijät, jotka kontaktoin tapaamisen sopimiseksi asiakkaalle. Osallitun tapaamisiin ja niiden valmisteluun, jotta pystyn kehittämään asiakkaan omaa vaikuttamistoimintaa.",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-16",
+    "hash": "34109654f3efcee41c7fd19c6a0924a3ea52f2cba66168537ce53450fd8a07db",
+    "observedVia": "live"
+   }
+  ]
+ },
  "SÄH-26-7289-T": {
   "key": "SÄH-26-7289-T",
   "versions": [
