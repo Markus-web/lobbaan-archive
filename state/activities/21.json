@@ -158,6 +158,66 @@
    }
   ]
  },
+ "BAM-26-8575-T": {
+  "key": "BAM-26-8575-T",
+  "versions": [
+   {
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2025-08-04",
+     "companyId": "3202685-4",
+     "companyName": "Bamla Agency Oy",
+     "companyType": "company_id",
+     "createdAt": "2026-12-17",
+     "diaryNumber": "BAM-26-8575-T",
+     "id": 8575,
+     "isEdited": true,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Suhdetoiminta ja viestintä",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 3,
+      "reportingEndDate": "2025-06-30T00:00:00.000Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2025-01-01T00:00:00.000Z",
+      "signUpEndDate": "2025-08-31T00:00:00.000Z",
+      "signUpStartDate": "2025-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 3,
+     "topics": [
+      {
+       "activityNotificationId": 8575,
+       "activityType": "guidance",
+       "contactTopicOther": "Datakeskusten toimintaympäristöön, investointeihin, sähköverotukseen, energiankäyttöön ja luvitukseen liittyvän lainsäädännön ja poliittisen päätöksenteon seuranta sekä vaikuttamistoiminnan strateginen neuvonta.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [],
+       "createdAt": "2026-12-17",
+       "customerCompanyId": "2541661-9",
+       "customerCompanyName": "Nebius DC Oy",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35676,
+       "supportQuality": "Lainsäädäntöhankkeiden ja poliittisen päätöksenteon seuranta, muutosten ja niiden vaikutusten analysointi sekä asiakkaan neuvonta yhteiskuntasuhteissa, sidosryhmätyössä ja vaikuttamisviestinnässä.",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-18",
+    "hash": "426029a9b4f4935d8375537023045e5ec40033dd1977fda77c5faeee3c475d88",
+    "observedVia": "live"
+   }
+  ]
+ },
  "BOL-25-2860-T": {
   "key": "BOL-25-2860-T",
   "versions": [

@@ -1706,6 +1706,7 @@
  },
  "BAM-25-3351-T": {
   "key": "BAM-25-3351-T",
+  "removedAt": "2026-12-18",
   "versions": [
    {
     "data": {
@@ -1743,12 +1744,14 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "7d976792687005284e7ea5722c4695616556186cae74078b6ba4cbdeab339ad9",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-18"
    }
   ]
  },
  "BAM-26-7972-T": {
   "key": "BAM-26-7972-T",
+  "removedAt": "2026-12-18",
   "versions": [
    {
     "data": {
@@ -1849,7 +1852,8 @@
     },
     "firstSeen": "2026-10-29",
     "hash": "b63c576397652b43f55a900067537c070e0d1cb6173cf423e3ac885ee881dc14",
-    "observedVia": "live"
+    "observedVia": "live",
+    "until": "2026-12-18"
    }
   ]
  },

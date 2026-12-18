@@ -1453,6 +1453,112 @@
    }
   ]
  },
+ "BAM-26-8576-T": {
+  "key": "BAM-26-8576-T",
+  "versions": [
+   {
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2026-08-31",
+     "companyId": "3202685-4",
+     "companyName": "Bamla Oy",
+     "companyType": "company_id",
+     "createdAt": "2026-12-17",
+     "diaryNumber": "BAM-26-8576-T",
+     "id": 8576,
+     "isEdited": true,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Suhdetoiminta ja viestintä",
+     "otherCompanyId": null,
+     "previousYearFinancials": {
+      "activityNotificationId": 8576,
+      "createdAt": "2026-12-17",
+      "id": 767,
+      "lobbying": {
+       "employeeTotal": 3,
+       "externalLobbyingGuidanceCosts": 0,
+       "manYears": "less_than_one",
+       "marketingCosts": "less_than_1000",
+       "representationCosts": "less_than_1000"
+      },
+      "lobbyingGuidance": {
+       "revenue": 6237
+      }
+     },
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": true,
+      "createdAt": "2024-06-20",
+      "id": 5,
+      "reportingEndDate": "2026-06-30T00:00:00.000Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2026-01-01T00:00:00.000Z",
+      "signUpEndDate": "2026-08-31T00:00:00.000Z",
+      "signUpStartDate": "2026-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 5,
+     "topics": [
+      {
+       "activityNotificationId": 8576,
+       "activityType": "guidance",
+       "contactTopicOther": "Datakeskusten toimintaympäristöön vaikuttavan päätöksenteon, sääntelyn ja verotuksen kehityksen seuraaminen ja analysoiminen.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [],
+       "createdAt": "2026-12-17",
+       "customerCompanyId": "2541661-9",
+       "customerCompanyName": "Nebius DC Oy",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35677,
+       "supportQuality": "Ajantasaisen tilannekuvan tuottaminen, raportoiminen ja asiakkaan sidosryhmätyön tukeminen.",
+       "title": null
+      },
+      {
+       "activityNotificationId": 8576,
+       "activityType": "guidance",
+       "contactTopicOther": "Kansallinen tekoälyopetussuunnitelma ja -osaamisstrategia.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [],
+       "createdAt": "2026-12-17",
+       "customerCompanyId": "1629284-5",
+       "customerCompanyName": "Reaktor Innovations Oy",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35678,
+       "supportQuality": "Ajantasaisen tilannekuvan tuottaminen, raportoiminen ja asiakkaan sidosryhmätyön tukeminen.",
+       "title": null
+      },
+      {
+       "activityNotificationId": 8576,
+       "activityType": "guidance",
+       "contactTopicOther": "Startupeiden toimintaympäristöön vaikuttavan päätöksenteon, sääntelyn ja verotuksen kehityksen seuraaminen ja analysoiminen.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [],
+       "createdAt": "2026-12-17",
+       "customerCompanyId": "2760866-5",
+       "customerCompanyName": "Startup Maria Oy",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35679,
+       "supportQuality": "Ajantasaisen tilannekuvan tuottaminen ja asiakkaan sidosryhmätyön tukeminen.",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-18",
+    "hash": "88812d3b12b8e7d161f72ecda0ea6577cb5bea0bbf3693ea362d82c4407342ae",
+    "observedVia": "live"
+   }
+  ]
+ },
  "BIO-26-8007-T": {
   "key": "BIO-26-8007-T",
   "versions": [

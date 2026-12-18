@@ -1,14 +1,16 @@
 {
  "archiveRepo": "https://github.com/Markus-web/lobbaan-archive",
  "changes": {
-  "edited": 11
+  "added": 2,
+  "edited": 4,
+  "removed": 2
  },
- "date": "2026-12-17",
- "generatedAt": "2026-12-17T07:38:49.307Z",
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T01:45:16.191Z",
  "sources": [
   {
    "bytes": 1372115,
-   "fetchedAt": "2026-12-17T07:38:49.308Z",
+   "fetchedAt": "2026-12-18T01:45:16.191Z",
    "httpStatus": 200,
    "ok": true,
    "records": 1394,
@@ -18,20 +20,20 @@
    "url": "https://public.api.avoimuusrekisteri.fi/open-data-register-notification"
   },
   {
-   "bytes": 36723161,
-   "fetchedAt": "2026-12-17T07:38:58.076Z",
+   "bytes": 36723954,
+   "fetchedAt": "2026-12-18T01:45:22.782Z",
    "httpStatus": 200,
    "note": "Bulk endpoint failed (HTTP 500); assembled from 6 per-term endpoints.",
    "ok": true,
    "records": 5850,
-   "sha256": "9befe285dd316401ed2eff226dd64d97b4a48b7e6358a2e77e6892c2c6397841",
-   "snapshotKey": "snapshots/2026-12-16/activity-notification.json.gz",
+   "sha256": "839fb6ba42aebaae781f6d15672bfda64bf6fd04a1ab8b9e51b509e764fd7bcc",
+   "snapshotKey": "snapshots/2026-12-18/activity-notification.json.gz",
    "source": "activity-notification",
    "url": "https://public.api.avoimuusrekisteri.fi/open-data-activity-notification"
   },
   {
    "bytes": 60008,
-   "fetchedAt": "2026-12-17T07:39:53.458Z",
+   "fetchedAt": "2026-12-18T01:46:06.016Z",
    "httpStatus": 200,
    "ok": true,
    "records": 82,
@@ -42,7 +44,7 @@
   },
   {
    "bytes": 2,
-   "fetchedAt": "2026-12-17T07:39:53.637Z",
+   "fetchedAt": "2026-12-18T01:46:06.214Z",
    "httpStatus": 200,
    "note": "Implausibly few records; removals not inferred.",
    "ok": true,
@@ -55,7 +57,7 @@
   },
   {
    "bytes": 1744,
-   "fetchedAt": "2026-12-17T07:39:53.937Z",
+   "fetchedAt": "2026-12-18T01:46:07.790Z",
    "httpStatus": 200,
    "ok": true,
    "records": 6,
@@ -66,7 +68,7 @@
   },
   {
    "bytes": 2962683,
-   "fetchedAt": "2026-12-17T07:39:54.095Z",
+   "fetchedAt": "2026-12-18T01:46:15.934Z",
    "httpStatus": 200,
    "ok": true,
    "records": 4551,
@@ -76,40 +78,42 @@
    "url": "https://public.api.avoimuusrekisteri.fi/open-data-target/targets"
   },
   {
-   "bytes": 1654105,
-   "fetchedAt": "2026-12-17T07:39:56.175Z",
+   "bytes": 1654106,
+   "fetchedAt": "2026-12-18T01:46:17.272Z",
    "ok": true,
    "records": 1967,
-   "sha256": "293aaede663d23d38fca64ba3236a0aa24b6208a3ba0dfa8c5892f214d3330a7",
-   "snapshotKey": "snapshots/2026-12-17/kansalaisaloite-initiatives.json.gz",
+   "sha256": "3536a9b6a7fd754cb4a53296b1a915d4c636658f3c6273e353b3cf008bcaeeaa",
+   "snapshotKey": "snapshots/2026-12-18/kansalaisaloite-initiatives.json.gz",
    "source": "kansalaisaloite-initiatives",
    "url": "https://www.kansalaisaloite.fi/api/v1/initiatives"
   },
   {
-   "bytes": 705224,
-   "fetchedAt": "2026-12-17T07:40:09.060Z",
+   "bytes": 704651,
+   "fetchedAt": "2026-12-18T01:46:19.171Z",
    "httpStatus": 200,
-   "note": "Finnish head offices from the export of 2026-12-16T21:00:00.027+00:00 (18292 organisations, 120667712 bytes, SHA-256 cf2072deac0c0e554bd63f3513ee83ec78a30c37e9558ed5cb1e8b85ee5d9d69).",
+   "note": "Finnish head offices from the export of 2026-12-17T21:00:00.029+00:00 (18280 organisations, 120624160 bytes, SHA-256 6d460b3e77b6ef0e39aa9590336afcacdc468c05fe8802d10eb85cfa615a9094).",
    "ok": true,
-   "records": 398,
-   "sha256": "25f6ece5318b406ef9ead04317e882a1ca46e2ce63b314a21ece7f75ed816b3c",
-   "snapshotKey": "snapshots/2026-12-17/eu-register.json.gz",
+   "records": 397,
+   "sha256": "dc6eada2ff8fea93666c41b93ba40290dbba0d049ad2d9428046f22f219f9a78",
+   "snapshotKey": "snapshots/2026-12-18/eu-register.json.gz",
    "source": "eu-register",
    "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest"
   },
   {
-   "fetchedAt": "2026-12-17T07:40:39.281Z",
+   "fetchedAt": "2026-12-18T01:46:30.178Z",
+   "note": "Feeds not reached: iltalehti (fetch failed).",
    "ok": true,
+   "partial": true,
    "records": 12,
    "source": "news",
    "url": "https://www.vtv.fi/feed/ https://www.hs.fi/rss/politiikka.xml https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_UUTISET https://www.iltalehti.fi/rss/uutiset.xml https://www.verkkouutiset.fi/feed/"
   },
   {
-   "fetchedAt": "2026-12-17T07:46:44.160Z",
-   "note": "Rotating refresh: 700 of 1384 business IDs, 0 failed.",
+   "fetchedAt": "2026-12-18T01:53:38.979Z",
+   "note": "Rotating refresh: 700 of 1384 business IDs, 46 failed (network: 46); stopped after 46 failures in a row.",
    "ok": true,
    "partial": true,
-   "records": 352,
+   "records": 10,
    "source": "prh-ytj",
    "url": "https://avoindata.prh.fi/opendata-ytj-api/v3"
   }

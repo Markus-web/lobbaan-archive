@@ -133245,7 +133245,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-07-22",
-    "title": "PharmaHelp"
+    "title": "Pharmalab"
    },
    {
     "createdAt": "2025-07-22",
@@ -133253,11 +133253,11 @@
    },
    {
     "createdAt": "2025-07-22",
-    "title": "Pharmalab"
+    "title": "Apteekkilaboratorio"
    },
    {
     "createdAt": "2025-07-22",
-    "title": "Apteekkilaboratorio"
+    "title": "PharmaHelp"
    }
   ],
   "term": {
@@ -133349,15 +133349,15 @@
    },
    {
     "createdAt": "2026-07-01",
+    "title": "Pharmalab"
+   },
+   {
+    "createdAt": "2026-07-01",
     "title": "PharmaHelp"
    },
    {
     "createdAt": "2026-07-01",
     "title": "KauPharma"
-   },
-   {
-    "createdAt": "2026-07-01",
-    "title": "Pharmalab"
    }
   ],
   "term": {
@@ -173519,39 +173519,6 @@
   "useForExit": false
  },
  {
-  "activityAmount": "minimal",
-  "activityNotificationDate": "2025-08-04",
-  "companyId": "3202685-4",
-  "companyName": "Bamla Agency Oy",
-  "companyType": "company_id",
-  "createdAt": "2025-08-04",
-  "diaryNumber": "BAM-25-3351-T",
-  "id": 3351,
-  "isEdited": false,
-  "isOnlyFinancials": false,
-  "isOverdue": false,
-  "mainIndustry": "Suhdetoiminta ja viestintä",
-  "otherCompanyId": null,
-  "previousYearFinancials": null,
-  "reportingEndDate": null,
-  "reportingStartDate": null,
-  "supplementaryCompanyNames": [],
-  "term": {
-   "collectFinancials": false,
-   "createdAt": "2024-06-20",
-   "id": 3,
-   "reportingEndDate": "2025-06-30T00:00:00.000Z",
-   "reportingPeriodOngoing": false,
-   "reportingStartDate": "2025-01-01T00:00:00.000Z",
-   "signUpEndDate": "2025-08-31T00:00:00.000Z",
-   "signUpStartDate": "2025-07-01T00:00:00.000Z",
-   "status": "closed"
-  },
-  "termId": 3,
-  "topics": [],
-  "useForExit": false
- },
- {
   "activityAmount": "many",
   "activityNotificationDate": "2026-02-19",
   "companyId": "3202685-4",
@@ -173603,22 +173570,72 @@
  },
  {
   "activityAmount": "many",
+  "activityNotificationDate": "2025-08-04",
+  "companyId": "3202685-4",
+  "companyName": "Bamla Agency Oy",
+  "companyType": "company_id",
+  "createdAt": "2026-12-17",
+  "diaryNumber": "BAM-26-8575-T",
+  "id": 8575,
+  "isEdited": true,
+  "isOnlyFinancials": false,
+  "isOverdue": false,
+  "mainIndustry": "Suhdetoiminta ja viestintä",
+  "otherCompanyId": null,
+  "previousYearFinancials": null,
+  "reportingEndDate": null,
+  "reportingStartDate": null,
+  "supplementaryCompanyNames": [],
+  "term": {
+   "collectFinancials": false,
+   "createdAt": "2024-06-20",
+   "id": 3,
+   "reportingEndDate": "2025-06-30T00:00:00.000Z",
+   "reportingPeriodOngoing": false,
+   "reportingStartDate": "2025-01-01T00:00:00.000Z",
+   "signUpEndDate": "2025-08-31T00:00:00.000Z",
+   "signUpStartDate": "2025-07-01T00:00:00.000Z",
+   "status": "closed"
+  },
+  "termId": 3,
+  "topics": [
+   {
+    "activityNotificationId": 8575,
+    "activityType": "guidance",
+    "contactTopicOther": "Datakeskusten toimintaympäristöön, investointeihin, sähköverotukseen, energiankäyttöön ja luvitukseen liittyvän lainsäädännön ja poliittisen päätöksenteon seuranta sekä vaikuttamistoiminnan strateginen neuvonta.",
+    "contactTopicProject": null,
+    "contactTopicType": "other",
+    "contactedTargets": [],
+    "createdAt": "2026-12-17",
+    "customerCompanyId": "2541661-9",
+    "customerCompanyName": "Nebius DC Oy",
+    "customerOtherCompanyId": "",
+    "customerSupplementaryCompanyNames": [],
+    "id": 35676,
+    "supportQuality": "Lainsäädäntöhankkeiden ja poliittisen päätöksenteon seuranta, muutosten ja niiden vaikutusten analysointi sekä asiakkaan neuvonta yhteiskuntasuhteissa, sidosryhmätyössä ja vaikuttamisviestinnässä.",
+    "title": null
+   }
+  ],
+  "useForExit": false
+ },
+ {
+  "activityAmount": "many",
   "activityNotificationDate": "2026-08-31",
   "companyId": "3202685-4",
   "companyName": "Bamla Oy",
   "companyType": "company_id",
-  "createdAt": "2026-08-31",
-  "diaryNumber": "BAM-26-7972-T",
-  "id": 7972,
-  "isEdited": false,
+  "createdAt": "2026-12-17",
+  "diaryNumber": "BAM-26-8576-T",
+  "id": 8576,
+  "isEdited": true,
   "isOnlyFinancials": false,
   "isOverdue": false,
   "mainIndustry": "Suhdetoiminta ja viestintä",
   "otherCompanyId": null,
   "previousYearFinancials": {
-   "activityNotificationId": 7972,
-   "createdAt": "2026-08-31",
-   "id": 537,
+   "activityNotificationId": 8576,
+   "createdAt": "2026-12-17",
+   "id": 767,
    "lobbying": {
     "employeeTotal": 3,
     "externalLobbyingGuidanceCosts": 0,
@@ -173627,7 +173644,7 @@
     "representationCosts": "less_than_1000"
    },
    "lobbyingGuidance": {
-    "revenue": null
+    "revenue": 6237
    }
   },
   "reportingEndDate": null,
@@ -173647,50 +173664,50 @@
   "termId": 5,
   "topics": [
    {
-    "activityNotificationId": 7972,
+    "activityNotificationId": 8576,
     "activityType": "guidance",
     "contactTopicOther": "Datakeskusten toimintaympäristöön vaikuttavan päätöksenteon, sääntelyn ja verotuksen kehityksen seuraaminen ja analysoiminen.",
     "contactTopicProject": null,
     "contactTopicType": "other",
     "contactedTargets": [],
-    "createdAt": "2026-08-31",
+    "createdAt": "2026-12-17",
     "customerCompanyId": "2541661-9",
     "customerCompanyName": "Nebius DC Oy",
     "customerOtherCompanyId": "",
     "customerSupplementaryCompanyNames": [],
-    "id": 34030,
+    "id": 35677,
     "supportQuality": "Ajantasaisen tilannekuvan tuottaminen, raportoiminen ja asiakkaan sidosryhmätyön tukeminen.",
     "title": null
    },
    {
-    "activityNotificationId": 7972,
+    "activityNotificationId": 8576,
     "activityType": "guidance",
     "contactTopicOther": "Kansallinen tekoälyopetussuunnitelma ja -osaamisstrategia.",
     "contactTopicProject": null,
     "contactTopicType": "other",
     "contactedTargets": [],
-    "createdAt": "2026-08-31",
+    "createdAt": "2026-12-17",
     "customerCompanyId": "1629284-5",
     "customerCompanyName": "Reaktor Innovations Oy",
     "customerOtherCompanyId": "",
     "customerSupplementaryCompanyNames": [],
-    "id": 34031,
+    "id": 35678,
     "supportQuality": "Ajantasaisen tilannekuvan tuottaminen, raportoiminen ja asiakkaan sidosryhmätyön tukeminen.",
     "title": null
    },
    {
-    "activityNotificationId": 7972,
+    "activityNotificationId": 8576,
     "activityType": "guidance",
     "contactTopicOther": "Startupeiden toimintaympäristöön vaikuttavan päätöksenteon, sääntelyn ja verotuksen kehityksen seuraaminen ja analysoiminen.",
     "contactTopicProject": null,
     "contactTopicType": "other",
     "contactedTargets": [],
-    "createdAt": "2026-08-31",
+    "createdAt": "2026-12-17",
     "customerCompanyId": "2760866-5",
     "customerCompanyName": "Startup Maria Oy",
     "customerOtherCompanyId": "",
     "customerSupplementaryCompanyNames": [],
-    "id": 34032,
+    "id": 35679,
     "supportQuality": "Ajantasaisen tilannekuvan tuottaminen ja asiakkaan sidosryhmätyön tukeminen.",
     "title": null
    }
@@ -203131,11 +203148,11 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-08-20",
-    "title": "Blue Energies Consulting"
+    "title": "Blue Energies Solutions"
    },
    {
     "createdAt": "2026-08-20",
-    "title": "Blue Energies Solutions"
+    "title": "Blue Energies Consulting"
    }
   ],
   "term": {
@@ -378137,15 +378154,15 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-08-26",
+    "title": "Evision Smart Maintenance"
+   },
+   {
+    "createdAt": "2026-08-26",
     "title": "Evision Analyses"
    },
    {
     "createdAt": "2026-08-26",
     "title": "Evision Infrastructure"
-   },
-   {
-    "createdAt": "2026-08-26",
-    "title": "Evision Smart Maintenance"
    }
   ],
   "term": {
@@ -404179,15 +404196,15 @@
    },
    {
     "createdAt": "2025-07-22",
-    "title": "Fintraffic VTS"
-   },
-   {
-    "createdAt": "2025-07-22",
     "title": "VTS Finland"
    },
    {
     "createdAt": "2025-07-22",
     "title": "VTS Centre"
+   },
+   {
+    "createdAt": "2025-07-22",
+    "title": "Fintraffic VTS"
    }
   ],
   "term": {
@@ -404225,19 +404242,19 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-07-22",
-    "title": "Fintraffic ANS"
-   },
-   {
-    "createdAt": "2025-07-22",
     "title": "ANS Finland"
    },
    {
     "createdAt": "2025-07-22",
-    "title": "Avia College"
+    "title": "Fintraffic ANS"
    },
    {
     "createdAt": "2025-07-22",
     "title": "Air Navigation Services Finland"
+   },
+   {
+    "createdAt": "2025-07-22",
+    "title": "Avia College"
    }
   ],
   "term": {
@@ -415694,63 +415711,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-08-29",
-    "title": "Hello Shop"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Hello Snack"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Helsinki Airport Parking"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Helsinki Airport"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Helsinki Airport Snowhow"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Hello Café"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Hello Bar"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Hello Restaurant"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Hello Parking"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Hello Hotel"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Hello Services"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Kemi Airport"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Kokkola Airport"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Kokkola-Pietarsaari Airport"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Mariehamn Airport"
+    "title": "Savonlinna Airport"
    },
    {
     "createdAt": "2025-08-29",
@@ -415802,10 +415763,6 @@
    },
    {
     "createdAt": "2025-08-29",
-    "title": "Pori Airport"
-   },
-   {
-    "createdAt": "2025-08-29",
     "title": "AVIA Bistro"
    },
    {
@@ -415818,7 +415775,51 @@
    },
    {
     "createdAt": "2025-08-29",
+    "title": "Hello Café"
+   },
+   {
+    "createdAt": "2025-08-29",
     "title": "Hello Bistro"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Hello Bar"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Hello Restaurant"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Hello Parking"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Hello Hotel"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Hello Services"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Hello Shop"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Hello Snack"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Helsinki Airport Parking"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Helsinki Airport"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Helsinki Airport Snowhow"
    },
    {
     "createdAt": "2025-08-29",
@@ -415850,23 +415851,11 @@
    },
    {
     "createdAt": "2025-08-29",
-    "title": "Rovaniemi Airport"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Savonlinna Airport"
-   },
-   {
-    "createdAt": "2025-08-29",
     "title": "Finavia SnowHow"
    },
    {
     "createdAt": "2025-08-29",
     "title": "Ivalo Airport"
-   },
-   {
-    "createdAt": "2025-08-29",
-    "title": "Vaasa Airport"
    },
    {
     "createdAt": "2025-08-29",
@@ -415879,6 +415868,34 @@
    {
     "createdAt": "2025-08-29",
     "title": "Kajaani Airport"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Kemi Airport"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Kokkola Airport"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Kokkola-Pietarsaari Airport"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Mariehamn Airport"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Pori Airport"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Rovaniemi Airport"
+   },
+   {
+    "createdAt": "2025-08-29",
+    "title": "Vaasa Airport"
    }
   ],
   "term": {
@@ -424838,7 +424855,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-07-21",
-    "title": "VTS Centre"
+    "title": "Fintraffic VTS"
    },
    {
     "createdAt": "2026-07-21",
@@ -424846,11 +424863,11 @@
    },
    {
     "createdAt": "2026-07-21",
-    "title": "Fintraffic VTS"
+    "title": "VTS Finland"
    },
    {
     "createdAt": "2026-07-21",
-    "title": "VTS Finland"
+    "title": "VTS Centre"
    }
   ],
   "term": {
@@ -424997,19 +425014,19 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-07-28",
-    "title": "Air Navigation Services Finland"
-   },
-   {
-    "createdAt": "2026-07-28",
-    "title": "ANS Finland"
-   },
-   {
-    "createdAt": "2026-07-28",
     "title": "Avia College"
    },
    {
     "createdAt": "2026-07-28",
     "title": "Fintraffic ANS"
+   },
+   {
+    "createdAt": "2026-07-28",
+    "title": "Air Navigation Services Finland"
+   },
+   {
+    "createdAt": "2026-07-28",
+    "title": "ANS Finland"
    }
   ],
   "term": {
@@ -434461,47 +434478,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-08-28",
-    "title": "Savonlinna Airport"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Vaasa Airport"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Finnish Airports System FAS"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Avia Net Finland"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Finavia Group"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "CA Group"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "CIVIL AVIATION GROUP FINLAND"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Aviapro"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "AVIA"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "AVIA Cafe"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "AVIA Shop"
+    "title": "Tampere Airport"
    },
    {
     "createdAt": "2026-08-28",
@@ -434510,6 +434487,54 @@
    {
     "createdAt": "2026-08-28",
     "title": "Hello Bar"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "AVIA Shop"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "AVIA Cafe"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "AVIA"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Aviapro"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Kuusamo Airport"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "CIVIL AVIATION GROUP FINLAND"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Airport SnowHow Finland"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Finavia SnowHow"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "CA Group"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Finavia Group"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Avia Net Finland"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Finnish Airports System FAS"
    },
    {
     "createdAt": "2026-08-28",
@@ -434530,54 +434555,6 @@
    {
     "createdAt": "2026-08-28",
     "title": "Hello Shop"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Hello Snack"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Helsinki Airport Parking"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Helsinki Airport"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Helsinki Airport Snowhow"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Kuopio Airport"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Kittilä Airport"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Turku Airport"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Tampere Airport"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Oulu Airport"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Kuusamo Airport"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Airport SnowHow Finland"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Finavia SnowHow"
    },
    {
     "createdAt": "2026-08-28",
@@ -434646,6 +434623,46 @@
    {
     "createdAt": "2026-08-28",
     "title": "Rovaniemi Airport"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Savonlinna Airport"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Vaasa Airport"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Oulu Airport"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Turku Airport"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Kittilä Airport"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Kuopio Airport"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Helsinki Airport Snowhow"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Helsinki Airport"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Helsinki Airport Parking"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Hello Snack"
    }
   ],
   "term": {
@@ -602529,7 +602546,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-08-26",
-    "title": "JAMK"
+    "title": "JAMK University of Applied Sciences"
    },
    {
     "createdAt": "2025-08-26",
@@ -602537,7 +602554,7 @@
    },
    {
     "createdAt": "2025-08-26",
-    "title": "JAMK University of Applied Sciences"
+    "title": "JAMK"
    }
   ],
   "term": {
@@ -602786,7 +602803,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-08-24",
-    "title": "JAMK"
+    "title": "JAMK University of Applied Sciences"
    },
    {
     "createdAt": "2026-08-24",
@@ -602794,7 +602811,7 @@
    },
    {
     "createdAt": "2026-08-24",
-    "title": "JAMK University of Applied Sciences"
+    "title": "JAMK"
    }
   ],
   "term": {
@@ -685749,15 +685766,15 @@
    },
    {
     "createdAt": "2025-08-28",
+    "title": "Yrittäjäinvakuutus-Fennia"
+   },
+   {
+    "createdAt": "2025-08-28",
     "title": "Företagarens Fennia"
    },
    {
     "createdAt": "2025-08-28",
     "title": "Entrepreneur's Fennia"
-   },
-   {
-    "createdAt": "2025-08-28",
-    "title": "Yrittäjäinvakuutus-Fennia"
    }
   ],
   "term": {
@@ -978929,15 +978946,15 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-08-13",
+    "title": "Kemiart Liners"
+   },
+   {
+    "createdAt": "2025-08-13",
     "title": "M-real"
    },
    {
     "createdAt": "2025-08-13",
     "title": "Metsä-Serla"
-   },
-   {
-    "createdAt": "2025-08-13",
-    "title": "Kemiart Liners"
    }
   ],
   "term": {
@@ -990282,7 +990299,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-08-28",
-    "title": "Outotec"
+    "title": "Metso Outotec"
    },
    {
     "createdAt": "2025-08-28",
@@ -990290,7 +990307,7 @@
    },
    {
     "createdAt": "2025-08-28",
-    "title": "Metso Outotec"
+    "title": "Outotec"
    }
   ],
   "term": {
@@ -990328,7 +990345,11 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-08-28",
-    "title": "Outotec (Filters)"
+    "title": "Outotec (Finland)"
+   },
+   {
+    "createdAt": "2025-08-28",
+    "title": "Nordberg-Lokomo"
    },
    {
     "createdAt": "2025-08-28",
@@ -990344,19 +990365,7 @@
    },
    {
     "createdAt": "2025-08-28",
-    "title": "Nordberg-Lokomo"
-   },
-   {
-    "createdAt": "2025-08-28",
-    "title": "Metso Shared Services"
-   },
-   {
-    "createdAt": "2025-08-28",
-    "title": "Outotec (Finland)"
-   },
-   {
-    "createdAt": "2025-08-28",
-    "title": "Metso Minerals"
+    "title": "Larox"
    },
    {
     "createdAt": "2025-08-28",
@@ -990364,7 +990373,15 @@
    },
    {
     "createdAt": "2025-08-28",
-    "title": "Larox"
+    "title": "Metso Minerals"
+   },
+   {
+    "createdAt": "2025-08-28",
+    "title": "Outotec (Filters)"
+   },
+   {
+    "createdAt": "2025-08-28",
+    "title": "Metso Shared Services"
    }
   ],
   "term": {
@@ -1001636,35 +1001653,11 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-08-28",
-    "title": "Nordberg Group"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Metso Outotec Finland"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Larox"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Numcore"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Metso Minerals"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Outotec (Filters)"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Outotec (Finland)"
-   },
-   {
-    "createdAt": "2026-08-28",
     "title": "Metso Shared Services"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Lokomo Steels"
    },
    {
     "createdAt": "2026-08-28",
@@ -1001672,7 +1001665,31 @@
    },
    {
     "createdAt": "2026-08-28",
-    "title": "Lokomo Steels"
+    "title": "Nordberg Group"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Outotec (Finland)"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Outotec (Filters)"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Metso Minerals"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Numcore"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Larox"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Metso Outotec Finland"
    }
   ],
   "term": {
@@ -1120244,15 +1120261,15 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-08-14",
-    "title": "EvoCarbon"
-   },
-   {
-    "createdAt": "2025-08-14",
     "title": "EvoEnergy"
    },
    {
     "createdAt": "2025-08-14",
     "title": "Outokumpu EvoEnergy"
+   },
+   {
+    "createdAt": "2025-08-14",
+    "title": "EvoCarbon"
    }
   ],
   "term": {
@@ -1576642,7 +1576659,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-08-19",
-    "title": "Suomen Latu Paloheinä"
+    "title": "Suomen Latu Kiilopää"
    },
    {
     "createdAt": "2025-08-19",
@@ -1576650,7 +1576667,7 @@
    },
    {
     "createdAt": "2025-08-19",
-    "title": "Suomen Latu Kiilopää"
+    "title": "Suomen Latu Paloheinä"
    }
   ],
   "term": {
@@ -1668058,10 +1668075,6 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-01-02",
-    "title": "Yliopistokirjakauppa University Bookstore Finland"
-   },
-   {
-    "createdAt": "2026-01-02",
     "title": "Info Kirja-Kärkkäinen"
    },
    {
@@ -1668074,19 +1668087,11 @@
    },
    {
     "createdAt": "2026-01-02",
+    "title": "LK - Lukiolaisten kirjakauppa"
+   },
+   {
+    "createdAt": "2026-01-02",
     "title": "Pinkka"
-   },
-   {
-    "createdAt": "2026-01-02",
-    "title": "Jamera"
-   },
-   {
-    "createdAt": "2026-01-02",
-    "title": "LK - Gymnasiebokhandeln"
-   },
-   {
-    "createdAt": "2026-01-02",
-    "title": "Jamera Networks"
    },
    {
     "createdAt": "2026-01-02",
@@ -1668094,7 +1668099,19 @@
    },
    {
     "createdAt": "2026-01-02",
-    "title": "LK - Lukiolaisten kirjakauppa"
+    "title": "LK - Gymnasiebokhandeln"
+   },
+   {
+    "createdAt": "2026-01-02",
+    "title": "Yliopistokirjakauppa University Bookstore Finland"
+   },
+   {
+    "createdAt": "2026-01-02",
+    "title": "Jamera Networks"
+   },
+   {
+    "createdAt": "2026-01-02",
+    "title": "Jamera"
    }
   ],
   "term": {
@@ -1875745,7 +1875762,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-10-02",
-    "title": "Suomen Latu Paloheinä"
+    "title": "Suomen Latu ry"
    },
    {
     "createdAt": "2026-10-02",
@@ -1875753,7 +1875770,7 @@
    },
    {
     "createdAt": "2026-10-02",
-    "title": "Suomen Latu ry"
+    "title": "Suomen Latu Paloheinä"
    }
   ],
   "term": {
@@ -2056055,7 +2056072,67 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-08-21",
-    "title": "Visma eAccounting"
+    "title": "Clento"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "ePasseli"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Fikuro"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "DigitalBooker"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Netvisor Pro"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Netvisor KYC"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Accode"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Fivaldi"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "FabricAI"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Visma ePasseli"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Solanum"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Visma Avendo"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Karhu Palvelut"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Passeli Merit"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Verkkolaskut.fi"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Visma Passeli"
    },
    {
     "createdAt": "2026-08-21",
@@ -2056075,71 +2056152,11 @@
    },
    {
     "createdAt": "2026-08-21",
-    "title": "Clento"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Fivaldi"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "FabricAI"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Accode"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Netvisor KYC"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Netvisor Pro"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "DigitalBooker"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Fikuro"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "ePasseli"
+    "title": "Visma eAccounting"
    },
    {
     "createdAt": "2026-08-21",
     "title": "Passeli Ohjelmat"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Visma Passeli"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Verkkolaskut.fi"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Passeli Merit"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Karhu Palvelut"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Visma Avendo"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Solanum"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Visma ePasseli"
    }
   ],
   "term": {
@@ -2071501,11 +2071518,11 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-09-02",
-    "title": "XD Solutions"
+    "title": "XD Ventures"
    },
    {
     "createdAt": "2025-09-02",
-    "title": "XD Ventures"
+    "title": "XD Solutions"
    }
   ],
   "term": {
@@ -2071585,11 +2071602,11 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-03-04",
-    "title": "XD Ventures"
+    "title": "XD Solutions"
    },
    {
     "createdAt": "2026-03-04",
-    "title": "XD Solutions"
+    "title": "XD Ventures"
    }
   ],
   "term": {
