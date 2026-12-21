@@ -1,14 +1,14 @@
 {
  "archiveRepo": "https://github.com/Markus-web/lobbaan-archive",
  "changes": {
-  "edited": 1
+  "edited": 12
  },
  "date": "2026-12-21",
- "generatedAt": "2026-12-21T01:45:17.209Z",
+ "generatedAt": "2026-12-21T07:42:35.167Z",
  "sources": [
   {
    "bytes": 1372115,
-   "fetchedAt": "2026-12-21T01:45:17.209Z",
+   "fetchedAt": "2026-12-21T07:42:35.167Z",
    "httpStatus": 200,
    "ok": true,
    "records": 1394,
@@ -19,7 +19,7 @@
   },
   {
    "bytes": 36723919,
-   "fetchedAt": "2026-12-21T01:45:23.289Z",
+   "fetchedAt": "2026-12-21T07:42:47.134Z",
    "httpStatus": 200,
    "note": "Bulk endpoint failed (HTTP 500); assembled from 6 per-term endpoints.",
    "ok": true,
@@ -31,7 +31,7 @@
   },
   {
    "bytes": 60008,
-   "fetchedAt": "2026-12-21T01:46:10.620Z",
+   "fetchedAt": "2026-12-21T07:43:42.926Z",
    "httpStatus": 200,
    "ok": true,
    "records": 82,
@@ -42,7 +42,7 @@
   },
   {
    "bytes": 2,
-   "fetchedAt": "2026-12-21T01:46:10.662Z",
+   "fetchedAt": "2026-12-21T07:43:43.154Z",
    "httpStatus": 200,
    "note": "Implausibly few records; removals not inferred.",
    "ok": true,
@@ -55,7 +55,7 @@
   },
   {
    "bytes": 1744,
-   "fetchedAt": "2026-12-21T01:46:10.684Z",
+   "fetchedAt": "2026-12-21T07:43:43.355Z",
    "httpStatus": 200,
    "ok": true,
    "records": 6,
@@ -66,7 +66,7 @@
   },
   {
    "bytes": 2962683,
-   "fetchedAt": "2026-12-21T01:46:10.705Z",
+   "fetchedAt": "2026-12-21T07:43:43.557Z",
    "httpStatus": 200,
    "ok": true,
    "records": 4551,
@@ -77,17 +77,17 @@
   },
   {
    "bytes": 1654115,
-   "fetchedAt": "2026-12-21T01:46:11.766Z",
+   "fetchedAt": "2026-12-21T07:43:45.446Z",
    "ok": true,
    "records": 1967,
-   "sha256": "41ef1c6cf22e23a7d5cefd10327c6f03d6070a42fef0b926a732dd35c1f66975",
+   "sha256": "30f9903cd28748a95349ce0e37f06e978d2ba17cc37748177a34d6c0d8ff6fc9",
    "snapshotKey": "snapshots/2026-12-21/kansalaisaloite-initiatives.json.gz",
    "source": "kansalaisaloite-initiatives",
    "url": "https://www.kansalaisaloite.fi/api/v1/initiatives"
   },
   {
    "bytes": 704710,
-   "fetchedAt": "2026-12-21T01:46:13.670Z",
+   "fetchedAt": "2026-12-21T07:43:58.907Z",
    "httpStatus": 200,
    "note": "Finnish head offices from the export of 2026-12-20T21:00:00.048+00:00 (18251 organisations, 120502358 bytes, SHA-256 a281d05e403c38f48214f46bca8c1bc546b2684cc219c3d07d1af2ba6e1fde31).",
    "ok": true,
@@ -98,20 +98,18 @@
    "url": "https://ec.europa.eu/transparencyregister/public/files/ODP/download/XML/latest"
   },
   {
-   "fetchedAt": "2026-12-21T01:46:56.827Z",
-   "note": "Feeds not reached: iltalehti (fetch failed).",
+   "fetchedAt": "2026-12-21T07:44:35.329Z",
    "ok": true,
-   "partial": true,
    "records": 12,
    "source": "news",
    "url": "https://www.vtv.fi/feed/ https://www.hs.fi/rss/politiikka.xml https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_UUTISET https://www.iltalehti.fi/rss/uutiset.xml https://www.verkkouutiset.fi/feed/"
   },
   {
-   "fetchedAt": "2026-12-21T01:54:14.314Z",
-   "note": "Rotating refresh: 700 of 1384 business IDs, 47 failed (network: 47); stopped after 47 failures in a row.",
+   "fetchedAt": "2026-12-21T07:51:03.049Z",
+   "note": "Rotating refresh: 700 of 1384 business IDs, 0 failed.",
    "ok": true,
    "partial": true,
-   "records": 14,
+   "records": 352,
    "source": "prh-ytj",
    "url": "https://avoindata.prh.fi/opendata-ytj-api/v3"
   }
