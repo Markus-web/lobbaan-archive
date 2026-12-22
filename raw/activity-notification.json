@@ -209703,6 +209703,39 @@
   "useForExit": false
  },
  {
+  "activityAmount": "none",
+  "activityNotificationDate": "2026-12-21",
+  "companyId": "3431646-8",
+  "companyName": "Bucket Agency Oy",
+  "companyType": "company_id",
+  "createdAt": "2026-12-21",
+  "diaryNumber": "BUC-26-8578-T",
+  "id": 8578,
+  "isEdited": false,
+  "isOnlyFinancials": false,
+  "isOverdue": true,
+  "mainIndustry": "Suhdetoiminta ja viestintä",
+  "otherCompanyId": null,
+  "previousYearFinancials": null,
+  "reportingEndDate": null,
+  "reportingStartDate": null,
+  "supplementaryCompanyNames": [],
+  "term": {
+   "collectFinancials": true,
+   "createdAt": "2024-06-20",
+   "id": 5,
+   "reportingEndDate": "2026-06-30T00:00:00.000Z",
+   "reportingPeriodOngoing": false,
+   "reportingStartDate": "2026-01-01T00:00:00.000Z",
+   "signUpEndDate": "2026-08-31T00:00:00.000Z",
+   "signUpStartDate": "2026-07-01T00:00:00.000Z",
+   "status": "closed"
+  },
+  "termId": 5,
+  "topics": [],
+  "useForExit": false
+ },
+ {
   "activityAmount": "many",
   "activityNotificationDate": "2025-08-29",
   "companyId": "0114710-0",
@@ -434478,39 +434511,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-08-28",
-    "title": "Tampere Airport"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "AVIA Restaurant"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Hello Bar"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "AVIA Shop"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "AVIA Cafe"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "AVIA"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Aviapro"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Kuusamo Airport"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "CIVIL AVIATION GROUP FINLAND"
+    "title": "Finnish Airports System FAS"
    },
    {
     "createdAt": "2026-08-28",
@@ -434519,42 +434520,6 @@
    {
     "createdAt": "2026-08-28",
     "title": "Finavia SnowHow"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "CA Group"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Finavia Group"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Avia Net Finland"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Finnish Airports System FAS"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Hello Restaurant"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Hello Parking"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Hello Hotel"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Hello Services"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Hello Shop"
    },
    {
     "createdAt": "2026-08-28",
@@ -434634,7 +434599,15 @@
    },
    {
     "createdAt": "2026-08-28",
+    "title": "Kuusamo Airport"
+   },
+   {
+    "createdAt": "2026-08-28",
     "title": "Oulu Airport"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Tampere Airport"
    },
    {
     "createdAt": "2026-08-28",
@@ -434663,6 +434636,66 @@
    {
     "createdAt": "2026-08-28",
     "title": "Hello Snack"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Hello Shop"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Hello Services"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Hello Hotel"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Hello Parking"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Hello Restaurant"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Hello Bar"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "AVIA Restaurant"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "AVIA Shop"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "AVIA Cafe"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "AVIA"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Aviapro"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "CIVIL AVIATION GROUP FINLAND"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "CA Group"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Finavia Group"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Avia Net Finland"
    }
   ],
   "term": {
@@ -602803,11 +602836,11 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-08-24",
-    "title": "JAMK University of Applied Sciences"
+    "title": "JUA"
    },
    {
     "createdAt": "2026-08-24",
-    "title": "JUA"
+    "title": "JAMK University of Applied Sciences"
    },
    {
     "createdAt": "2026-08-24",
@@ -1001653,23 +1001686,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-08-28",
-    "title": "Metso Shared Services"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Lokomo Steels"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Nordberg-Lokomo"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Nordberg Group"
-   },
-   {
-    "createdAt": "2026-08-28",
-    "title": "Outotec (Finland)"
+    "title": "Metso Outotec Finland"
    },
    {
     "createdAt": "2026-08-28",
@@ -1001681,15 +1001698,31 @@
    },
    {
     "createdAt": "2026-08-28",
+    "title": "Outotec (Finland)"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Metso Shared Services"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Nordberg Group"
+   },
+   {
+    "createdAt": "2026-08-28",
+    "title": "Nordberg-Lokomo"
+   },
+   {
+    "createdAt": "2026-08-28",
     "title": "Numcore"
    },
    {
     "createdAt": "2026-08-28",
-    "title": "Larox"
+    "title": "Lokomo Steels"
    },
    {
     "createdAt": "2026-08-28",
-    "title": "Metso Outotec Finland"
+    "title": "Larox"
    }
   ],
   "term": {
@@ -1002374,7 +1002407,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-08-28",
-    "title": "Kemiart Liners"
+    "title": "M-real"
    },
    {
     "createdAt": "2026-08-28",
@@ -1002382,7 +1002415,7 @@
    },
    {
     "createdAt": "2026-08-28",
-    "title": "M-real"
+    "title": "Kemiart Liners"
    }
   ],
   "term": {
@@ -1668075,6 +1668108,10 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-01-02",
+    "title": "Jamera"
+   },
+   {
+    "createdAt": "2026-01-02",
     "title": "Info Kirja-Kärkkäinen"
    },
    {
@@ -1668087,11 +1668124,11 @@
    },
    {
     "createdAt": "2026-01-02",
-    "title": "LK - Lukiolaisten kirjakauppa"
+    "title": "Pinkka"
    },
    {
     "createdAt": "2026-01-02",
-    "title": "Pinkka"
+    "title": "LK - Lukiolaisten kirjakauppa"
    },
    {
     "createdAt": "2026-01-02",
@@ -1668108,10 +1668145,6 @@
    {
     "createdAt": "2026-01-02",
     "title": "Jamera Networks"
-   },
-   {
-    "createdAt": "2026-01-02",
-    "title": "Jamera"
    }
   ],
   "term": {
@@ -1875762,15 +1875795,15 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-10-02",
+    "title": "Suomen Latu Paloheinä"
+   },
+   {
+    "createdAt": "2026-10-02",
     "title": "Suomen Latu ry"
    },
    {
     "createdAt": "2026-10-02",
     "title": "Suomen Latu Kiilopää"
-   },
-   {
-    "createdAt": "2026-10-02",
-    "title": "Suomen Latu Paloheinä"
    }
   ],
   "term": {
@@ -1895880,11 +1895913,11 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-10-14",
-    "title": "Helsingin Taksi-Data"
+    "title": "Taksi Finland Group"
    },
    {
     "createdAt": "2026-10-14",
-    "title": "Taksi Finland Group"
+    "title": "Helsingin Taksi-Data"
    }
   ],
   "term": {
@@ -2056072,67 +2056105,15 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2026-08-21",
+    "title": "Visma Passeli"
+   },
+   {
+    "createdAt": "2026-08-21",
     "title": "Clento"
    },
    {
     "createdAt": "2026-08-21",
-    "title": "ePasseli"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Fikuro"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "DigitalBooker"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Netvisor Pro"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Netvisor KYC"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Accode"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Fivaldi"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "FabricAI"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Visma ePasseli"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Solanum"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Visma Avendo"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Karhu Palvelut"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Passeli Merit"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Verkkolaskut.fi"
-   },
-   {
-    "createdAt": "2026-08-21",
-    "title": "Visma Passeli"
+    "title": "Passeli Ohjelmat"
    },
    {
     "createdAt": "2026-08-21",
@@ -2056144,7 +2056125,51 @@
    },
    {
     "createdAt": "2026-08-21",
+    "title": "Fivaldi"
+   },
+   {
+    "createdAt": "2026-08-21",
     "title": "Valueframe"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "FabricAI"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Accode"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Netvisor KYC"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Visma Avendo"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Passeli Merit"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Verkkolaskut.fi"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Karhu Palvelut"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Netvisor Pro"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "DigitalBooker"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Fikuro"
    },
    {
     "createdAt": "2026-08-21",
@@ -2056152,11 +2056177,19 @@
    },
    {
     "createdAt": "2026-08-21",
+    "title": "ePasseli"
+   },
+   {
+    "createdAt": "2026-08-21",
+    "title": "Visma ePasseli"
+   },
+   {
+    "createdAt": "2026-08-21",
     "title": "Visma eAccounting"
    },
    {
     "createdAt": "2026-08-21",
-    "title": "Passeli Ohjelmat"
+    "title": "Solanum"
    }
   ],
   "term": {
