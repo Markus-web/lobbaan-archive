@@ -37,7 +37,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "9b4e95dd2092f1e47b3617674f9797dee9be7e48051a18e5593cd267e86382c1",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "none",
+      "activityNotificationDate": "2025-03-27",
+      "companyId": "0844343-9",
+      "companyName": "MedTech Palvelut MP Oy",
+      "companyType": "company_id",
+      "createdAt": "2025-03-27",
+      "diaryNumber": "MED-25-2974-T",
+      "id": 2974,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Messujen ja kongressien järjestäminen",
+      "otherCompanyId": null,
+      "reportingEndDate": "2025-03-27T13:58:45.832Z",
+      "reportingStartDate": null,
+      "termId": 3,
+      "useForExit": true
+     },
+     "companyId": "0844343-9",
+     "companyName": "MedTech Palvelut MP Oy",
+     "companyType": "company_id",
+     "createdAt": "2025-03-27",
+     "diaryNumber": "MED-25-28-P",
+     "exitDate": "2025-03-27",
+     "exitReason": "none",
+     "id": 28,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": "2025-03-27"
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "06e5a73881b4cd3b6dfed78b786d4c4bba72d0c63387be71a2b96cfb8160b04d",
+    "observedVia": "live"
    }
   ]
  },

@@ -37,7 +37,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "4f352594a23613e85b647d840333d0d3f2dd118f01d01657c203664fc402e465",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "",
+      "activityNotificationDate": "2024-10-22",
+      "companyId": "3082751-9",
+      "companyName": "Maria - Meret ry",
+      "companyType": "company_id",
+      "createdAt": "2024-10-22",
+      "diaryNumber": "MAR-24-1519-T",
+      "id": 1519,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Muualla luokittelemattomat muut järjestöt",
+      "otherCompanyId": null,
+      "reportingEndDate": null,
+      "reportingStartDate": null,
+      "termId": 2,
+      "useForExit": true
+     },
+     "companyId": "3082751-9",
+     "companyName": "Maria - Meret ry",
+     "companyType": "company_id",
+     "createdAt": "2024-10-22",
+     "diaryNumber": "MAR-24-16-P",
+     "exitDate": "2024-10-22",
+     "exitReason": "minimal",
+     "id": 16,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": null
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "107b8a040121f960197b18273334b783172bcd4838a730c6aedc6d3044b0302c",
+    "observedVia": "live"
    }
   ]
  },

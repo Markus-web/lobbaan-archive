@@ -37,7 +37,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "c07ba8f4d12f48dd103597e455587f0d0126d0f84974a0eaa523eba2f4cd2a42",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "",
+      "activityNotificationDate": "2024-09-27",
+      "companyId": "3071801-3",
+      "companyName": "Helsingin yksityiset päiväkodit HYPRY ry, Privata dagshem i Helsingfors HYPRY rf",
+      "companyType": "company_id",
+      "createdAt": "2024-09-27",
+      "diaryNumber": "HEL-24-1435-T",
+      "id": 1435,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Varhaiskasvatus",
+      "otherCompanyId": null,
+      "reportingEndDate": null,
+      "reportingStartDate": null,
+      "termId": 2,
+      "useForExit": true
+     },
+     "companyId": "3071801-3",
+     "companyName": "Helsingin yksityiset päiväkodit HYPRY ry, Privata dagshem i Helsingfors HYPRY rf",
+     "companyType": "company_id",
+     "createdAt": "2024-09-27",
+     "diaryNumber": "HEL-24-8-T",
+     "exitDate": "2024-09-27",
+     "exitReason": "minimal",
+     "id": 8,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": null
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "10938c85804e43ea03dfaeeaadf555b62b57b728222f282ca988b63d40e6cfe0",
+    "observedVia": "live"
    }
   ]
  },
@@ -121,7 +162,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "3f3a5486a5b3bf0309991e711364f8fe16ef20b66c7febbd7a18d91b3d3374b7",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "",
+      "activityNotificationDate": "2025-01-23",
+      "companyId": "0128756-8",
+      "companyName": "Kisakalliosäätiö sr",
+      "companyType": "company_id",
+      "createdAt": "2025-01-23",
+      "diaryNumber": "KIS-25-1782-T",
+      "id": 1782,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Urheilu- ja liikuntakoulutus",
+      "otherCompanyId": null,
+      "reportingEndDate": "2025-01-23T05:14:49.423Z",
+      "reportingStartDate": null,
+      "termId": 3,
+      "useForExit": true
+     },
+     "companyId": "0128756-8",
+     "companyName": "Kisakalliosäätiö sr",
+     "companyType": "company_id",
+     "createdAt": "2025-01-23",
+     "diaryNumber": "KIS-25-20-P",
+     "exitDate": "2025-01-23",
+     "exitReason": "minimal",
+     "id": 20,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": "2025-01-23"
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "a98b3f3835dc4b28c81fe26632d3ef8acd4ba1bad0dc44db43ad749ec94f07cd",
+    "observedVia": "live"
    }
   ]
  },

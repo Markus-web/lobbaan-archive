@@ -37,7 +37,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "8c007ae69169e66027630d1a8ab3e3efcafc81abef06fde1f07b2a545827ec9e",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "none",
+      "activityNotificationDate": "2024-09-27",
+      "companyId": "2645125-6",
+      "companyName": "Startup Finland ry",
+      "companyType": "company_id",
+      "createdAt": "2024-09-27",
+      "diaryNumber": "STA-24-1446-T",
+      "id": 1446,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Muualla luokittelemattomat muut järjestöt",
+      "otherCompanyId": null,
+      "reportingEndDate": null,
+      "reportingStartDate": null,
+      "termId": 2,
+      "useForExit": true
+     },
+     "companyId": "2645125-6",
+     "companyName": "Startup Finland ry",
+     "companyType": "company_id",
+     "createdAt": "2024-09-27",
+     "diaryNumber": "STA-24-11-T",
+     "exitDate": "2024-09-27",
+     "exitReason": "none",
+     "id": 11,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": null
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "20843f0fd17ded783cac3b8e6eaea9846c5dbddb630f224c95a82c675539c6e7",
+    "observedVia": "live"
    }
   ]
  }

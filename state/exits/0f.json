@@ -79,7 +79,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "12fe6e56a6ae1b0acddd351f67cd731d0c433dd2973e5da09fbb31d215763b08",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "none",
+      "activityNotificationDate": "2024-09-27",
+      "companyId": "1026918-5",
+      "companyName": "Sabloni Oy",
+      "companyType": "company_id",
+      "createdAt": "2024-09-27",
+      "diaryNumber": "SAB-24-1442-T",
+      "id": 1442,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Muu muualla luokittelemattomien tuotteiden valmistus",
+      "otherCompanyId": null,
+      "reportingEndDate": null,
+      "reportingStartDate": null,
+      "termId": 2,
+      "useForExit": true
+     },
+     "companyId": "1026918-5",
+     "companyName": "Sabloni Oy",
+     "companyType": "company_id",
+     "createdAt": "2024-09-27",
+     "diaryNumber": "SAB-24-10-T",
+     "exitDate": "2024-09-27",
+     "exitReason": "none",
+     "id": 10,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": null
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "41adda050aa9e06785f1ca95a3734712bae1647d90e1409d33f036fd780aaabf",
+    "observedVia": "live"
    }
   ]
  }

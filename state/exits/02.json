@@ -79,7 +79,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "8df26b36847d981c182da2977a60decef95bc8b3e49fe36707920c62cc023a00",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "none",
+      "activityNotificationDate": "2025-03-03",
+      "companyId": "3368699-3",
+      "companyName": "Pyletech Energy Finland Oy",
+      "companyType": "company_id",
+      "createdAt": "2025-03-03",
+      "diaryNumber": "PYL-25-2866-T",
+      "id": 2866,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Muiden orgaanisten peruskemikaalien valmistus",
+      "otherCompanyId": null,
+      "reportingEndDate": "2025-03-03T12:29:18.398Z",
+      "reportingStartDate": null,
+      "termId": 3,
+      "useForExit": true
+     },
+     "companyId": "3368699-3",
+     "companyName": "Pyletech Energy Finland Oy",
+     "companyType": "company_id",
+     "createdAt": "2025-03-03",
+     "diaryNumber": "PYL-25-25-P",
+     "exitDate": "2025-03-03",
+     "exitReason": "none",
+     "id": 25,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": "2025-03-03"
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "5aa6338e53a416168c4302c5e170861186d82b9317ee95b38a8944c0f73ea143",
+    "observedVia": "live"
    }
   ]
  }

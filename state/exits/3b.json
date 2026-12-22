@@ -37,7 +37,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "7b3bac36b876805fdcd10f85461cf94e5ea866601b2f3ed2927e794ffb178c25",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "",
+      "activityNotificationDate": "2025-05-07",
+      "companyId": "1958721-9",
+      "companyName": "Naantalin Yrittäjät ry",
+      "companyType": "company_id",
+      "createdAt": "2025-05-07",
+      "diaryNumber": "NAA-25-3072-T",
+      "id": 3072,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Ammattialajärjestöjen toiminta",
+      "otherCompanyId": null,
+      "reportingEndDate": "2025-05-07T11:16:44.335Z",
+      "reportingStartDate": null,
+      "termId": 3,
+      "useForExit": true
+     },
+     "companyId": "1958721-9",
+     "companyName": "Naantalin Yrittäjät ry",
+     "companyType": "company_id",
+     "createdAt": "2025-05-07",
+     "diaryNumber": "NAA-25-31-P",
+     "exitDate": "2025-05-07",
+     "exitReason": "minimal",
+     "id": 31,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": "2025-05-07"
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "8094efb3ab603da86cff52c7e7277c38d560c0e158af2118ff7f2235a4dddb9b",
+    "observedVia": "live"
    }
   ]
  }

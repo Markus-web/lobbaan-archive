@@ -37,7 +37,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "f608095c052a04bec11b3a104d056483debef00133397e148bebbabae876e782",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "",
+      "activityNotificationDate": "2025-04-29",
+      "companyId": "3143975-3",
+      "companyName": "Kuvataiteen talo ry",
+      "companyType": "company_id",
+      "createdAt": "2025-04-29",
+      "diaryNumber": "KUV-25-3057-T",
+      "id": 3057,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Muualla luokittelemattomat muut järjestöt",
+      "otherCompanyId": null,
+      "reportingEndDate": "2025-04-29T10:55:43.745Z",
+      "reportingStartDate": null,
+      "termId": 3,
+      "useForExit": true
+     },
+     "companyId": "3143975-3",
+     "companyName": "Kuvataiteen talo ry",
+     "companyType": "company_id",
+     "createdAt": "2025-04-29",
+     "diaryNumber": "KUV-25-29-P",
+     "exitDate": "2025-04-29",
+     "exitReason": "minimal",
+     "id": 29,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": "2025-04-29"
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "a7034165ec77ea252c8768362edf84e0713056b7cfded27bd0501e693e28b514",
+    "observedVia": "live"
    }
   ]
  },

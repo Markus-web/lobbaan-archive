@@ -37,7 +37,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "f5102ee5a38c0cc7ea0264071384b048a0a3012c221d91906a1aedb6dd6602ab",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "none",
+      "activityNotificationDate": "2024-09-11",
+      "companyId": "3331856-8",
+      "companyName": "Gasgrid vetyverkot Oy",
+      "companyType": "company_id",
+      "createdAt": "2024-09-11",
+      "diaryNumber": "GAS-24-1387-T",
+      "id": 1387,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Putkijohtokuljetus",
+      "otherCompanyId": null,
+      "reportingEndDate": null,
+      "reportingStartDate": null,
+      "termId": 2,
+      "useForExit": true
+     },
+     "companyId": "3331856-8",
+     "companyName": "Gasgrid vetyverkot Oy",
+     "companyType": "company_id",
+     "createdAt": "2024-09-11",
+     "diaryNumber": "GAS-24-7-T",
+     "exitDate": "2024-09-11",
+     "exitReason": "none",
+     "id": 7,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": null
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "a15b3244798052ae3c282b576afb396b4bb3d6cf9aadddd0959dd8bc6363db83",
+    "observedVia": "live"
    }
   ]
  }

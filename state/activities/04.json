@@ -403,7 +403,49 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "7bb6076a75f865207d2147bc85e8ffbf4552094cf5decb1b7b99a4d3dd72e17b",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2025-01-22",
+     "companyId": "3240571-5",
+     "companyName": "Ammattiopisto Luovi Oy",
+     "companyType": "company_id",
+     "createdAt": "2025-01-22",
+     "diaryNumber": "AMM-25-1771-T",
+     "id": 1771,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Keskiasteen ammatillinen koulutus",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": "2024-04-01T00:00:00.000Z",
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "afd84c4ab53941c5143f1eb0f2f876c567c7e87ae6d7c9c3be781f8e26aed9b0",
+    "observedVia": "live"
    }
   ]
  },
@@ -2081,7 +2123,49 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "fe3180a6310b0a7085d518d8662b978524998f437c803c7916c2730b8161f7c1",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2024-08-09",
+     "companyId": "1951766-7",
+     "companyName": "Avain Asumisoikeus Oy",
+     "companyType": "company_id",
+     "createdAt": "2024-08-09",
+     "diaryNumber": "AVA-24-237-T",
+     "id": 237,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Asuntojen vuokraus",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 1,
+      "reportingEndDate": "2024-06-30T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-04-01T00:00:00.000Z",
+      "signUpEndDate": "2024-08-31T20:59:59.999Z",
+      "signUpStartDate": "2024-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 1,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "2639d0d760f357e154892bd12886863ea07972b048dfeabd27baa36bae227b2b",
+    "observedVia": "live"
    }
   ]
  },
@@ -2292,7 +2376,131 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "21cf044932654eba93383f7479ecf5d6330c7dbd599e5a0e74c694417dfa82e8",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2025-02-27",
+     "companyId": "2371344-1",
+     "companyName": "Brunnen Communications Oy",
+     "companyType": "company_id",
+     "createdAt": "2025-02-27",
+     "diaryNumber": "BRU-25-2567-T",
+     "id": 2567,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Muu liikkeenjohdon konsultointi",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [
+      {
+       "activityNotificationId": 2567,
+       "activityType": "contact_for_customer",
+       "contactTopicOther": "Vesihuoltolain uudistaminen sekä kriittisen vesihuoltoinfran korjausvelka",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12153,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 735,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12153,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 759,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12153,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 807,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12153,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 800,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12153,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 912,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12153,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 900,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12153,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 794,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12153,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 848,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-27",
+       "customerCompanyId": "0202570-3",
+       "customerCompanyName": "Suomen Vesilaitosyhdistys ry, Finlands Vattenverksförening rf",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12153,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "467f1884a369451fca595b3e1df227a805e0d7af396beeb95c600e11c4758954",
+    "observedVia": "live"
    }
   ]
  },
@@ -3421,7 +3629,108 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "3c2e3744dcb9ccf3fd804f2e5aaf8d71df67b6181304056fd98091bcec9dace9",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2024-08-29",
+     "companyId": "3001882-6",
+     "companyName": "Elenia Verkko Oyj",
+     "companyType": "company_id",
+     "createdAt": "2024-08-29",
+     "diaryNumber": "ELE-24-891-T",
+     "id": 891,
+     "isEdited": true,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Sähkön siirto",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 1,
+      "reportingEndDate": "2024-06-30T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-04-01T00:00:00.000Z",
+      "signUpEndDate": "2024-08-31T20:59:59.999Z",
+      "signUpStartDate": "2024-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 1,
+     "topics": [
+      {
+       "activityNotificationId": 891,
+       "activityType": "direct",
+       "contactTopicOther": "Sähkön jakeluverkonhaltijoita koskevaan lainsäädäntöön vaikuttaminen puhtaan siirtymän edistämiseksi, sähkönjakelun huoltovarmuuden parantamiseksi ja sähkön toimitusvarmuuden lisäämiseksi.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 3766,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 460,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 3766,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 110,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 3766,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 190,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 3766,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 32,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 3766,
+         "contactMethods": [
+          "mail",
+          "meeting"
+         ],
+         "contactedTargetId": 683,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2024-08-29",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 3766,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "534609218ba12955d0881146c7c89c121904cc594ec7f12dd18cb8a540dd475c",
+    "observedVia": "live"
    }
   ]
  },
@@ -3580,7 +3889,165 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "6041a5f31365f6e53b5b8602b8bf887f2a97261e0b8fdeb3a4a28e59ac81f0bf",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2025-02-18",
+     "companyId": "1750534-7",
+     "companyName": "Erilaisten oppijoiden liitto ry",
+     "companyType": "company_id",
+     "createdAt": "2025-02-18",
+     "diaryNumber": "ERI-25-2085-T",
+     "id": 2085,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Muualla luokittelematon muu monenlainen järjestötoiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [
+      {
+       "activityNotificationId": 2085,
+       "activityType": "direct",
+       "contactTopicOther": "Tarve järjestää oppimisen tuen palveluja mm. työllisyyspalveluissa sekä tarjota työpaikoilla oppimisen tukea työikäisille/aikuisille, joilla on synnynnäisiä, pysyviä oppimisvaikeuksia (kuten lukivaikeus, matematiikan vaikkeus, hahmottamisen vaikeus) tai esim. nepsy-ominaisuuksista johtuvia oppimisen vaikeuksia.\nTapaamisten tarkoitus on ollut antaa tietoa aikuisten oppimisen vaikeuksista ja palvelujen/tuen tarpeesta päättäjille sekä keskustella keinoista lisätä Suomen työikäisen väestön hyvinvointia, kouluttautumista ja työllistymistä.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 9980,
+         "contactMethods": [
+          "mail",
+          "meeting"
+         ],
+         "contactedTargetId": 2257,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 9980,
+         "contactMethods": [
+          "mail",
+          "online"
+         ],
+         "contactedTargetId": 1174,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-18",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 9980,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2085,
+       "activityType": "direct",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2025-02-18",
+        "en": null,
+        "fi": "Hallituksen esitys lukiokoulutusta koskevista hallitusohjelmakirjauksista",
+        "id": 1333,
+        "projectId": "OKM060:00/2023",
+        "sv": "Regeringens proposition om regeringsprogrammets föresatser om gymnasieutbildningen"
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 9981,
+         "contactMethods": [
+          "other"
+         ],
+         "contactedTargetId": 2257,
+         "otherContactMethod": "Lausuntojen antaminen pyynnöstä"
+        },
+        {
+         "activityNotificationTopicId": 9981,
+         "contactMethods": [
+          "other"
+         ],
+         "contactedTargetId": 1021,
+         "otherContactMethod": "Lausuntojen antaminen pyynnöstä"
+        }
+       ],
+       "createdAt": "2025-02-18",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 9981,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2085,
+       "activityType": "direct",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2025-02-18",
+        "en": null,
+        "fi": "Hallituksen esitys perusopetuslain muuttamisesta",
+        "id": 1334,
+        "projectId": "OKM058:00/2023",
+        "sv": "Regeringens proposition med förslag till lag om ändring av lagen om grundläggande utbildning"
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 9982,
+         "contactMethods": [
+          "other"
+         ],
+         "contactedTargetId": 2257,
+         "otherContactMethod": "Lausunnot pyynnöstä"
+        },
+        {
+         "activityNotificationTopicId": 9982,
+         "contactMethods": [
+          "other"
+         ],
+         "contactedTargetId": 1021,
+         "otherContactMethod": "Lausunnot pyynnöstä"
+        }
+       ],
+       "createdAt": "2025-02-18",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 9982,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "0f604f4722c417f01dd8a72a98bf42790cbef556cce84ca0c780f33346f36916",
+    "observedVia": "live"
    }
   ]
  },
@@ -4453,7 +4920,49 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "8eb5478ad0b470422bdf17dc257ab1c31d4d7ee39daf54b56b5c4958b917bb9d",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2025-02-17",
+     "companyId": "0350017-4",
+     "companyName": "Fortum Waste Solutions Oy",
+     "companyType": "company_id",
+     "createdAt": "2025-02-17",
+     "diaryNumber": "FOR-25-2056-T",
+     "id": 2056,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Jätteen energiahyödyntäminen",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "bf38e680dcd4d4c63808bd93ccc0e0040d3565cc3f4587923cc9da03d8082799",
+    "observedVia": "live"
    }
   ]
  },
@@ -4538,7 +5047,49 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "ece062ce0e4709615a7b8960f11b0c7bf9b67f5e57e298de6ca71849fe526cfa",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2024-09-30",
+     "companyId": "0586534-5",
+     "companyName": "Helsingin Yrittäjät ry",
+     "companyType": "company_id",
+     "createdAt": "2024-09-30",
+     "diaryNumber": "HEL-24-1464-T",
+     "id": 1464,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": true,
+     "mainIndustry": "Muualla luokittelemattomat muut järjestöt",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 1,
+      "reportingEndDate": "2024-06-30T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-04-01T00:00:00.000Z",
+      "signUpEndDate": "2024-08-31T20:59:59.999Z",
+      "signUpStartDate": "2024-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 1,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "f61fa6e26a2a9926a1866519bbd9986aa46047d7cf6938eae2db64c38b53d4e0",
+    "observedVia": "live"
    }
   ]
  },
@@ -4581,7 +5132,49 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "8c640e776ec42e34ed182accb05dd3bcd4f7004b58cf0aa51c5c5b278ae43755",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2025-03-03",
+     "companyId": "0201239-8",
+     "companyName": "Helsingin eläinsuojeluyhdistys - Helsingfors djurskyddsförening HESY ry",
+     "companyType": "company_id",
+     "createdAt": "2025-03-03",
+     "diaryNumber": "HEL-25-2853-T",
+     "id": 2853,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": true,
+     "mainIndustry": "Muualla luokittelemattomat muut järjestöt",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": "2024-04-01T00:00:00.000Z",
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "ec2eacb40a278d0def14c6df18a4daecd086f199e7d996975ca9184f3fe31562",
+    "observedVia": "live"
    }
   ]
  },
@@ -5454,7 +6047,49 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "45bcd632fe5caa96d8f3def83d50d2e11090411d8e142cce51296c044de3db6e",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2025-02-25",
+     "companyId": "0174717-3",
+     "companyName": "Jyväskylän Yliopiston Ylioppilaskunta",
+     "companyType": "company_id",
+     "createdAt": "2025-02-25",
+     "diaryNumber": "JYV-25-2295-T",
+     "id": 2295,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Asuntojen vuokraus",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": "2024-04-01T00:00:00.000Z",
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "32851cb5890bcdec1cf7386a6905bc79f4b4e11b7caef762fdb9d93e82bf1887",
+    "observedVia": "live"
    }
   ]
  },
@@ -5942,7 +6577,49 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "e6fd989e691a1d4727466e655aaa4406865de253f71f1dfae0a09c931923af41",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2025-01-08",
+     "companyId": "0975940-0",
+     "companyName": "Kieliasiantuntijat ry, Språkexperter rf",
+     "companyType": "company_id",
+     "createdAt": "2025-01-08",
+     "diaryNumber": "KIE-25-1666-T",
+     "id": 1666,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Ammattialajärjestöjen toiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": "2024-04-01T00:00:00.000Z",
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "f02d6b42d23da6f97e8a3bb259648c0bc517cd5ec94f85de6a015476cbb98936",
+    "observedVia": "live"
    }
   ]
  },
@@ -6027,7 +6704,49 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "7c1379d29031039c64a3ded8df2e39cd75dfd96e37c77e595d4e6bb642032b71",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2024-08-30",
+     "companyId": "0217206-8",
+     "companyName": "Kirjakauppaliitto ry, Bokhandelsförbundet rf",
+     "companyType": "company_id",
+     "createdAt": "2024-08-30",
+     "diaryNumber": "KIR-24-994-T",
+     "id": 994,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Ammattialajärjestöjen toiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 1,
+      "reportingEndDate": "2024-06-30T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-04-01T00:00:00.000Z",
+      "signUpEndDate": "2024-08-31T20:59:59.999Z",
+      "signUpStartDate": "2024-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 1,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "5ba42950451db18bffcc441edca19f2303f00eb950ee7e38d995fad79957759c",
+    "observedVia": "live"
    }
   ]
  },
@@ -6501,7 +7220,183 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "292d003ea535b3f4e83b53698bbb175c9d4a7c2908266ad663421fb4be319b77",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2024-08-20",
+     "companyId": "1769023-9",
+     "companyName": "Koulukinoyhdistys - Skolbioförening ry",
+     "companyType": "company_id",
+     "createdAt": "2024-08-28",
+     "diaryNumber": "KOU-24-728-T",
+     "id": 728,
+     "isEdited": true,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Muualla luokittelematon muu monenlainen järjestötoiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 1,
+      "reportingEndDate": "2024-06-30T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-04-01T00:00:00.000Z",
+      "signUpEndDate": "2024-08-31T20:59:59.999Z",
+      "signUpStartDate": "2024-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 1,
+     "topics": [
+      {
+       "activityNotificationId": 728,
+       "activityType": "direct",
+       "contactTopicOther": "Koulukinon tavoitteet hallituksen kehysriiheen ja julkisen talouden suunnitelmaan 2025—2028",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 2996,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 91,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 2996,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 98,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 2996,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 50,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 2996,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 290,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 2996,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 295,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2024-08-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 2996,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 728,
+       "activityType": "direct",
+       "contactTopicOther": "Koulukinon vaikuttamistyötä: elokuva-aineistojen käyttö kouluille ja oppilaitoksille",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 2997,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 306,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 2997,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 38,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 2997,
+         "contactMethods": [
+          "phone",
+          "mail"
+         ],
+         "contactedTargetId": 293,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 2997,
+         "contactMethods": [
+          "phone",
+          "mail"
+         ],
+         "contactedTargetId": 295,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2024-08-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 2997,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 728,
+       "activityType": "direct",
+       "contactTopicOther": "Koulukinon tavoitteet hallituksen kehysriiheen ja julkisen talouden suunnitelmaan 2025—2028",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 2998,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 296,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2024-08-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 2998,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "9405588e1a5804e08acfcc677c714ca7f571d58fe98cea054a3dfbfe089542e1",
+    "observedVia": "live"
    }
   ]
  },
@@ -7363,7 +8258,197 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "a6b56a2cea3f02a9cba3c5e5461a8e2b2c0ecce93587be7af680661f0cc45305",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2025-01-14",
+     "companyId": "0142110-6",
+     "companyName": "LSO Osuuskunta",
+     "companyType": "company_id",
+     "createdAt": "2025-01-14",
+     "diaryNumber": "LSO-25-1697-T",
+     "id": 1697,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Kotieläintaloutta palveleva toiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [
+      {
+       "activityNotificationId": 1697,
+       "activityType": "direct",
+       "contactTopicOther": "Toimenpiteet sikaruton (ASF) torjumiseksi ja leviämisen estämiseksi Suomeen.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 8109,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 813,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 8109,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 816,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 8109,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 831,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 8109,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 768,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 8109,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 889,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 8109,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 754,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 8109,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 784,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-01-14",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 8109,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 1697,
+       "activityType": "direct",
+       "contactTopicOther": "Eurooppalaisen maatalouspolitiikan kehittäminen huomioiden Suomalaisen tuotannon eritysipiirteet.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 8110,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 966,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-01-14",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 8110,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 1697,
+       "activityType": "direct",
+       "contactTopicOther": "Eläinten hyvinvointilaki, lihan ja lihatuotteiden alkuperämerkintöjen kehittäminen, ASF torjuntatoimet, salmonellarahasto,  ravitsemussuositukset ja ruokaturvallisuus.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 8111,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 958,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 8111,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 959,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 8111,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 960,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 8111,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 965,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-01-14",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 8111,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "0996ecd7930593b22dbd4d58f602237686b84fd3b06bdfa78508ead267c92964",
+    "observedVia": "live"
    }
   ]
  },
@@ -7406,7 +8491,49 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "21599918a3e25591f6fce35059cbcc23b35f1611a93adfe3cb372271ca5ff0c0",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2025-02-25",
+     "companyId": "0222692-7",
+     "companyName": "Luontoliitto ry",
+     "companyType": "company_id",
+     "createdAt": "2025-02-25",
+     "diaryNumber": "LUO-25-2243-T",
+     "id": 2243,
+     "isEdited": true,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Muualla luokittelemattomat muut järjestöt",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "c1d6393887b350a9650fd27a12082738918004cc5697e110e655a7bf0aded63c",
+    "observedVia": "live"
    }
   ]
  },
@@ -7926,7 +9053,100 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "618ce62effefb1df705e935b0c52f8d131a2ff00e0706d5e723d2ad33da232ca",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2024-08-30",
+     "companyId": "0101072-9",
+     "companyName": "MSD Finland Oy",
+     "companyType": "company_id",
+     "createdAt": "2024-08-30",
+     "diaryNumber": "MSD-24-919-T",
+     "id": 919,
+     "isEdited": true,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Lääkkeiden tukkukauppa",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 1,
+      "reportingEndDate": "2024-06-30T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-04-01T00:00:00.000Z",
+      "signUpEndDate": "2024-08-31T20:59:59.999Z",
+      "signUpStartDate": "2024-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 1,
+     "topics": [
+      {
+       "activityNotificationId": 919,
+       "activityType": "direct",
+       "contactTopicOther": "Kansallisen rokotusohjelman kehittäminen (rokotusohjelman rahoitus, elinkaaren kattava rokotusohjelma)",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 3884,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 80,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 3884,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 574,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 3884,
+         "contactMethods": [
+          "meeting",
+          "mail"
+         ],
+         "contactedTargetId": 406,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 3884,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 410,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2024-08-30",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 3884,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "fa37f2d22e01e519f531ecb3fe94dcbafa57b75cef26ed9a18c0bf5b69ef05fb",
+    "observedVia": "live"
    }
   ]
  },
@@ -8477,7 +9697,320 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "7bee384b51dcebb8845186c70742fbe4d1f38f3fd38b2e88fc13a3c3f1c74143",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2025-02-28",
+     "companyId": "2440745-4",
+     "companyName": "Paikallisvoima ry, Lokalkraft rf",
+     "companyType": "company_id",
+     "createdAt": "2025-02-28",
+     "diaryNumber": "PAI-25-2698-T",
+     "id": 2698,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Sähkön kauppa",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [
+      {
+       "activityNotificationId": 2698,
+       "activityType": "direct",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2025-02-28",
+        "en": null,
+        "fi": "Hallituksen esitys laiksi sähkömarkkinalain muuttamisesta",
+        "id": 1781,
+        "projectId": "TEM087:00/2019",
+        "sv": "Regeringens proposition till en lag om ändring av elmarknadslagen"
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12824,
+         "contactMethods": [
+          "phone"
+         ],
+         "contactedTargetId": 1170,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12824,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2698,
+       "activityType": "direct",
+       "contactTopicOther": "Paikallisten energiayhtiöiden kuntavaaliviestien välittäminen",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12825,
+         "contactMethods": [
+          "mail",
+          "meeting"
+         ],
+         "contactedTargetId": 859,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12825,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 856,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12825,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2698,
+       "activityType": "direct",
+       "contactTopicOther": "Infratoimialojen Sijaintitietopalvelun toteuttaminen",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12826,
+         "contactMethods": [
+          "mail",
+          "phone"
+         ],
+         "contactedTargetId": 930,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12826,
+         "contactMethods": [
+          "mail",
+          "phone"
+         ],
+         "contactedTargetId": 929,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12826,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2698,
+       "activityType": "direct",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2025-02-28",
+        "en": null,
+        "fi": "Hallituksen esitys laeiksi sähkömarkkinalain ja maakaasumarkkinalain muuttamisesta (lisääntyvän sähköntuotannon ja kasvavien kulutuksen kuormien integrointi sähköverkkoihin)",
+        "id": 1782,
+        "projectId": "TEM039:00/2023",
+        "sv": null
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12827,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1170,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12827,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2698,
+       "activityType": "direct",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2025-02-28",
+        "en": null,
+        "fi": "Hallituksen esitys eduskunnalle laiksi rakentamislain muuttamisesta ja eräiksi siihen liittyviksi laeiksi",
+        "id": 1783,
+        "projectId": "YM078:00/2023",
+        "sv": "Regeringens proposition till riksdagen med förslag till lag om ändring av bygglagen n och till lagar som har samband med den"
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12828,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 726,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12828,
+         "contactMethods": [
+          "phone",
+          "mail"
+         ],
+         "contactedTargetId": 1408,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12828,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2698,
+       "activityType": "direct",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2025-02-28",
+        "en": null,
+        "fi": "Hallituksen esitys EU:n gigabitti-infrastruktuuriasetusta täydentäväksi lainsäädännöksi",
+        "id": 1784,
+        "projectId": "LVM036:00/2024",
+        "sv": "Regeringens proposition med förslag till lagstiftning som kompletterar EU:s förordning om gigabitinfrastruktur"
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12829,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 947,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12829,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2698,
+       "activityType": "direct",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2025-02-28",
+        "en": null,
+        "fi": "Lainsäädäntöhanke: Kriittisen infrastruktuurin tunnistaminen ja kriisinkestävyyden parantaminen",
+        "id": 1785,
+        "projectId": "SM047:00/2022",
+        "sv": "Lagstiftningsprojekt: Identifiering av kritiska aktörer och förbättring av den kritiska infrastrukturens motståndskraft"
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12830,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 947,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12830,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2698,
+       "activityType": "direct",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2025-02-28",
+        "en": null,
+        "fi": "Hallituksen esitys laiksi sähkömarkkinalain muuttamisesta (EU:n uuden sähkömarkkinadesignin täytäntöönpano)",
+        "id": 1786,
+        "projectId": "TEM040:00/2023",
+        "sv": "RP med förslag till lag om ändring av elmarknadslagen (genomförande av EU:s nya elmarknadsdesign)"
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12831,
+         "contactMethods": [
+          "phone"
+         ],
+         "contactedTargetId": 1170,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12831,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "63a46aedb22e60bd8af8b3a3b2a0f007a1ddb23288fef5814a952329ce89816c",
+    "observedVia": "live"
    }
   ]
  },
@@ -8520,7 +10053,49 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "f9f0b37435f626d73b41c2e008e02bea098a943ba4975f81024efef731ba7490",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "none",
+     "activityNotificationDate": "2025-03-08",
+     "companyId": "1957083-9",
+     "companyName": "PAM-hotelli- ja ravintola-alan Rauman osasto ry",
+     "companyType": "company_id",
+     "createdAt": "2025-03-08",
+     "diaryNumber": "PAM-25-2899-T",
+     "id": 2899,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": true,
+     "mainIndustry": "Muualla luokittelemattomat muut järjestöt",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "1c9aa8bd82b425ac47813182762cfd102c044a4966178ebf1cf044e212320805",
+    "observedVia": "live"
    }
   ]
  },
@@ -10346,7 +11921,49 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "44c25a67ac8faae0abf81fc08547b99abd102d2ea4abb0ca71216cbe562cfec9",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "none",
+     "activityNotificationDate": "2024-11-04",
+     "companyId": "0804891-4",
+     "companyName": "Porin Yrittäjät r.y.",
+     "companyType": "company_id",
+     "createdAt": "2024-11-04",
+     "diaryNumber": "POR-24-1534-T",
+     "id": 1534,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": true,
+     "mainIndustry": "Muualla luokittelemattomat muut järjestöt",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 1,
+      "reportingEndDate": "2024-06-30T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-04-01T00:00:00.000Z",
+      "signUpEndDate": "2024-08-31T20:59:59.999Z",
+      "signUpStartDate": "2024-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 1,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "5f3b7c9a9624c72f8cb30eede53fc5458634de01cbcb7e1152f76062de964b3b",
+    "observedVia": "live"
    }
   ]
  },
@@ -10432,7 +12049,49 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "afe9e7563b1d4d810dee46d12b375d0bfa08c3d26a7248fc943f9f4926e9133f",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "none",
+     "activityNotificationDate": "2025-02-26",
+     "companyId": "0486406-8",
+     "companyName": "PricewaterhouseCoopers Oy",
+     "companyType": "company_id",
+     "createdAt": "2025-02-26",
+     "diaryNumber": "PRI-25-2337-T",
+     "id": 2337,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Tilintarkastuspalvelu",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "27ffcf60909ba75ad67144f57060be6bd7f9f5822db94734fb6d5dde15f7c196",
+    "observedVia": "live"
    }
   ]
  },
@@ -11161,7 +12820,181 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "7d28349ce923426e494457daca6b97605f31bcd530fcbac00d52ef58f2053701",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2025-02-28",
+     "companyId": "2613656-3",
+     "companyName": "Rauma Marine Constructions Oy",
+     "companyType": "company_id",
+     "createdAt": "2025-02-28",
+     "diaryNumber": "RAU-25-2665-T",
+     "id": 2665,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Laivojen ja kelluvien rakenteiden rakentaminen",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [
+      {
+       "activityNotificationId": 2665,
+       "activityType": "direct",
+       "contactTopicOther": "Vierailu RMC:n telakalla Raumalla. Käynnissä oleviin projekteihin tutustuminen.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12683,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 777,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12683,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 786,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12683,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 790,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12683,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 766,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12683,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 798,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12683,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1466,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12683,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1164,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12683,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2665,
+       "activityType": "direct",
+       "contactTopicOther": "Katsaus Laivue 2020 – hankkeeseen ja keskustelua meriteollisuuden näkymistä.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12684,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 722,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12684,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2665,
+       "activityType": "direct",
+       "contactTopicOther": "RMC:n toiminnan ja projektien esittelyä. Keskustelua meriteollisuuden näkymistä.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12685,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 852,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12685,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1512,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12685,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "030cf4017b81f968beb28afffde1436b412612facb8c26d94d1499538869de95",
+    "observedVia": "live"
    }
   ]
  },
@@ -11755,7 +13588,49 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "c2359ab2cc9a1c79d0721b1832ac68c3f3e79c432d70a6b2477b527a5cfda239",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2025-01-07",
+     "companyId": "2956119-4",
+     "companyName": "Senaatin Asema-alueet Oy",
+     "companyType": "company_id",
+     "createdAt": "2025-01-07",
+     "diaryNumber": "SEN-25-1637-T",
+     "id": 1637,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Omien kiinteistöjen kauppa",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": "2024-04-01T00:00:00.000Z",
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "397abf0c79be1402e4a186948c86f7ced16e5834aeac07182d0887b9a2c3222d",
+    "observedVia": "live"
    }
   ]
  },
@@ -12437,7 +14312,688 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "a3e3cc6f3b82479269d314f0d54dd61eba4549dc165acfcd2bf5a7d3c105eb1d",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2025-02-24",
+     "companyId": "0202306-2",
+     "companyName": "STTK ry STTK rf",
+     "companyType": "company_id",
+     "createdAt": "2025-02-24",
+     "diaryNumber": "STT-25-2212-T",
+     "id": 2212,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Ammattiyhdistysten toiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [
+      {
+       "activityNotificationId": 2212,
+       "activityType": "direct",
+       "contactTopicOther": "STTK pyrki vaikuttamaan budjettiriihen 2024 sisältöihin. Tavoitteet löytyvät täältä: https://www.sttk.fi/2024/08/21/sttkn-tavoitteet-hallituksen-budjettiriiheen-2024-kestavaa-talouskasvua-ja-tasapainoa/",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1456,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 919,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1273,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1277,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 738,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1163,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1462,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1348,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1113,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1118,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1156,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1270,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1114,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1122,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 859,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 998,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 995,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10523,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 903,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-24",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 10523,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2212,
+       "activityType": "direct",
+       "contactTopicOther": "Työturvallisuuslainsäädäntöön pyritään saamaan asetus psykososiaalisesta kuormituksesta yhteistyössä muiden palkansaajien keskusjärjestöjen kanssa.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 10524,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 999,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10524,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 995,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10524,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 961,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10524,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 962,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-24",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 10524,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2212,
+       "activityType": "direct",
+       "contactTopicOther": "Toimitettu STTK:n selvitys yritysten hallintoedustuksesta. Selvitys on ladattavissa https://www.sttk.fi/2024/08/26/sttk-selvitti-henkiloston-hallintoedustus-suomessa-ruotsia-ja-saksaa-heikompaa/",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 10525,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1354,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10525,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1277,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10525,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1273,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10525,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1462,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10525,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1163,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10525,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 919,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-24",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 10525,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2212,
+       "activityType": "direct",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2025-02-24",
+        "en": null,
+        "fi": "Suojelutyön turvaamista työtaistelutilanteessa valmisteleva työryhmä",
+        "id": 1386,
+        "projectId": "TEM002:00/2024",
+        "sv": "Arbetsgrupp som bereder tryggandet av skyddsarbetet vid arbetskonflikter"
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 10526,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 757,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10526,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 753,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10526,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 875,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10526,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 887,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10526,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 878,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10526,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 882,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10526,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1435,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10526,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 788,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10526,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 818,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-24",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 10526,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2212,
+       "activityType": "direct",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2025-02-24",
+        "en": "Parliamentary reform of continuous learning",
+        "fi": "Parlamentaarinen jatkuvan oppimisen uudistus",
+        "id": 1387,
+        "projectId": "OKM033:00/2019",
+        "sv": "Parlamentarisk reform av det kontinuerliga lärandet"
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 10527,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 774,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10527,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 838,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10527,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 810,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10527,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1436,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10527,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 861,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10527,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 895,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10527,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 884,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10527,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 881,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10527,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 958,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10527,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 917,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-24",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 10527,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2212,
+       "activityType": "direct",
+       "contactTopicOther": "Yksityisiltä työvoimapalveluilta STTK odottaa tuloksia vaikuttavuudessa, laadussa ja sopimuksissa.\n\nhttps://www.sttk.fi/2024/09/05/yksityisilta-tyovoimapalveluilta-on-vaadittava-tuloksia/",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 10528,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1277,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-24",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 10528,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2212,
+       "activityType": "direct",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2025-02-24",
+        "en": null,
+        "fi": "Samapalkkaisuusohjelmaa valmisteleva työryhmä",
+        "id": 1388,
+        "projectId": "STM056:00/2024",
+        "sv": "Arbetsgruppen som bereder ett likalönsprogram"
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 10529,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1114,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-24",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 10529,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2212,
+       "activityType": "direct",
+       "contactTopicOther": "",
+       "contactTopicProject": {
+        "createdAt": "2025-02-24",
+        "en": null,
+        "fi": "Hallituksen tasa-arvo-ohjelma 2024-2027",
+        "id": 1389,
+        "projectId": "STM127:00/2024",
+        "sv": "Regeringens jämställdhetsprogram 2024–2027"
+       },
+       "contactTopicType": "project",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 10530,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1122,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-24",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 10530,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2212,
+       "activityType": "direct",
+       "contactTopicOther": "Selvityshenkilö Jari Lindströmin väliraportti yli 55-vuotiaiden työllisyysasteen nostamiseksi. STTK:n mielestä yli 55-vuotiaiden työllistämisen edistämiseksi on tärkeää huomioida koulutukseen ja osaamiseen liittyvät tarpeet, terveyden ja työkyvyn tuki sekä työelämän olosuhteet.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 10531,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1530,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-24",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 10531,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2212,
+       "activityType": "direct",
+       "contactTopicOther": "STTK vastustaa pääministeri Orpon hallitusohjelman työlainsäädännön heikennyksiä sekä sosiaaliturvan leikkauksia.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 10532,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1173,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10532,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 924,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10532,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1164,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10532,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 859,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-24",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 10532,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "736a970cd545ad0a6358c928c5af6e847ab84140fa93ce6d0defc5df61f02e14",
+    "observedVia": "live"
    }
   ]
  },
@@ -15215,7 +17771,49 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "d9c1f46cc12cbf735c173251a8d50c9ecbf5370c51c77240591727c512947c19",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2024-07-01",
+     "companyId": "0681365-1",
+     "companyName": "Suomen ympäristöopisto SYKLI Oy",
+     "companyType": "company_id",
+     "createdAt": "2024-07-01",
+     "diaryNumber": "SUO-24-41-T",
+     "id": 41,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Toisen asteen ammatillinen koulutus",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 1,
+      "reportingEndDate": "2024-06-30T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-04-01T00:00:00.000Z",
+      "signUpEndDate": "2024-08-31T20:59:59.999Z",
+      "signUpStartDate": "2024-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 1,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "e422bb2fca1b98176164bc7c522ac7f935061c98a2700a8960644be5c123fe64",
+    "observedVia": "live"
    }
   ]
  },
@@ -15300,7 +17898,49 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "1445592c536590f28fc84e820947aa00bd0b05a3461c2f37cfe5c85b18a4dc4f",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2024-07-03",
+     "companyId": "0202256-1",
+     "companyName": "Suomen Poliisijärjestöjen Liitto SPJL ry, Finlands Polisorganisationers Förbund rf",
+     "companyType": "company_id",
+     "createdAt": "2024-07-03",
+     "diaryNumber": "SUO-24-76-T",
+     "id": 76,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Ammattiyhdistysten toiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 1,
+      "reportingEndDate": "2024-06-30T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-04-01T00:00:00.000Z",
+      "signUpEndDate": "2024-08-31T20:59:59.999Z",
+      "signUpStartDate": "2024-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 1,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "5fdcaf1e2e5b5e3e649e151dd7a54b08022a1bb58776ae06d93abe81efe9c3ee",
+    "observedVia": "live"
    }
   ]
  },
@@ -15385,7 +18025,49 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "3f01786b8b80d91731f4326c63fad913b21bb64f68b42b8d42c9dc0d8b8c9517",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2025-01-17",
+     "companyId": "0681365-1",
+     "companyName": "Suomen ympäristöopisto SYKLI Oy",
+     "companyType": "company_id",
+     "createdAt": "2025-01-17",
+     "diaryNumber": "SUO-25-1720-T",
+     "id": 1720,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Toisen asteen ammatillinen koulutus",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": "2024-04-01T00:00:00.000Z",
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "4a8413919fa274538c869dcf3cc987b031e742730695bb052a56764a382da1a9",
+    "observedVia": "live"
    }
   ]
  },
@@ -15537,7 +18219,158 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "1ba02d1d297fd6bde83d7407c46afaeddae09ca8c00508a03e07af3237914323",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2025-02-20",
+     "companyId": "2639223-3",
+     "companyName": "Suomen Lähienergialiitto ry, ruotsiksi Finlands Närenergiförbund rf",
+     "companyType": "company_id",
+     "createdAt": "2025-02-20",
+     "diaryNumber": "SUO-25-2114-T",
+     "id": 2114,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Muualla luokittelematon muu monenlainen järjestötoiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": "2024-04-01T00:00:00.000Z",
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [
+      {
+       "activityNotificationId": 2114,
+       "activityType": "direct",
+       "contactTopicOther": "Lähienergian edistäminen: hajautetun uusiutuvan energian käytön lisääminen ja energiatehokkuuden parantaminen",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 10134,
+         "contactMethods": [
+          "mail",
+          "meeting",
+          "phone"
+         ],
+         "contactedTargetId": 1390,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10134,
+         "contactMethods": [
+          "mail",
+          "meeting",
+          "phone"
+         ],
+         "contactedTargetId": 1392,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10134,
+         "contactMethods": [
+          "mail",
+          "meeting",
+          "phone"
+         ],
+         "contactedTargetId": 2257,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-20",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 10134,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2114,
+       "activityType": "direct",
+       "contactTopicOther": "Sähkömarkkinalaissa määritellyn itsenäisen aggregaattorin toimintaedellytysten varmistaminen",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 10135,
+         "contactMethods": [
+          "mail",
+          "meeting",
+          "phone",
+          "social_media"
+         ],
+         "contactedTargetId": 1390,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10135,
+         "contactMethods": [
+          "mail",
+          "meeting",
+          "phone",
+          "social_media"
+         ],
+         "contactedTargetId": 1170,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10135,
+         "contactMethods": [
+          "mail",
+          "online",
+          "meeting",
+          "phone",
+          "social_media"
+         ],
+         "contactedTargetId": 1392,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 10135,
+         "contactMethods": [
+          "mail",
+          "phone",
+          "meeting"
+         ],
+         "contactedTargetId": 2257,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-20",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 10135,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "0dab66e375cf076ca8b0967c0b4904268457740a7499e25b166cddb2bad21038",
+    "observedVia": "live"
    }
   ]
  },
@@ -15969,7 +18802,438 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "d8afa1d1de584d581d92d9b210bb3e2f118d622670ffb51c776ffed09d03fdc7",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2025-02-28",
+     "companyId": "0202188-4",
+     "companyName": "Suomen Lakimiesliitto - Finlands Juristförbund ry",
+     "companyType": "company_id",
+     "createdAt": "2025-02-28",
+     "diaryNumber": "SUO-25-2621-T",
+     "id": 2621,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Ammattiyhdistysten toiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [
+      {
+       "activityNotificationId": 2621,
+       "activityType": "direct",
+       "contactTopicOther": "Nykyopiskelijoiden jaksamisen haasteet, kuormittuneisuus ja opiskelun aiheuttamat paineet vaikuttavat jo nyt merkittävällä tavalla vastavalmistuneiden jaksamiseen ja hyvinvointiin ja sitä kautta työurien kestoon ja laatuun.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12509,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1114,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12509,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1122,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12509,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2621,
+       "activityType": "direct",
+       "contactTopicOther": "Työturvallisuuslaissa on otettu jossain määrin huomioon myös henkiset kuormitustekijät, mutta niiden tunnistamisessa on käytännössä vielä parantamisen varaa. Tähän voisi olla ratkaisuna työturvallisuuslain ja asetuksen täsmentäminen erityisesti psykososiaalisten kuormitustekijöiden tunnistamiseksi. Lisäksi tulisi nostaa esiin käyttöön otettuja hyviä käytänteitä ja työkulttuurin merkitystä työntekijän tukena.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12510,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1114,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12510,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 1122,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12510,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2621,
+       "activityType": "direct",
+       "contactTopicOther": "Oikeudenhoidon rahoitusta on parannettava. Hallitus on tukenut päätöksillään oikeudenhoidon rahoitusta jo kuluneella hallituskaudella. Kuitenkin tulevaisuuden lisärahoitus on välttämätöntä, jotta oikeudenhoitoa vaivaavia ruuhkia voidaan entisestään purkaa ja välttää oikeudenhoidon ammattilaisten uupuminen. Vaikka taloustilanne on vaikea, oikeudenhoidolla on erityinen merkitys oikeusvaltion toteutumiseksi.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 855,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 850,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 862,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1051,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 787,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 869,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 739,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 750,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1026,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 879,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 868,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 772,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 830,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 899,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 852,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1182,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 765,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12511,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 763,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12511,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 2621,
+       "activityType": "direct",
+       "contactTopicOther": "Juristien kohtuuttomat työajat ja työaikalain noudattamisen merkitys myös juristityöpaikoilla. Työaikalaki koskee kaikkea asiantuntijatyötä. Sen tavoitteena on turvata asianmukainen työsuojelu kaikille. Vaikka juristien työtehtävät saattavat joskus olla poikkeuksellisia tarpeiltaan, vaatimuksiltaan ja muutoin luonteeltaan, voidaan nämäkin erityispiirteet ottaa huomioon työaikalaissa jo olemassa olevin joustoin.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 855,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 850,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 862,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1051,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 787,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 869,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 739,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 750,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1026,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 879,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 868,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 772,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 830,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 899,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 852,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 1182,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 765,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 12512,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 763,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2025-02-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 12512,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "06d78be7bd1835b73fed3f69ec213b8c840af1045ebb46c0e1c716f7a9f8f424",
+    "observedVia": "live"
    }
   ]
  },
@@ -16012,7 +19276,49 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "fd96977bf5d33494377bb74c84229e71e099d30d035210ffc332a9fc62eaa009",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "none",
+     "activityNotificationDate": "2025-03-03",
+     "companyId": "1918045-1",
+     "companyName": "Suomen Nivelyhdistys ry",
+     "companyType": "company_id",
+     "createdAt": "2025-03-03",
+     "diaryNumber": "SUO-25-2847-T",
+     "id": 2847,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": true,
+     "mainIndustry": "Muualla luokittelematon muu monenlainen järjestötoiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "575cbcdcd23fe5d74b22b127580300bb74c20f647e424e4cc5cdf8893d9b73c9",
+    "observedVia": "live"
    }
   ]
  },
@@ -20062,7 +23368,49 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "3154e40926eaf19df38a847ea8754e1c9d108f7944a72ff978c1b59a8326db90",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "none",
+     "activityNotificationDate": "2025-02-12",
+     "companyId": "1703775-8",
+     "companyName": "Takeda Oy",
+     "companyType": "company_id",
+     "createdAt": "2025-02-12",
+     "diaryNumber": "TAK-25-1970-T",
+     "id": 1970,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Lääkkeiden tukkukauppa",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "e2ef29626227ddc01f35a26abed7455c92812c0bbf549293c23ac3dffa36309e",
+    "observedVia": "live"
    }
   ]
  },
@@ -21473,7 +24821,712 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "ed4399e1b087449e955665d218fc803c5fb3214e3d5dc1ad6288ec6d5eb6f0e3",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2024-08-30",
+     "companyId": "2077854-9",
+     "companyName": "Talonrakennusteollisuus ry, Husbyggnadsindustrin rf",
+     "companyType": "company_id",
+     "createdAt": "2024-08-30",
+     "diaryNumber": "TAL-24-1163-T",
+     "id": 1163,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Elinkeinoelämän ja työnantajajärjestöjen toiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 1,
+      "reportingEndDate": "2024-06-30T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-04-01T00:00:00.000Z",
+      "signUpEndDate": "2024-08-31T20:59:59.999Z",
+      "signUpStartDate": "2024-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 1,
+     "topics": [
+      {
+       "activityNotificationId": 1163,
+       "activityType": "direct",
+       "contactTopicOther": "Hiilinjalanjälki rakennusalalla. Hiilijalanjäljen laskenta rakennusalalla tulee pakolliseksi isoon osaan uudiskohteita vuoden 2026 alusta. Hiilijalanjälki tulee olla rakennuskohteen kannalta todellinen ja sen laskenta toistettavissa läpinäkyvyyden kannalta. Hiilijalanjäljelle tullaan asettamaan raja-arvo vuoden 2025 alkupuolella, tämän tasolla tulee olemaan merkittävä vaikutus hiilijalanjäljen painoarvoon.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 5743,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 701,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5743,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 681,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5743,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 682,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5743,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 698,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5743,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 703,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2024-08-30",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 5743,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 1163,
+       "activityType": "direct",
+       "contactTopicOther": "Rakentaminen, kaavoitus ja maapolitiikka. Kaupunkien maankäytöllä on merkittävä vaikutus sekä elinkeinoelämän tuottavuuteen että työ- ja asuntomarkkinoiden toimivuuteen. Maankäytöllä on mahdollisuus määritellä kaupunkien tulevaisuuden elinvoimaa, kuinka kaupunki kasvaa ja kehittyy. Sujuva kaavoitus mahdollistaa investoinnit ja kestävän kasvun, kun hankkeita saadaan jouhevasti liikkeelle.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 36,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 32,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 30,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 41,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 44,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 40,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 26,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 55,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 216,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 181,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 201,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 122,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 51,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 67,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 86,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 131,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 149,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 38,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5744,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 177,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2024-08-30",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 5744,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 1163,
+       "activityType": "direct",
+       "contactTopicOther": "Rakennusalan markkinoiden ajankohtainen tilanne ja suhdanne.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 5745,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 646,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5745,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 74,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5745,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 71,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5745,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 122,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5745,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 135,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5745,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 131,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5745,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 107,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5745,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 682,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5745,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 108,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5745,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 683,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5745,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 98,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2024-08-30",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 5745,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 1163,
+       "activityType": "direct",
+       "contactTopicOther": "Liikennepolitiikka. Toimiva logistiikka ja hyvä saavutettavuus varmistavat suomalaisten turvallisuuden, hyvinvoinnin ja sujuvan arjen. Riittävällä väylärahoituksella rakennamme ja pidämme kunnossa tarpeitamme vastaavaa liikennejärjestelmää, joka turvaa niin kriisinkestävyyden kuin kasvun. Jotta väyläverkko palvelisi parhaalla tavalla, tarvitsemme aiempaa kunnianhimoisempaa liikennepolitiikkaa.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 135,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 32,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 30,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 131,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 41,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 44,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 107,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 40,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 682,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 108,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 683,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 26,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 98,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 55,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 216,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 181,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 201,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 51,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 74,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 71,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 36,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 122,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 67,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 86,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 646,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 149,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 38,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5746,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 177,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2024-08-30",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 5746,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 1163,
+       "activityType": "direct",
+       "contactTopicOther": "Työmarkkinat. Joka viides suomalainen työskentelee rakentamisen, rakennustuoteteollisuuden, kiinteistönhoidon tai niihin liittyvien palveluiden parissa. RT haluaa työmarkkinoille vakautta. RT ja koko rakennusala ovat tehneet yhdessä viranomaisten kanssa pitkäjänteistä ja onnistunutta työtä harmaan talouden kitkemiseksi. Myös työturvallisuuden parantaminen on hyvin korkealla RT:n tavoitteissa.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 5747,
+         "contactMethods": [
+          "phone"
+         ],
+         "contactedTargetId": 465,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5747,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 178,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2024-08-30",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 5747,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 1163,
+       "activityType": "direct",
+       "contactTopicOther": "Rakennusten energiatehokkuus. Rakennusten energiatehokkuuden lisääminen on välttämätöntä ilmastonmuutoksen torjumiseksi ja hiilineutraaliustavoitteiden saavuttamiseksi. Olemassa olevien rakennusten energiatehokkuutta on parannettava ja normiohjausta kehitettävä rakennusten elinkaari huomioiden. Materiaali- ja teknologianeutraliteetti on oltava kaiken lähtökohtana.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 5748,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 698,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5748,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 681,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5748,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 682,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5748,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 700,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 5748,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 703,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2024-08-30",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 5748,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "9788324ea1e945abaa78e513d0567d571dd5282d49618061afb887ceba4829b3",
+    "observedVia": "live"
    }
   ]
  },
@@ -21958,7 +26011,49 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "33a9f0c10c614cf4f04a926858daddec271ae0c51ab5884c6319f4ef0febb45e",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "none",
+     "activityNotificationDate": "2024-09-30",
+     "companyId": "3016044-3",
+     "companyName": "VALOREM ENERGIES FINLAND Oy",
+     "companyType": "company_id",
+     "createdAt": "2024-09-30",
+     "diaryNumber": "VAL-24-1455-T",
+     "id": 1455,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": true,
+     "mainIndustry": "Sähkön tuotanto vesi- ja tuulivoimalla",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 1,
+      "reportingEndDate": "2024-06-30T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-04-01T00:00:00.000Z",
+      "signUpEndDate": "2024-08-31T20:59:59.999Z",
+      "signUpStartDate": "2024-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 1,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "2b305e2f9710f8b0a320773cd33ca463b52966ad3db9c672d7783300177198b2",
+    "observedVia": "live"
    }
   ]
  },
@@ -22121,7 +26216,49 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "00972e7bb9336e10c50d82f9ab6bf16cf3a546e5f79b5fd459bcf8d36f07a338",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "minimal",
+     "activityNotificationDate": "2025-01-17",
+     "companyId": "0941232-7",
+     "companyName": "Vates-säätiö sr",
+     "companyType": "company_id",
+     "createdAt": "2025-01-17",
+     "diaryNumber": "VAT-25-1719-T",
+     "id": 1719,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Muualla luokittelematon muu monenlainen järjestötoiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": "2024-04-01T00:00:00.000Z",
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 2,
+      "reportingEndDate": "2024-12-31T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-07-01T00:00:00.000Z",
+      "signUpEndDate": "2025-02-28T20:59:59.999Z",
+      "signUpStartDate": "2025-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 2,
+     "topics": [],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "f369280532585ad959e8ca27e986693e1bf433d3a86aafa8467b88345ef9492b",
+    "observedVia": "live"
    }
   ]
  },
@@ -22523,7 +26660,76 @@
     "firstSeen": "2026-08-07",
     "formatOnly": true,
     "hash": "fd2f590480d06252ddeefdcff56502fe3cdea2eba18d764b14f5074e760fbb59",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "mainIndustry"
+    ],
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2024-08-25",
+     "companyId": "2289062-2",
+     "companyName": "Yksinasuvat ry, Ensamboende i Finland rf",
+     "companyType": "company_id",
+     "createdAt": "2024-08-25",
+     "diaryNumber": "YKS-24-512-T",
+     "id": 512,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Muualla luokittelematon muu monenlainen järjestötoiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 1,
+      "reportingEndDate": "2024-06-30T20:59:59.999Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2024-04-01T00:00:00.000Z",
+      "signUpEndDate": "2024-08-31T20:59:59.999Z",
+      "signUpStartDate": "2024-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 1,
+     "topics": [
+      {
+       "activityNotificationId": 512,
+       "activityType": "direct",
+       "contactTopicOther": "Yksinasuvien yhteiskunnallisen aseman tunnistaminen ja erityispiirteiden tunnustaminen. Yksinasuvat osaksi poliittista keskustelua (muun muassa sosiaaliturva- ja järjestöavustusten leikkaukset yksinasuvien arkeen).",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 2346,
+         "contactMethods": [
+          "mail",
+          "meeting"
+         ],
+         "contactedTargetId": 211,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2024-08-25",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 2346,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "6f11f2a14e18c2598a6e1b3022819571f95d9fe012c1f453b7e72ed5bba14a34",
+    "observedVia": "live"
    }
   ]
  },

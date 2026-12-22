@@ -79,7 +79,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "811bb1a3aac41fd271eb130f473dbe8af4d7f63a65572c77bb628385d2358ef4",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "none",
+      "activityNotificationDate": "2024-12-19",
+      "companyId": "2990750-3",
+      "companyName": "Oppiva Invest Oy",
+      "companyType": "company_id",
+      "createdAt": "2024-12-19",
+      "diaryNumber": "OPP-24-1569-T",
+      "id": 1569,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Muualla luokittelemattomat rahoituspalvelut (pl. vakuutus- ja eläkevakuutustoiminta)",
+      "otherCompanyId": null,
+      "reportingEndDate": null,
+      "reportingStartDate": null,
+      "termId": 2,
+      "useForExit": true
+     },
+     "companyId": "2990750-3",
+     "companyName": "Oppiva Invest Oy",
+     "companyType": "company_id",
+     "createdAt": "2024-12-19",
+     "diaryNumber": "OPP-24-18-P",
+     "exitDate": "2024-12-19",
+     "exitReason": "none",
+     "id": 18,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": null
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "48b4a510fc735e035fdfab013d43995160f4d1f90efc14c7024be4a6e6c06da2",
+    "observedVia": "live"
    }
   ]
  },
@@ -121,7 +162,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "da0449a12c5214f7be29ceeaa847c8d639fd0778ec39422c6f3b0ad26cab4fed",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "none",
+      "activityNotificationDate": "2024-09-26",
+      "companyId": "1477522-9",
+      "companyName": "Suomen Hyötytuuli Oy",
+      "companyType": "company_id",
+      "createdAt": "2024-09-26",
+      "diaryNumber": "SUO-24-1457-T",
+      "id": 1457,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Sähkön tuotanto vesi- ja tuulivoimalla",
+      "otherCompanyId": null,
+      "reportingEndDate": null,
+      "reportingStartDate": null,
+      "termId": 2,
+      "useForExit": true
+     },
+     "companyId": "1477522-9",
+     "companyName": "Suomen Hyötytuuli Oy",
+     "companyType": "company_id",
+     "createdAt": "2024-09-26",
+     "diaryNumber": "SUO-24-13-T",
+     "exitDate": "2024-09-26",
+     "exitReason": "none",
+     "id": 13,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": null
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "cc4341c1ff7f66b9d24b231b9c1ca56a10d7f2bc8a79abb531b7e43cdde1b092",
+    "observedVia": "live"
    }
   ]
  }

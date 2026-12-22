@@ -79,7 +79,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "f99c4d6f802654974a14b84a74d81e3e0e4bf04268a4a70674b884d74214c20b",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "",
+      "activityNotificationDate": "2024-08-26",
+      "companyId": "2534499-3",
+      "companyName": "Ksakki ry",
+      "companyType": "company_id",
+      "createdAt": "2024-08-26",
+      "diaryNumber": "KSA-24-565-T",
+      "id": 565,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Muualla luokittelemattomat muut järjestöt",
+      "otherCompanyId": null,
+      "reportingEndDate": null,
+      "reportingStartDate": null,
+      "termId": 2,
+      "useForExit": true
+     },
+     "companyId": "2534499-3",
+     "companyName": "Ksakki ry",
+     "companyType": "company_id",
+     "createdAt": "2024-08-26",
+     "diaryNumber": "KSA-24-3-T",
+     "exitDate": "2024-08-26",
+     "exitReason": "minimal",
+     "id": 3,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": null
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "4d716f2bb5b005eb81c6aed304d576c83c0fff47f705f234bf75f07cf34f5d32",
+    "observedVia": "live"
    }
   ]
  }

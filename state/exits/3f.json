@@ -37,7 +37,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "da233c4a5f3e001edf7ee149bd72ea105f3f1d0a1d7a4b92361808ec615e4eee",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "",
+      "activityNotificationDate": "2025-05-05",
+      "companyId": "0529693-9",
+      "companyName": "Rauman Yrittäjät ry",
+      "companyType": "company_id",
+      "createdAt": "2025-05-05",
+      "diaryNumber": "RAU-25-3066-T",
+      "id": 3066,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Ammattialajärjestöjen toiminta",
+      "otherCompanyId": null,
+      "reportingEndDate": "2025-05-05T12:13:05.761Z",
+      "reportingStartDate": null,
+      "termId": 3,
+      "useForExit": true
+     },
+     "companyId": "0529693-9",
+     "companyName": "Rauman Yrittäjät ry",
+     "companyType": "company_id",
+     "createdAt": "2025-05-05",
+     "diaryNumber": "RAU-25-30-P",
+     "exitDate": "2025-05-05",
+     "exitReason": "minimal",
+     "id": 30,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": "2025-05-05"
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "755f8de7467cfa03b97b5a585c9aa5f1d6ec1921c179e57dcfd12d9d4743dc61",
+    "observedVia": "live"
    }
   ]
  },

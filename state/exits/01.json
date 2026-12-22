@@ -79,7 +79,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "72a62dff78a03a92e1de05ca436c2bf83a7fbfdea6a8829ca60cd144ade0db9f",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "none",
+      "activityNotificationDate": "2024-10-07",
+      "companyId": "2863321-3",
+      "companyName": "Oral Hammaslääkärit Oy",
+      "companyType": "company_id",
+      "createdAt": "2024-10-07",
+      "diaryNumber": "ORA-24-1481-T",
+      "id": 1481,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Hammaslääkäripalvelut",
+      "otherCompanyId": null,
+      "reportingEndDate": null,
+      "reportingStartDate": null,
+      "termId": 2,
+      "useForExit": true
+     },
+     "companyId": "2863321-3",
+     "companyName": "Oral Hammaslääkärit Oy",
+     "companyType": "company_id",
+     "createdAt": "2024-10-07",
+     "diaryNumber": "ORA-24-14-T",
+     "exitDate": "2024-10-07",
+     "exitReason": "minimal",
+     "id": 14,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": null
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "d955dc3484fcf05d6f8957185237bf35397dec2a9503018e8c65125c7cd01295",
+    "observedVia": "live"
    }
   ]
  },

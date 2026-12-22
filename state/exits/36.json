@@ -37,7 +37,48 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "34af91dea2108a3cefd685cfa1292ac8fe7901dc22fc878bf5b06f80efd550e4",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-22"
+   },
+   {
+    "changedFields": [
+     "activityNotification"
+    ],
+    "data": {
+     "activityNotification": {
+      "activityAmount": "",
+      "activityNotificationDate": "2024-11-05",
+      "companyId": "1505839-5",
+      "companyName": "Suomussalmen Kehitysvammaisten Tuki ry",
+      "companyType": "company_id",
+      "createdAt": "2024-11-05",
+      "diaryNumber": "SUO-24-1540-T",
+      "id": 1540,
+      "isEdited": false,
+      "isOnlyFinancials": false,
+      "isOverdue": false,
+      "mainIndustry": "Muualla luokittelemattomat muut järjestöt",
+      "otherCompanyId": null,
+      "reportingEndDate": null,
+      "reportingStartDate": null,
+      "termId": 2,
+      "useForExit": true
+     },
+     "companyId": "1505839-5",
+     "companyName": "Suomussalmen Kehitysvammaisten Tuki ry",
+     "companyType": "company_id",
+     "createdAt": "2024-11-05",
+     "diaryNumber": "SUO-24-17-P",
+     "exitDate": "2024-11-05",
+     "exitReason": "minimal",
+     "id": 17,
+     "isEdited": false,
+     "otherCompanyId": null,
+     "reportingEndDate": null
+    },
+    "firstSeen": "2026-12-22",
+    "hash": "086aaa28c08cec6ebbab254f28c27ffdc979081f11c25c51ab0fb3c5dfbb7a4c",
+    "observedVia": "live"
    }
   ]
  }
