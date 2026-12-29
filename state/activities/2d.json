@@ -2902,6 +2902,91 @@
    }
   ]
  },
+ "AUT-26-8596-T": {
+  "key": "AUT-26-8596-T",
+  "versions": [
+   {
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2026-12-28",
+     "companyId": "0211036-9",
+     "companyName": "Autoalan Keskusliitto ry",
+     "companyType": "company_id",
+     "createdAt": "2026-12-28",
+     "diaryNumber": "AUT-26-8596-T",
+     "id": 8596,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": true,
+     "mainIndustry": "Elinkeinoelämän ja työnantajajärjestöjen toiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 3,
+      "reportingEndDate": "2025-06-30T00:00:00.000Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2025-01-01T00:00:00.000Z",
+      "signUpEndDate": "2025-08-31T00:00:00.000Z",
+      "signUpStartDate": "2025-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 3,
+     "topics": [
+      {
+       "activityNotificationId": 8596,
+       "activityType": "direct",
+       "contactTopicOther": "Autoalan ajankohtaiset asiat mm. liikenteen verotuksen uudistaminen sekä autoalan markkinatilanne",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 35683,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 2299,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35683,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 2388,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35683,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 2389,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2026-12-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35683,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-29",
+    "hash": "ed8410663bb5bd484f3c1e7b91bdb32eb6853c747deb63dd551616b4691a283d",
+    "observedVia": "live"
+   }
+  ]
+ },
  "BAM-25-3351-T": {
   "key": "BAM-25-3351-T",
   "removedAt": "2026-12-18",

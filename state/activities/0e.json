@@ -8534,6 +8534,91 @@
    }
   ]
  },
+ "AUT-26-8597-T": {
+  "key": "AUT-26-8597-T",
+  "versions": [
+   {
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2026-12-28",
+     "companyId": "0211036-9",
+     "companyName": "Autoalan Keskusliitto ry",
+     "companyType": "company_id",
+     "createdAt": "2026-12-28",
+     "diaryNumber": "AUT-26-8597-T",
+     "id": 8597,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": true,
+     "mainIndustry": "Elinkeinoelämän ja työnantajajärjestöjen toiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 4,
+      "reportingEndDate": "2025-12-31T00:00:00.000Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2025-07-01T00:00:00.000Z",
+      "signUpEndDate": "2026-02-28T00:00:00.000Z",
+      "signUpStartDate": "2026-01-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 4,
+     "topics": [
+      {
+       "activityNotificationId": 8597,
+       "activityType": "direct",
+       "contactTopicOther": "Autoalan markkinatilanne sekä liikenteen päästövähennystavoitteet ja toimenpiteet",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 35684,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 3815,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35684,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 3170,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35684,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 3736,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2026-12-28",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35684,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-29",
+    "hash": "bbb666beb17cb5a0b43407f03fcb83de00056f2dde943aa2b836ed93f0326d78",
+    "observedVia": "live"
+   }
+  ]
+ },
  "BAR-26-7888-T": {
   "key": "BAR-26-7888-T",
   "versions": [
