@@ -5864,6 +5864,138 @@
    }
   ]
  },
+ "BUC-26-8599-T": {
+  "key": "BUC-26-8599-T",
+  "versions": [
+   {
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2025-11-10",
+     "companyId": "3431646-8",
+     "companyName": "Bucket Agency Oy",
+     "companyType": "company_id",
+     "createdAt": "2026-12-30",
+     "diaryNumber": "BUC-26-8599-T",
+     "id": 8599,
+     "isEdited": true,
+     "isOnlyFinancials": false,
+     "isOverdue": true,
+     "mainIndustry": "Suhdetoiminta ja viestintä",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 3,
+      "reportingEndDate": "2025-06-30T00:00:00.000Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2025-01-01T00:00:00.000Z",
+      "signUpEndDate": "2025-08-31T00:00:00.000Z",
+      "signUpStartDate": "2025-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 3,
+     "topics": [
+      {
+       "activityNotificationId": 8599,
+       "activityType": "contact_for_customer",
+       "contactTopicOther": "Kespron kampanja: ravintola-alan toimintaedellytysten parantaminen.\n\nKeskustelukutsuja valtakunnallisesti käytyihin keskusteluihin ravintola-alan tulevaisuudesta päättäjien ja eri alueiden ravintoloitsijoiden kanssa. Keskustelutilaisuudet käytiin Kespron fasilitoimina päättäjien ja paikallisten ravintoloitsijoiden välillä, ja niissä keskusteltiin alueen ravintoloitsijoiden ja päättäjien ravintolakulttuuriin liittyvistä huomioista, alan haasteista ja mahdollisuuksista.",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 35687,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 2309,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35687,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 3762,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35687,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 2336,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35687,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 2323,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35687,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 2318,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35687,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 2718,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35687,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 2667,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35687,
+         "contactMethods": [
+          "mail"
+         ],
+         "contactedTargetId": 2758,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2026-12-30",
+       "customerCompanyId": "0109862-8",
+       "customerCompanyName": "Kesko Oyj",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [
+        {
+         "activityNotificationTopicId": 35687,
+         "createdAt": "2026-12-30",
+         "id": 6,
+         "title": "Kespro"
+        }
+       ],
+       "id": 35687,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "c49785b15baea2268f59e3e05a13e9d0ccb79a452ba7d219c8e87925c85be6ea",
+    "observedVia": "live"
+   }
+  ]
+ },
  "DIG-26-7921-T": {
   "key": "DIG-26-7921-T",
   "versions": [

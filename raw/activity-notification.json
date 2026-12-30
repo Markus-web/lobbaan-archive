@@ -209962,121 +209962,6 @@
   "useForExit": false
  },
  {
-  "activityAmount": "many",
-  "activityNotificationDate": "2025-11-10",
-  "companyId": "3431646-8",
-  "companyName": "Bucket Agency Oy",
-  "companyType": "company_id",
-  "createdAt": "2025-11-10",
-  "diaryNumber": "BUC-25-4671-T",
-  "id": 4671,
-  "isEdited": false,
-  "isOnlyFinancials": false,
-  "isOverdue": true,
-  "mainIndustry": "Suhdetoiminta ja viestintä",
-  "otherCompanyId": null,
-  "previousYearFinancials": null,
-  "reportingEndDate": null,
-  "reportingStartDate": null,
-  "supplementaryCompanyNames": [],
-  "term": {
-   "collectFinancials": false,
-   "createdAt": "2024-06-20",
-   "id": 3,
-   "reportingEndDate": "2025-06-30T00:00:00.000Z",
-   "reportingPeriodOngoing": false,
-   "reportingStartDate": "2025-01-01T00:00:00.000Z",
-   "signUpEndDate": "2025-08-31T00:00:00.000Z",
-   "signUpStartDate": "2025-07-01T00:00:00.000Z",
-   "status": "closed"
-  },
-  "termId": 3,
-  "topics": [
-   {
-    "activityNotificationId": 4671,
-    "activityType": "contact_for_customer",
-    "contactTopicOther": "Kespron kampanja: ravintola-alan toimintaedellytysten parantaminen.\n\nKeskustelukutsuja valtakunnallisesti käytyihin keskusteluihin ravintola-alan tulevaisuudesta päättäjien ja eri alueiden ravintoloitsijoiden kanssa. Keskustelutilaisuudet käytiin Kespron fasilitoimina päättäjien ja paikallisten ravintoloitsijoiden välillä, ja niissä keskusteltiin alueen ravintoloitsijoiden ja päättäjien ravintolakulttuuriin liittyvistä huomioista, alan haasteista ja mahdollisuuksista.",
-    "contactTopicProject": null,
-    "contactTopicType": "other",
-    "contactedTargets": [
-     {
-      "activityNotificationTopicId": 20699,
-      "contactMethods": [
-       "mail"
-      ],
-      "contactedTargetId": 2309,
-      "otherContactMethod": ""
-     },
-     {
-      "activityNotificationTopicId": 20699,
-      "contactMethods": [
-       "mail"
-      ],
-      "contactedTargetId": 3762,
-      "otherContactMethod": ""
-     },
-     {
-      "activityNotificationTopicId": 20699,
-      "contactMethods": [
-       "mail"
-      ],
-      "contactedTargetId": 2336,
-      "otherContactMethod": ""
-     },
-     {
-      "activityNotificationTopicId": 20699,
-      "contactMethods": [
-       "mail"
-      ],
-      "contactedTargetId": 2323,
-      "otherContactMethod": ""
-     },
-     {
-      "activityNotificationTopicId": 20699,
-      "contactMethods": [
-       "mail"
-      ],
-      "contactedTargetId": 2318,
-      "otherContactMethod": ""
-     },
-     {
-      "activityNotificationTopicId": 20699,
-      "contactMethods": [
-       "mail"
-      ],
-      "contactedTargetId": 2718,
-      "otherContactMethod": ""
-     },
-     {
-      "activityNotificationTopicId": 20699,
-      "contactMethods": [
-       "mail"
-      ],
-      "contactedTargetId": 2667,
-      "otherContactMethod": ""
-     },
-     {
-      "activityNotificationTopicId": 20699,
-      "contactMethods": [
-       "mail"
-      ],
-      "contactedTargetId": 2758,
-      "otherContactMethod": ""
-     }
-    ],
-    "createdAt": "2025-11-10",
-    "customerCompanyId": "3431646-8",
-    "customerCompanyName": "Bucket Agency Oy",
-    "customerOtherCompanyId": "",
-    "customerSupplementaryCompanyNames": [],
-    "id": 20699,
-    "supportQuality": "",
-    "title": null
-   }
-  ],
-  "useForExit": false
- },
- {
   "activityAmount": "none",
   "activityNotificationDate": "2026-04-10",
   "companyId": "3431646-8",
@@ -210140,6 +210025,161 @@
   },
   "termId": 5,
   "topics": [],
+  "useForExit": false
+ },
+ {
+  "activityAmount": "none",
+  "activityNotificationDate": "2026-12-21",
+  "companyId": "3431646-8",
+  "companyName": "Bucket Agency Oy",
+  "companyType": "company_id",
+  "createdAt": "2026-12-21",
+  "diaryNumber": "BUC-26-8579-T",
+  "id": 8579,
+  "isEdited": false,
+  "isOnlyFinancials": false,
+  "isOverdue": false,
+  "mainIndustry": "Suhdetoiminta ja viestintä",
+  "otherCompanyId": null,
+  "previousYearFinancials": null,
+  "reportingEndDate": "2026-12-21T08:25:21.317Z",
+  "reportingStartDate": null,
+  "supplementaryCompanyNames": [],
+  "term": {
+   "collectFinancials": false,
+   "createdAt": "2024-06-20",
+   "id": 6,
+   "reportingEndDate": "2026-12-31T00:00:00.000Z",
+   "reportingPeriodOngoing": true,
+   "reportingStartDate": "2026-07-01T00:00:00.000Z",
+   "signUpEndDate": "2027-02-28T00:00:00.000Z",
+   "signUpStartDate": "2027-01-01T00:00:00.000Z",
+   "status": "draft"
+  },
+  "termId": 6,
+  "topics": [],
+  "useForExit": true
+ },
+ {
+  "activityAmount": "many",
+  "activityNotificationDate": "2025-11-10",
+  "companyId": "3431646-8",
+  "companyName": "Bucket Agency Oy",
+  "companyType": "company_id",
+  "createdAt": "2026-12-30",
+  "diaryNumber": "BUC-26-8599-T",
+  "id": 8599,
+  "isEdited": true,
+  "isOnlyFinancials": false,
+  "isOverdue": true,
+  "mainIndustry": "Suhdetoiminta ja viestintä",
+  "otherCompanyId": null,
+  "previousYearFinancials": null,
+  "reportingEndDate": null,
+  "reportingStartDate": null,
+  "supplementaryCompanyNames": [],
+  "term": {
+   "collectFinancials": false,
+   "createdAt": "2024-06-20",
+   "id": 3,
+   "reportingEndDate": "2025-06-30T00:00:00.000Z",
+   "reportingPeriodOngoing": false,
+   "reportingStartDate": "2025-01-01T00:00:00.000Z",
+   "signUpEndDate": "2025-08-31T00:00:00.000Z",
+   "signUpStartDate": "2025-07-01T00:00:00.000Z",
+   "status": "closed"
+  },
+  "termId": 3,
+  "topics": [
+   {
+    "activityNotificationId": 8599,
+    "activityType": "contact_for_customer",
+    "contactTopicOther": "Kespron kampanja: ravintola-alan toimintaedellytysten parantaminen.\n\nKeskustelukutsuja valtakunnallisesti käytyihin keskusteluihin ravintola-alan tulevaisuudesta päättäjien ja eri alueiden ravintoloitsijoiden kanssa. Keskustelutilaisuudet käytiin Kespron fasilitoimina päättäjien ja paikallisten ravintoloitsijoiden välillä, ja niissä keskusteltiin alueen ravintoloitsijoiden ja päättäjien ravintolakulttuuriin liittyvistä huomioista, alan haasteista ja mahdollisuuksista.",
+    "contactTopicProject": null,
+    "contactTopicType": "other",
+    "contactedTargets": [
+     {
+      "activityNotificationTopicId": 35687,
+      "contactMethods": [
+       "mail"
+      ],
+      "contactedTargetId": 2309,
+      "otherContactMethod": ""
+     },
+     {
+      "activityNotificationTopicId": 35687,
+      "contactMethods": [
+       "mail"
+      ],
+      "contactedTargetId": 3762,
+      "otherContactMethod": ""
+     },
+     {
+      "activityNotificationTopicId": 35687,
+      "contactMethods": [
+       "mail"
+      ],
+      "contactedTargetId": 2336,
+      "otherContactMethod": ""
+     },
+     {
+      "activityNotificationTopicId": 35687,
+      "contactMethods": [
+       "mail"
+      ],
+      "contactedTargetId": 2323,
+      "otherContactMethod": ""
+     },
+     {
+      "activityNotificationTopicId": 35687,
+      "contactMethods": [
+       "mail"
+      ],
+      "contactedTargetId": 2318,
+      "otherContactMethod": ""
+     },
+     {
+      "activityNotificationTopicId": 35687,
+      "contactMethods": [
+       "mail"
+      ],
+      "contactedTargetId": 2718,
+      "otherContactMethod": ""
+     },
+     {
+      "activityNotificationTopicId": 35687,
+      "contactMethods": [
+       "mail"
+      ],
+      "contactedTargetId": 2667,
+      "otherContactMethod": ""
+     },
+     {
+      "activityNotificationTopicId": 35687,
+      "contactMethods": [
+       "mail"
+      ],
+      "contactedTargetId": 2758,
+      "otherContactMethod": ""
+     }
+    ],
+    "createdAt": "2026-12-30",
+    "customerCompanyId": "0109862-8",
+    "customerCompanyName": "Kesko Oyj",
+    "customerOtherCompanyId": "",
+    "customerSupplementaryCompanyNames": [
+     {
+      "activityNotificationTopicId": 35687,
+      "createdAt": "2026-12-30",
+      "id": 6,
+      "title": "Kespro"
+     }
+    ],
+    "id": 35687,
+    "supportQuality": "",
+    "title": null
+   }
+  ],
   "useForExit": false
  },
  {
@@ -416151,7 +416191,7 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-08-29",
-    "title": "Ivalo Airport"
+    "title": "Finavia SnowHow"
    },
    {
     "createdAt": "2025-08-29",
@@ -416291,7 +416331,7 @@
    },
    {
     "createdAt": "2025-08-29",
-    "title": "Finavia SnowHow"
+    "title": "Ivalo Airport"
    },
    {
     "createdAt": "2025-08-29",
@@ -626301,15 +626341,15 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-09-02",
-    "title": "Kvs Säätiö"
-   },
-   {
-    "createdAt": "2025-09-02",
     "title": "Kvs Foundation"
    },
    {
     "createdAt": "2025-09-02",
     "title": "Kvs Stiftelse"
+   },
+   {
+    "createdAt": "2025-09-02",
+    "title": "Kvs Säätiö"
    }
   ],
   "term": {
@@ -2071958,11 +2071998,11 @@
   "supplementaryCompanyNames": [
    {
     "createdAt": "2025-09-02",
-    "title": "XD Ventures"
+    "title": "XD Solutions"
    },
    {
     "createdAt": "2025-09-02",
-    "title": "XD Solutions"
+    "title": "XD Ventures"
    }
   ],
   "term": {
