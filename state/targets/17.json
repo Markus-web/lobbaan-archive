@@ -2709,7 +2709,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "86c64bbdadb01fd515b09737099101b39a62ee9de962aec8ab98001e2a0d70e1",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-30"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-29",
+      "department": "",
+      "id": 19932,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 19932,
+     "fi": {
+      "createdAt": "2026-12-29",
+      "department": "Perussuomalaisten eduskuntaryhmä",
+      "id": 19930,
+      "name": "Wille Rydman",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 19930,
+     "hash": "48b2d9e20b0d58f2941ff21205566e50",
+     "id": 5648,
+     "sv": {
+      "createdAt": "2026-12-29",
+      "department": "Sannfinländarnas riksdagsgrupp",
+      "id": 19931,
+      "name": "Wille Rydman",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 19931,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "4184ec3e194385195e4bcf4dc25bda27df6b2887496016272ebb7603653da252",
+    "observedVia": "live"
    }
   ]
  },

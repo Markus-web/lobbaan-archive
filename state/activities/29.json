@@ -156,6 +156,273 @@
    }
   ]
  },
+ "AUT-26-8598-T": {
+  "key": "AUT-26-8598-T",
+  "versions": [
+   {
+    "data": {
+     "activityAmount": "many",
+     "activityNotificationDate": "2026-12-29",
+     "companyId": "0211036-9",
+     "companyName": "Autoalan Keskusliitto ry",
+     "companyType": "company_id",
+     "createdAt": "2026-12-29",
+     "diaryNumber": "AUT-26-8598-T",
+     "id": 8598,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": true,
+     "mainIndustry": "Elinkeinoelämän ja työnantajajärjestöjen toiminta",
+     "otherCompanyId": null,
+     "previousYearFinancials": {
+      "activityNotificationId": 8598,
+      "createdAt": "2026-12-29",
+      "id": 769,
+      "lobbying": {
+       "employeeTotal": 4,
+       "externalLobbyingGuidanceCosts": 0,
+       "manYears": "less_than_one",
+       "marketingCosts": "between_1000_and_4999",
+       "representationCosts": "between_1000_and_4999"
+      },
+      "lobbyingGuidance": {
+       "revenue": null
+      }
+     },
+     "reportingEndDate": null,
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": true,
+      "createdAt": "2024-06-20",
+      "id": 5,
+      "reportingEndDate": "2026-06-30T00:00:00.000Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2026-01-01T00:00:00.000Z",
+      "signUpEndDate": "2026-08-31T00:00:00.000Z",
+      "signUpStartDate": "2026-07-01T00:00:00.000Z",
+      "status": "closed"
+     },
+     "termId": 5,
+     "topics": [
+      {
+       "activityNotificationId": 8598,
+       "activityType": "direct",
+       "contactTopicOther": "Liikenteen verotuksen ja rahoituksen kokonaisuudistus ja autoalan markkinatilanne",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 4138,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 4547,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 4064,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 4166,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 4225,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 4102,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 4437,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 4195,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 4370,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "online"
+         ],
+         "contactedTargetId": 4070,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 3965,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 3960,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 5327,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 5329,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 4502,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 5335,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35685,
+         "contactMethods": [
+          "meeting",
+          "online"
+         ],
+         "contactedTargetId": 5339,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2026-12-29",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35685,
+       "supportQuality": "",
+       "title": null
+      },
+      {
+       "activityNotificationId": 8598,
+       "activityType": "direct",
+       "contactTopicOther": "Autoalan markkinatilanne ja liikenteen päästövähennystavoitteet ja toimenpiteet",
+       "contactTopicProject": null,
+       "contactTopicType": "other",
+       "contactedTargets": [
+        {
+         "activityNotificationTopicId": 35686,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 3973,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35686,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 3981,
+         "otherContactMethod": ""
+        },
+        {
+         "activityNotificationTopicId": 35686,
+         "contactMethods": [
+          "meeting"
+         ],
+         "contactedTargetId": 3983,
+         "otherContactMethod": ""
+        }
+       ],
+       "createdAt": "2026-12-29",
+       "customerCompanyId": "",
+       "customerCompanyName": "",
+       "customerOtherCompanyId": "",
+       "customerSupplementaryCompanyNames": [],
+       "id": 35686,
+       "supportQuality": "",
+       "title": null
+      }
+     ],
+     "useForExit": false
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "6049bea59c66467511770883ca89328846c3ceb691c6de2f88dacfccfabb2ba7",
+    "observedVia": "live"
+   }
+  ]
+ },
  "BET-26-7836-T": {
   "key": "BET-26-7836-T",
   "versions": [

@@ -3265,7 +3265,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "ec64b0ce41bac844c8861ecdaec16e68d6bf6bf8d32594272f215e31f5467e6f",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-30"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-29",
+      "department": "",
+      "id": 19920,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 19920,
+     "fi": {
+      "createdAt": "2026-12-29",
+      "department": "-",
+      "id": 19918,
+      "name": "Niko Ohvo",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 19918,
+     "hash": "92f1e6d2359e3a9d7c8a64259478a705",
+     "id": 6199,
+     "sv": {
+      "createdAt": "2026-12-29",
+      "department": "-",
+      "id": 19919,
+      "name": "Niko Ohvo",
+      "organization": "Finansministeriet (FM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 19919,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "9232a1a987c596ea7f88b85c35ab5007af0985dfedbb8c3eb98d3950b17473ad",
+    "observedVia": "live"
    }
   ]
  },

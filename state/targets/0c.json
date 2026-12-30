@@ -2479,7 +2479,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "5c031f99483d19d5ef9a276a2258cfc1eb60985f166928a6458e5a4a9421a768",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-30"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-29",
+      "department": "",
+      "id": 19935,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 19935,
+     "fi": {
+      "createdAt": "2026-12-29",
+      "department": "Sosialidemokraattinen eduskuntaryhmä",
+      "id": 19933,
+      "name": "Miapetra Kumpula-Natri",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 19933,
+     "hash": "bd25188c04485b68034f80b307e56e22",
+     "id": 5792,
+     "sv": {
+      "createdAt": "2026-12-29",
+      "department": "Socialdemokratiska riksdagsgruppen",
+      "id": 19934,
+      "name": "Miapetra Kumpula-Natri",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 19934,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "959e3aef986ee1a6237b8a0de512e6ffee6c6e9dd6be1d5a24841052ef3ecfc3",
+    "observedVia": "live"
    }
   ]
  },

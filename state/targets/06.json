@@ -2341,7 +2341,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "6f9a45d27005b817dd3406160127c7147281c79cab9db422f788d37d5f88e180",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-30"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-29",
+      "department": "",
+      "id": 19878,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 19878,
+     "fi": {
+      "createdAt": "2026-12-29",
+      "department": "Hallintopoliittinen osasto",
+      "id": 19876,
+      "name": "Teemu Penttilä",
+      "organization": "Puolustusministeriö (PLM)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 19876,
+     "hash": "3c2d28c52922158c4f521aea278b267b",
+     "id": 5734,
+     "sv": {
+      "createdAt": "2026-12-29",
+      "department": "Förvaltningspolitiska avdelningen",
+      "id": 19877,
+      "name": "Teemu Penttilä",
+      "organization": "Försvarsministeriet (FöM)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 19877,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "6fa875313280a9ddcd9dfe52e48d9e6fd3180a19e64aa87c091a42a5833445bd",
+    "observedVia": "live"
    }
   ]
  },
@@ -2479,7 +2529,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "d189ceddf7b87bf8826e471f72ac236596f4d3d5caaac9bbad10074fcec9145e",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-30"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-29",
+      "department": "",
+      "id": 19941,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 19941,
+     "fi": {
+      "createdAt": "2026-12-29",
+      "department": "-",
+      "id": 19939,
+      "name": "Iina Mattila",
+      "organization": "Maa- ja metsätalousministeriö (MMM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 19939,
+     "hash": "59b7b749cac19d49f2e267eb47a10624",
+     "id": 5811,
+     "sv": {
+      "createdAt": "2026-12-29",
+      "department": "-",
+      "id": 19940,
+      "name": "Iina Mattila",
+      "organization": "Jord- och skogsbruksministeriet (JSM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 19940,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "e0576b30d28d1f250daec509e3105a41f755d490ec5d9d9a327411847dc6920a",
+    "observedVia": "live"
    }
   ]
  },
@@ -2802,6 +2902,98 @@
     "firstSeen": "2026-08-07",
     "hash": "9015691e60b042e9ff1674e9c41e79e81bd1d3b50ec761449fb7083109621293",
     "observedVia": "local-snapshot:2026-08-07"
+   }
+  ]
+ },
+ "6338": {
+  "key": "6338",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-29",
+     "en": {
+      "createdAt": "2026-12-29",
+      "department": "",
+      "id": 19956,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 19956,
+     "fi": {
+      "createdAt": "2026-12-29",
+      "department": "-",
+      "id": 19954,
+      "name": "Velipekka Nummikoski",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "Pääministerin erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 19954,
+     "hash": "3b3307ac1a3c0b29132bac33e5d17a4c",
+     "id": 6338,
+     "sv": {
+      "createdAt": "2026-12-29",
+      "department": "-",
+      "id": 19955,
+      "name": "Velipekka Nummikoski",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "Statsministerns specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 19955,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "d370357c3bd3ea39aadd730dbc38b48aaaeaf67582fa67b969646eb3f091e414",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6341": {
+  "key": "6341",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-29",
+     "en": {
+      "createdAt": "2026-12-29",
+      "department": "",
+      "id": 19965,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 19965,
+     "fi": {
+      "createdAt": "2026-12-29",
+      "department": "",
+      "id": 19963,
+      "name": "Jyri Rantala",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "Selvityshenkilö",
+      "unit": "-"
+     },
+     "fiId": 19963,
+     "hash": "80b5091026bee7818b8bde8b53be2257",
+     "id": 6341,
+     "sv": {
+      "createdAt": "2026-12-29",
+      "department": "-",
+      "id": 19964,
+      "name": "Jyri Rantala",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "Utredningsperson",
+      "unit": "-"
+     },
+     "svId": 19964,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "6c0c0e700e4dbbd363ff08931e9997f923b8427884efa3381055c97e86fce95a",
+    "observedVia": "live"
    }
   ]
  }

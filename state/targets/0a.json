@@ -3215,7 +3215,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "3054995d9b66efca7c2f50ab7f650606ab7853803852063d6e11f0b18b22e65e",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-30"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-29",
+      "department": "",
+      "id": 19929,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 19929,
+     "fi": {
+      "createdAt": "2026-12-29",
+      "department": "-",
+      "id": 19927,
+      "name": "Mikko Polvinen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 19927,
+     "hash": "fafe25dd21fa0ec1f32c162a141ad4bf",
+     "id": 5576,
+     "sv": {
+      "createdAt": "2026-12-29",
+      "department": "-",
+      "id": 19928,
+      "name": "Mikko Polvinen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 19928,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "4509d2282253312f91f692aa28d78cc6c73b64601217fddd0a2e6bfc8d93803a",
+    "observedVia": "live"
    }
   ]
  },

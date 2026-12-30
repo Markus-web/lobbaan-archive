@@ -2985,7 +2985,103 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "15f23e5204add98f74d124114c7a477627d14845e86fa3b42857043c7ae851be",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-30"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-29",
+      "department": "",
+      "id": 19917,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 19917,
+     "fi": {
+      "createdAt": "2026-12-29",
+      "department": "Kehittämis- ja hallintotoiminto",
+      "id": 19915,
+      "name": "Anu Nousiainen",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "Hallinto- ja kehitysjohtaja, ylijohtaja",
+      "unit": "-"
+     },
+     "fiId": 19915,
+     "hash": "b12fd7557e2c44da58dde378fba26bb7",
+     "id": 6231,
+     "sv": {
+      "createdAt": "2026-12-29",
+      "department": "Utvecklings- och förvaltningsfunktionen",
+      "id": 19916,
+      "name": "Anu Nousiainen",
+      "organization": "Finansministeriet (FM)",
+      "title": "Förvaltnings- och utvecklingsdirektör, överdirektör",
+      "unit": "-"
+     },
+     "svId": 19916,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "88cc93cc8227fa6baddaed18f23a9b430fd0bb938760aa527b8ef3726c4e367d",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6330": {
+  "key": "6330",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-29",
+     "en": {
+      "createdAt": "2026-12-29",
+      "department": "",
+      "id": 19914,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 19914,
+     "fi": {
+      "createdAt": "2026-12-29",
+      "department": "Konsulipalvelut",
+      "id": 19912,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Viisumipalveluyksikkö"
+     },
+     "fiId": 19912,
+     "hash": "a7343a0470eca2ee84502bc181f20fb6",
+     "id": 6330,
+     "sv": {
+      "createdAt": "2026-12-29",
+      "department": "Konsulära tjänster",
+      "id": 19913,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för viseringstjänster"
+     },
+     "svId": 19913,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "a7c0ea3edfb00bff80fc3b277568647d736c446aa4d5cfa24df6cbb425d4aa34",
+    "observedVia": "live"
    }
   ]
  }

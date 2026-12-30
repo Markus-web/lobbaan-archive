@@ -3215,7 +3215,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "77e4b084bef9fd8c70d5f27a15938dd294025cd37bdaca5e58e356f82a0d3012",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-30"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-29",
+      "department": "",
+      "id": 19893,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 19893,
+     "fi": {
+      "createdAt": "2026-12-29",
+      "department": "-",
+      "id": 19891,
+      "name": "Annika Hoffrén",
+      "organization": "Oikeusministeriö (OM)",
+      "title": "Erityisavustaja ",
+      "unit": "-"
+     },
+     "fiId": 19891,
+     "hash": "ef7ab188463e87868d5b1b814143bab0",
+     "id": 5845,
+     "sv": {
+      "createdAt": "2026-12-29",
+      "department": "-",
+      "id": 19892,
+      "name": "Annika Hoffrén",
+      "organization": "Justitieministeriet (JM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 19892,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-30",
+    "hash": "931c92cb61329c15df789d956e8e8f717cad8be7f9ee50f26015e144747070d4",
+    "observedVia": "live"
    }
   ]
  },
