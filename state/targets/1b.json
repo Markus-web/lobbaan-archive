@@ -2713,7 +2713,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "b9bd8660ae69293d3139426280c135476e0b1ce99b5f75723f9309ceddf86b70",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20007,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20007,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Konserniosasto",
+      "id": 20005,
+      "name": "-",
+      "organization": "Liikenne- ja viestintäministeriö (LVM)",
+      "title": "-",
+      "unit": "Tietopohja- ja kehittämisyksikkö"
+     },
+     "fiId": 20005,
+     "hash": "4e56a0bd7e065ee09280bbece1ae1d48",
+     "id": 5954,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Koncernavdelningen",
+      "id": 20006,
+      "name": "-",
+      "organization": "Kommunikationsministeriet (KM)",
+      "title": "-",
+      "unit": "Enheten för kunskapsunderlag och utveckling"
+     },
+     "svId": 20006,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "17f46cb978a05b33cb224eabaab1d358a2d984e3dde9b4e03e8e0bab2fb44bfb",
+    "observedVia": "live"
    }
   ]
  },
@@ -2806,6 +2856,788 @@
     "firstSeen": "2026-08-07",
     "hash": "ba5d2b46cd06b716951a5c6c8774dca9eb431fea9572e5e022cfddf8612c2942",
     "observedVia": "local-snapshot:2026-08-07"
+   }
+  ]
+ },
+ "6430": {
+  "key": "6430",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20502,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20502,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Perussuomalaisten eduskuntaryhmä",
+      "id": 20500,
+      "name": "Pia Sillanpää",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20500,
+     "hash": "ed64229f6338e1f2fde52b595f47ff87",
+     "id": 6430,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Sannfinländarnas riksdagsgrupp",
+      "id": 20501,
+      "name": "Pia Sillanpää",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20501,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "fb84cddf37c038a2478be89ed818d427d8482b4b13271a6f41c0d22794ba827f",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6458": {
+  "key": "6458",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20611,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20611,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Vasemmistoliiton eduskuntaryhmä",
+      "id": 20609,
+      "name": "Mai Kivelä",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20609,
+     "hash": "03ea56f75debe5f91acc2b36e28294c7",
+     "id": 6458,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Vänsterförbundets riksdagsgrupp",
+      "id": 20610,
+      "name": "Mai Kivelä",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20610,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "6e0b2d672b8a2bd4ba5f87d804a2d1f112f5c04db76cfa92deba7f30a3f0e6fc",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6463": {
+  "key": "6463",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20626,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20626,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Vihreä eduskuntaryhmä",
+      "id": 20624,
+      "name": "-",
+      "organization": "Eduskunta",
+      "title": "Henkilöstö (pl. kansanedustajat ja kansanedustajan avustajat)",
+      "unit": "-"
+     },
+     "fiId": 20624,
+     "hash": "0dbe624fbd0608982d0ac1f7b3194944",
+     "id": 6463,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Gröna riksdagsgruppen",
+      "id": 20625,
+      "name": "-",
+      "organization": "Riksdagen",
+      "title": "Personal (exkl. riksdagsledamöter och ledamotsassistenter)",
+      "unit": "-"
+     },
+     "svId": 20625,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "c93d1cc4d69f1c98e52376e537ed03622f4e1f754bf07e034adbc4244ee41cf0",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6475": {
+  "key": "6475",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20662,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20662,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Vihreä eduskuntaryhmä",
+      "id": 20660,
+      "name": "Saara Hyrkkö",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20660,
+     "hash": "a9afc415fed7ee3ace1161ffe8c80b78",
+     "id": 6475,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Gröna riksdagsgruppen",
+      "id": 20661,
+      "name": "Saara Hyrkkö",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20661,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "80f1567c1f6efc95ef6b6d89dfb909898a3698d2fc3017fc8e3111c6d7a4fbda",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6487": {
+  "key": "6487",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20695,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20695,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Konserniosasto",
+      "id": 20693,
+      "name": "-",
+      "organization": "Liikenne- ja viestintäministeriö (LVM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 20693,
+     "hash": "fa78fadde0cec38e2c5552d5eec2cec6",
+     "id": 6487,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Koncernavdelningen",
+      "id": 20694,
+      "name": "-",
+      "organization": "Kommunikationsministeriet (KM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 20694,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "d34ec8ba694e9d1c838da11687a1424ac4626fb6a995922c2681e9897a664308",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6502": {
+  "key": "6502",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20868,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20868,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20866,
+      "name": "Aleksi Jäntti",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20866,
+     "hash": "a67a3c191fa6c883a9533829f0e3ef70",
+     "id": 6502,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20867,
+      "name": "Aleksi Jäntti",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20867,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b4604f0391ad79108d1d5973c679a64172a2ad793517add0809c97adfcaf9cae",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6509": {
+  "key": "6509",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20889,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20889,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20887,
+      "name": "Janne Heikkinen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20887,
+     "hash": "2dbb6abe6ae9fa1f92648c9777a720c4",
+     "id": 6509,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20888,
+      "name": "Janne Heikkinen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20888,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "78bc7df10deea188045c567a27cab979e257a5d5970f9b1cb1ce0b45c4af89cd",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6583": {
+  "key": "6583",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20811,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20811,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosialidemokraattinen eduskuntaryhmä",
+      "id": 20809,
+      "name": "Paula Werning",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20809,
+     "hash": "e6cdf497f99e81e459004fc4061c702c",
+     "id": 6583,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Socialdemokratiska riksdagsgruppen",
+      "id": 20810,
+      "name": "Paula Werning",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20810,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "5f7a6cc640c2a406d341ffe4a0e2126156bd9d0b467f3d70279a2b58513fc298",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6601": {
+  "key": "6601",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21015,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21015,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21013,
+      "name": "Timo Karhunen",
+      "organization": "Oikeusministeriö (OM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 21013,
+     "hash": "54260c2dd3b2e77f0b1285795aaf1538",
+     "id": 6601,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21014,
+      "name": "Timo Karhunen",
+      "organization": "Justitieministeriet (JM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 21014,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "ee3c07986f606fbb290f9f066c22d842ef51b062ce88c63913c8ab146cca218e",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6644": {
+  "key": "6644",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21144,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21144,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21142,
+      "name": "Päivi Nerg",
+      "organization": "Opetus- ja kulttuuriministeriö (OKM)",
+      "title": "Valtiosihteeri",
+      "unit": "-"
+     },
+     "fiId": 21142,
+     "hash": "b4f335b1d5aa394fec12613fb370d827",
+     "id": 6644,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21143,
+      "name": "Päivi Nerg",
+      "organization": "Undervisnings- och kulturministeriet (UKM)",
+      "title": "Statssekreterare",
+      "unit": "-"
+     },
+     "svId": 21143,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "d5a70feecf5d5d9557e4f9c6f4719eb12c3d78a2ca7c787e46b8bb1c0b2e69ef",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6746": {
+  "key": "6746",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21450,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21450,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21448,
+      "name": "-",
+      "organization": "Puolustusministeriö (PLM)",
+      "title": "-",
+      "unit": "Turvallisuuskomitean sihteeristö"
+     },
+     "fiId": 21448,
+     "hash": "cc14695e3834bc44e7057a1247f69a78",
+     "id": 6746,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21449,
+      "name": "-",
+      "organization": "Försvarsministeriet (FöM)",
+      "title": "-",
+      "unit": "Säkerhetskommittén"
+     },
+     "svId": 21449,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b077be0bab3d39f1cf58fa29bda1bb576d8ec500d11cf50eb5a1e278bca3a8db",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6864": {
+  "key": "6864",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21954,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21954,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21952,
+      "name": "-",
+      "organization": "Työ- ja elinkeinoministeriö (TEM)",
+      "title": "-",
+      "unit": "Henkilöstö- ja hallintoyksikkö"
+     },
+     "fiId": 21952,
+     "hash": "a8d8aff20b4e7716b622d97f9ba45c00",
+     "id": 6864,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21953,
+      "name": "-",
+      "organization": "Arbets- och näringsministeriet (ANM)",
+      "title": "-",
+      "unit": "Personal- och förvaltningsenheten"
+     },
+     "svId": 21953,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "8bda4b0195ede731889bc0c6fe99e8290ea9903544c8b63444999afeb58b5b94",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6897": {
+  "key": "6897",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21753,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21753,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21751,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Strategiayksikkö"
+     },
+     "fiId": 21751,
+     "hash": "e9434cc333db55e409a41a0d3ee448bd",
+     "id": 6897,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21752,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Strategienheten"
+     },
+     "svId": 21752,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "7e337f5be0148d5b2904825e987f789949299c5edcbdb6d9b625a8832be56bef",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6898": {
+  "key": "6898",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21756,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21756,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21754,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Talousyksikkö"
+     },
+     "fiId": 21754,
+     "hash": "b42b8e154a5961728460223b705ff3ea",
+     "id": 6898,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21755,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Ekonomienheten"
+     },
+     "svId": 21755,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "36b30232e986506f190abf62f8c3fdf2b93d8a19631c6ec3dc8ea6fafa18d244",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6921": {
+  "key": "6921",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21825,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21825,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Hallintopalvelut",
+      "id": 21823,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Kiinteistö- ja hankintahallinto"
+     },
+     "fiId": 21823,
+     "hash": "edbb5c35a0708420e9cf3e203bdb26e6",
+     "id": 6921,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Administrativa tjänster",
+      "id": 21824,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Fastighets- och upphandlingsförvaltningen"
+     },
+     "svId": 21824,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "67e25231739927842e20e7772b8f82d564281f3643f376d5985a31e1848ad648",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6959": {
+  "key": "6959",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22239,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22239,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Poliittinen osasto",
+      "id": 22237,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Asevalvonnan yksikkö"
+     },
+     "fiId": 22237,
+     "hash": "8d2fea08ecee333f0e88a61509b11ae6",
+     "id": 6959,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Politiska avdelningen",
+      "id": 22238,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för vapenkontroll"
+     },
+     "svId": 22238,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "1fdc597a61a5695a2fb2391257a0815dcfe9fbab9ccd644efd80502d3b14ad4e",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7069": {
+  "key": "7069",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22419,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22419,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kunta- ja alueosasto",
+      "id": 22417,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 22417,
+     "hash": "fb70f295ea4ff129f93f8ac24356d01d",
+     "id": 7069,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Kommun- och regionavdelningen",
+      "id": 22418,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 22418,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "2484a553961b14be6fbf8e8ee257e2ad7cb2aa9dd31ded7a50d1d47b1a328ab0",
+    "observedVia": "live"
    }
   ]
  }

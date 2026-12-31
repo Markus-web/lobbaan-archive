@@ -2897,7 +2897,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "01fa790bea6d8ab80a7bc619788301ffdd1ecbc7888c30ecfd0d3ba8537671c9",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20139,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20139,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Strategiaosasto",
+      "id": 20137,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "Hallituspolitiikan yksikkö"
+     },
+     "fiId": 20137,
+     "hash": "e7492afe9e5516c3037c748d6b64c132",
+     "id": 6174,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Strategiavdelningen",
+      "id": 20138,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "Enheten för regeringspolitik"
+     },
+     "svId": 20138,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "fa806ae55e2528ae57fbede119fa38da0ad1478e4b30cb7ca1b9dcd4174855ae",
+    "observedVia": "live"
    }
   ]
  },
@@ -3081,6 +3131,56 @@
     },
     "firstSeen": "2026-12-30",
     "hash": "929cab70013ce353b487049780dc925c432b490a5d26cfe09b13faadc4085661",
+    "observedVia": "live",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-12-29",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20043,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20043,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20041,
+      "name": "Jukka Bisi",
+      "organization": "Maa- ja metsätalousministeriö (MMM)",
+      "title": "Selvityshenkilö",
+      "unit": "-"
+     },
+     "fiId": 20041,
+     "hash": "8cc0b344dde3a62773e9975fd6496dbb",
+     "id": 6335,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20042,
+      "name": "Jukka Bisi",
+      "organization": "Jord- och skogsbruksministeriet (JSM)",
+      "title": "Utredningsperson",
+      "unit": "-"
+     },
+     "svId": 20042,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "f2602ac695a0d18d629f84c3cad3460034bf43fac99cbe50c0d98629daddc21c",
     "observedVia": "live"
    }
   ]
@@ -3127,6 +3227,374 @@
     },
     "firstSeen": "2026-12-30",
     "hash": "be2d5ce021ae75143c2159dacb60f599552661b31bc0429426db5629ad05e2cb",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6387": {
+  "key": "6387",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20373,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20373,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Keskustan eduskuntaryhmä",
+      "id": 20371,
+      "name": "Jouni Ovaska",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20371,
+     "hash": "3d5b0130691c412ba9be273c4f04c0c1",
+     "id": 6387,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Centerns riksdagsgrupp",
+      "id": 20372,
+      "name": "Jouni Ovaska",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20372,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "50cd063891272fa060ee8ff7a080066235bb0d73e69e16bea7a4a8bb8e87269a",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6426": {
+  "key": "6426",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20490,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20490,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Perussuomalaisten eduskuntaryhmä",
+      "id": 20488,
+      "name": "Mira Nieminen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20488,
+     "hash": "e5102947ccd9db14780d814b85252ae4",
+     "id": 6426,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Sannfinländarnas riksdagsgrupp",
+      "id": 20489,
+      "name": "Mira Nieminen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20489,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "86ce3f6351960ddfeaa7eb9a8b7dae02251664c499f8cbd74904d0b04fce089f",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6470": {
+  "key": "6470",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20647,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20647,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Vihreä eduskuntaryhmä",
+      "id": 20645,
+      "name": "Inka Hopsu",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20645,
+     "hash": "183bc0a9333c5cb2110dbf7d6a6a7649",
+     "id": 6470,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Gröna riksdagsgruppen",
+      "id": 20646,
+      "name": "Inka Hopsu",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20646,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "8b08f9dae2938d93d7a67c64168d6e9036234abbe291a4358e4bbe3193fb8f3f",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6677": {
+  "key": "6677",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21243,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21243,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Nuoriso- ja liikuntapolitiikan osasto",
+      "id": 21241,
+      "name": "Jussi Pyykkönen",
+      "organization": "Opetus- ja kulttuuriministeriö (OKM)",
+      "title": "Selvityshenkilö",
+      "unit": "-"
+     },
+     "fiId": 21241,
+     "hash": "3a05d3e09c811a3bf68054fc3696a574",
+     "id": 6677,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Ungdoms- och idrottspolitiska avdelningen",
+      "id": 21242,
+      "name": "Jussi Pyykkönen",
+      "organization": "Undervisnings- och kulturministeriet (UKM)",
+      "title": "Utredningsperson",
+      "unit": "-"
+     },
+     "svId": 21242,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "a3a8bf498183ba44736c3c6fa616c6fbca5d3efa11921b0d28911573ddf1fc53",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6687": {
+  "key": "6687",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21273,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21273,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21271,
+      "name": "-",
+      "organization": "Puolustusministeriö (PLM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 21271,
+     "hash": "a891688692ffd6bee2ca7f01e3bb71f3",
+     "id": 6687,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21272,
+      "name": "-",
+      "organization": "Försvarsministeriet (FöM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 21272,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "cfe2531b2b3c332e4bbfcb273e3d11794b2d028d1fd9e1b207396a7d181673e9",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6764": {
+  "key": "6764",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21504,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21504,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Resurssipoliittinen osasto",
+      "id": 21502,
+      "name": "-",
+      "organization": "Puolustusministeriö (PLM)",
+      "title": "-",
+      "unit": "Materiaaliyksikkö"
+     },
+     "fiId": 21502,
+     "hash": "df6472280b48ba7ebccd5a06536fb185",
+     "id": 6764,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Resurspolitiska avdelningen",
+      "id": 21503,
+      "name": "-",
+      "organization": "Försvarsministeriet (FöM)",
+      "title": "-",
+      "unit": "Materialenheten"
+     },
+     "svId": 21503,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "ab716d60fd75256baaa2deec7b9238aeb13a0aee29c82511e962afcd57f995ef",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6781": {
+  "key": "6781",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21555,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21555,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Maahanmuutto-osasto",
+      "id": 21553,
+      "name": "-",
+      "organization": "Sisäministeriö (SM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 21553,
+     "hash": "ea1a5748d4e954ebef6dfe1337a4acb9",
+     "id": 6781,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Migrationsavdelningen",
+      "id": 21554,
+      "name": "-",
+      "organization": "Inrikesministeriet (IM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 21554,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "429135123fd3a39efa78abd8cb7cb23a43cf641f56d940788ce4108b563969ab",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6996": {
+  "key": "6996",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22050,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22050,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "EU-asioiden osasto",
+      "id": 22048,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "EU-tiedonhallintayksikkö"
+     },
+     "fiId": 22048,
+     "hash": "c6468137bea823be5b540b391426103b",
+     "id": 6996,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för EU-ärenden",
+      "id": 22049,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "Enheten för EU-informationsförvaltning"
+     },
+     "svId": 22049,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "2ff120cdcc8002c510289a6c886ee088a56b64ec9cceddb53bc9adf5ec34fa94",
     "observedVia": "live"
    }
   ]

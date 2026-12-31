@@ -3123,7 +3123,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "ec3684e12895a69f90b41b768d37efbb6df33fbf71fd8c396bf9fce0d34e168b",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20151,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20151,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valtioneuvoston hallintoyksikkö",
+      "id": 20149,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "Kielipalveluiden tukiyksikkö"
+     },
+     "fiId": 20149,
+     "hash": "6bb26230fe2f4c056b095eaf5c6171a1",
+     "id": 6179,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Statsrådets förvaltningsenhet",
+      "id": 20150,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "Stödenheten för språktjänster"
+     },
+     "svId": 20150,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "81ca6bc4177269de3e006e91a55b2866bb4c29793c25262d948ab24cb8942032",
+    "observedVia": "live"
    }
   ]
  },
@@ -3169,7 +3219,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "865d2f7e5d1a586df29d2232e71eb52d1589352e112203ce764b4c88f277bfc4",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20175,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20175,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Viestintäosasto",
+      "id": 20173,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 20173,
+     "hash": "89546169b994811c166bd10bfa2faa59",
+     "id": 6187,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Kommunikationsavdelningen",
+      "id": 20174,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 20174,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "cb36fd2a0df54774345e85933870002e91a39126493d5758e24ed8174398b338",
+    "observedVia": "live"
    }
   ]
  },
@@ -3261,6 +3361,56 @@
     },
     "firstSeen": "2026-10-29",
     "hash": "b963efba509a16cc617191c9ad24e83c2ec56a91502239e3f8b815ad487c867d",
+    "observedVia": "live",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-09-07",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20064,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20064,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20062,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "EU-yksikkö"
+     },
+     "fiId": 20062,
+     "hash": "724c16fb8065f8213c41bccc6a8f41b1",
+     "id": 6300,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20063,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "EU-enheten"
+     },
+     "svId": 20063,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "90de9d419de7815b4750493b600cb4d3ca81eeef1e86e978cf47cbcfc29c4465",
     "observedVia": "live"
    }
   ]
@@ -3307,6 +3457,332 @@
     },
     "firstSeen": "2026-12-30",
     "hash": "886d4caaf87bf260074a91c326efd4229002b5563e78b7668e4172edc452ef7f",
+    "observedVia": "live",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-12-29",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20103,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20103,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Hallintopoliittinen osasto",
+      "id": 20101,
+      "name": "Anu Nousiainen",
+      "organization": "Puolustusministeriö (PLM)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 20101,
+     "hash": "9a5e0a7586f0625b63196ae5cde48e51",
+     "id": 6321,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Förvaltningspolitiska avdelningen",
+      "id": 20102,
+      "name": "Anu Nousiainen",
+      "organization": "Försvarsministeriet (FöM)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 20102,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "eaa477066d8cd1f22756d548896ad060ee8366599c4aa576d1ec01ecda8d0e65",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6374": {
+  "key": "6374",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20334,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20334,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Eduskuntaryhmä Timo Vornanen",
+      "id": 20332,
+      "name": "Timo Vornanen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20332,
+     "hash": "d1c1272e6de78df21a6c765e921bffd9",
+     "id": 6374,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Riksdagsgruppen Timo Vornanen​",
+      "id": 20333,
+      "name": "Timo Vornanen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20333,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "00263fbf6164cc719e07bbf971e038db33011c3a30cae874fb1754ded1257f29",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6512": {
+  "key": "6512",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20898,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20898,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20896,
+      "name": "Jarno Limnell",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20896,
+     "hash": "fba69f7c37c4acaca7867aa36e62eec7",
+     "id": 6512,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20897,
+      "name": "Jarno Limnell",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20897,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "16dde56ca1f8bd65fbd5dc059df9e63000959104b742655a16cdd920fedd4cb1",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6939": {
+  "key": "6939",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21879,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21879,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kehityspoliittinen osasto",
+      "id": 21877,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Hankehallintoyksikkö"
+     },
+     "fiId": 21877,
+     "hash": "f9ecf4b0037d56b719bc866b350e1cbc",
+     "id": 6939,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Utvecklingspolitiska avdelningen",
+      "id": 21878,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för projektförvaltning"
+     },
+     "svId": 21878,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "9acaf11b8019ec7453a656fcf4d4f46561b48bf62d23ea50e6542ffc3d58b90b",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7007": {
+  "key": "7007",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22083,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22083,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valtioneuvoston hallintoyksikkö",
+      "id": 22081,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "IT-yksikkö"
+     },
+     "fiId": 22081,
+     "hash": "6728c5a2140364ff119a94f6767e3418",
+     "id": 7007,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Statsrådets förvaltningsenhet",
+      "id": 22082,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "IT-enheten"
+     },
+     "svId": 22082,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "0a9af586f04fd4ef22ff9c6d3bfffe40559d136ebaf1465e532d4260c82f11bf",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7009": {
+  "key": "7009",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22089,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22089,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valtioneuvoston hallintoyksikkö",
+      "id": 22087,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "Ruotsin kielen yksikkö"
+     },
+     "fiId": 22087,
+     "hash": "63aa4faaee167734fa81d59cdffae7ff",
+     "id": 7009,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Statsrådets förvaltningsenhet",
+      "id": 22088,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "Svenska språkenheten"
+     },
+     "svId": 22088,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "a09650317484e6a21dee3024654d4982b6ca7286382c317c25ba8a508f965eff",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7114": {
+  "key": "7114",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22554,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22554,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Konserniohjaus ja kansainväliset asiat -osasto",
+      "id": 22552,
+      "name": "-",
+      "organization": "Ympäristöministeriö (YM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 22552,
+     "hash": "11dc28979590e99060eed2dd5153c549",
+     "id": 7114,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för koncernstyrning och internationella ärenden",
+      "id": 22553,
+      "name": "-",
+      "organization": "Miljöministeriet (MM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 22553,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "0d95cd004ee88acfaeb6dd4c8c1a3be7e253053b96e554307858964db1ed6e89",
     "observedVia": "live"
    }
   ]

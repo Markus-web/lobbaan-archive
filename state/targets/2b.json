@@ -3449,7 +3449,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "367697e8edf4de8ad7bbb4d25e231e226690d509c72a4ae3dc2257af5430304b",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20127,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20127,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "EU-asioiden osasto",
+      "id": 20125,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "EU-tuomioistuinasioiden yksikkö"
+     },
+     "fiId": 20125,
+     "hash": "ac81a98ace7a05db06894ac0b0538b6a",
+     "id": 6168,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för EU-ärenden",
+      "id": 20126,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "Enheten för EU-domstolsärenden"
+     },
+     "svId": 20126,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "6991cc33c5454fbf72b20124eb9c49a34dd60c8b5ca63241745d5ae96573e8e8",
+    "observedVia": "live"
    }
   ]
  },
@@ -3679,6 +3729,563 @@
     },
     "firstSeen": "2026-12-30",
     "hash": "f4ad059157e686616ab40e2c5f033ee66a105760b6f71ab2b778dc107b6e952d",
+    "observedVia": "live",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "hash",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-12-29",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 19986,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 19986,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 19984,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 19984,
+     "hash": "817e68f31bd37ebdf334e694710631fa",
+     "id": 6337,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 19985,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 19985,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "84063462f275dad8e2eac78a7bed29aaecb5b964945b74af9bfb4c6d36a94ae4",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6410": {
+  "key": "6410",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20442,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20442,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Perussuomalaisten eduskuntaryhmä",
+      "id": 20440,
+      "name": "Jari Koskela",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20440,
+     "hash": "2c810daced6256b5d6363d92ae575c16",
+     "id": 6410,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Sannfinländarnas riksdagsgrupp",
+      "id": 20441,
+      "name": "Jari Koskela",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20441,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "58abca4828684c6b7e39abe345e6a7ebfb46631e40e26a29cac925540242fbce",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6485": {
+  "key": "6485",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20689,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20689,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20687,
+      "name": "Markus Liesegang",
+      "organization": "Liikenne- ja viestintäministeriö (LVM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 20687,
+     "hash": "8f60d729ea96a66c2e46dd94849556fd",
+     "id": 6485,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20688,
+      "name": "Markus Liesegang",
+      "organization": "Kommunikationsministeriet (KM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 20688,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "9017c5c47e657ba2f6cf246c9763ddb65613686440d59757d5cd7a3204c62f5e",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6681": {
+  "key": "6681",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21255,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21255,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Varhaiskasvatuksen, perusopetuksen ja vapaan sivistystyön osasto",
+      "id": 21253,
+      "name": "-",
+      "organization": "Opetus- ja kulttuuriministeriö (OKM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 21253,
+     "hash": "1ca1b9092fddd29b606f6e338668bfd6",
+     "id": 6681,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för småbarnspedagogik, grundläggande utbildning och fritt bildningsarbete",
+      "id": 21254,
+      "name": "-",
+      "organization": "Undervisnings- och kulturministeriet (UKM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 21254,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "97f5a1fe152a32f789d461287dd09990af6548c7ea0972704ec8a71130ce1b7e",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6713": {
+  "key": "6713",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21351,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21351,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21349,
+      "name": "Marjo Loponen",
+      "organization": "Maa- ja metsätalousministeriö (MMM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 21349,
+     "hash": "61547905f22eff1016a5eac02962eddb",
+     "id": 6713,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21350,
+      "name": "Marjo Loponen",
+      "organization": "Jord- och skogsbruksministeriet (JSM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 21350,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "88bf6e4fea09b27ef96a7b11f817f50347be188727502ad4cdea593053f0a54c",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6761": {
+  "key": "6761",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21495,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21495,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Resurssipoliittinen osasto",
+      "id": 21493,
+      "name": "Olli Ruutu",
+      "organization": "Puolustusministeriö (PLM)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 21493,
+     "hash": "1e61f5dc1cdc9dae09ae395389c2c4b8",
+     "id": 6761,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Resurspolitiska avdelningen",
+      "id": 21494,
+      "name": "Olli Ruutu",
+      "organization": "Försvarsministeriet (FöM)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 21494,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "69258de40799d3591894f07af603bf3c3e7171e8bbf02f871e7174370221e44e",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6937": {
+  "key": "6937",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21873,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21873,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kehityspoliittinen osasto",
+      "id": 21871,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 21871,
+     "hash": "bd3cf9c2d5d69ed3a7fbe9131ff8901b",
+     "id": 6937,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Utvecklingspolitiska avdelningen",
+      "id": 21872,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 21872,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "fd6df30b8b4e22819a336d6e6c1104de4c8990de550871da35d802dbe023716a",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7019": {
+  "key": "7019",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22119,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22119,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22117,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 22117,
+     "hash": "4796f15bd885a01a54f624f92b6d1d71",
+     "id": 7019,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22118,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 22118,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "e03a3faaa5bac48069a73cd23e46fa4e75f938e9387cdc58a77280cfdd30f17b",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7038": {
+  "key": "7038",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22176,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22176,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Budjettiosasto",
+      "id": 22174,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "Finanssipolitiikan valmistelun ja analyysin yksikkö"
+     },
+     "fiId": 22174,
+     "hash": "bc684a157d01f77956f395753f310c00",
+     "id": 7038,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Budgetavdelningen",
+      "id": 22175,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "Finanspolitiska analysenheten"
+     },
+     "svId": 22175,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "43fc327b87f9eca837b13bcf7ec756abceb4074f5c5a2a5401548df759c87244",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7095": {
+  "key": "7095",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22497,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22497,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Vero-osasto",
+      "id": 22495,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "Valmisteverotusyksikkö"
+     },
+     "fiId": 22495,
+     "hash": "ebed78c19718ba3b9881e77d618d2c72",
+     "id": 7095,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Skatteavdelningen",
+      "id": 22496,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "Accisbeskattningsenheten"
+     },
+     "svId": 22496,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "de3f357849f50c964aaa2dc76e129bcd3b44a1ef8890d197e36aad9e14f4bfa4",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7116": {
+  "key": "7116",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22560,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22560,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Konserniohjaus ja kansainväliset asiat -osasto",
+      "id": 22558,
+      "name": "-",
+      "organization": "Ympäristöministeriö (YM)",
+      "title": "-",
+      "unit": "Henkilöstö ja ohjaus"
+     },
+     "fiId": 22558,
+     "hash": "eb759d518ffd956ccd1a34fad34096fa",
+     "id": 7116,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för koncernstyrning och internationella ärenden",
+      "id": 22559,
+      "name": "-",
+      "organization": "Miljöministeriet (MM)",
+      "title": "-",
+      "unit": "Personal och styrning"
+     },
+     "svId": 22559,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "397a3e993cb995b80b6fddcb24a8ee8a4945e593f6c8e316aa2ec54195bf5937",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7125": {
+  "key": "7125",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22599,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22599,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Vihreä eduskuntaryhmä",
+      "id": 22597,
+      "name": "Mari Holopainen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 22597,
+     "hash": "25f2b3d41de5da908793693e2fbb728b",
+     "id": 7125,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Gröna riksdagsgruppen",
+      "id": 22598,
+      "name": "Mari Holopainen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 22598,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "3df65bc5a1cdd6820d4ceeaf3d56fa73ca4650ea8fb538d1ae68e99d1d0d934b",
     "observedVia": "live"
    }
   ]

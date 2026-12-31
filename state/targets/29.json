@@ -3265,7 +3265,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "12d449a396c63a9224a9f8d2b5cb4e8972e1126f88971eed61bacf11f3ae30d3",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20142,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20142,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Strategiaosasto",
+      "id": 20140,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "Yhteiskuntapolitiikan suunnitteluyksikkö"
+     },
+     "fiId": 20140,
+     "hash": "bbfee5c01cb7c923e2dfd2c5eb6e5054",
+     "id": 6175,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Strategiavdelningen",
+      "id": 20141,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "Enheten för planering av samhällspolitiken"
+     },
+     "svId": 20141,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "9c7c31fee3862f46300278ada788b338c317ea3dbeff678e170a1efb7a57fc1b",
+    "observedVia": "live"
    }
   ]
  },
@@ -3541,6 +3591,378 @@
     },
     "firstSeen": "2026-12-30",
     "hash": "07ae083a318334aac0e1649231a4ad602417bf35789fb5b424237dc172fb44a7",
+    "observedVia": "live",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-12-29",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20184,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20184,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Aasian ja Oseanian osasto",
+      "id": 20182,
+      "name": "Keijo Norvanto",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 20182,
+     "hash": "34f537110dde6b10a4e61ebeda2b56b7",
+     "id": 6328,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för Asien och Oceanien",
+      "id": 20183,
+      "name": "Keijo Norvanto",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 20183,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "abf684b3a3f740d65193e89a2394581885a72f32825e28d19ff31891226ee787",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6506": {
+  "key": "6506",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20880,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20880,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20878,
+      "name": "Heikki Autto",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20878,
+     "hash": "a7fe327e64ba5f4d4852ea870ac59183",
+     "id": 6506,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20879,
+      "name": "Heikki Autto",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20879,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b1e528e1b7478d63b0ed878fcbad8a08705f48120b3350e3db8d90f488c2a2c4",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6657": {
+  "key": "6657",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21183,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21183,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Korkeakoulu- ja tiedepolitiikan osasto",
+      "id": 21181,
+      "name": "Teemu Kokko",
+      "organization": "Opetus- ja kulttuuriministeriö (OKM)",
+      "title": "Selvityshenkilö",
+      "unit": "-"
+     },
+     "fiId": 21181,
+     "hash": "95ad1558593dd9b4854529a27f24befe",
+     "id": 6657,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för högskole- och forskningspolitik",
+      "id": 21182,
+      "name": "Teemu Kokko",
+      "organization": "Undervisnings- och kulturministeriet (UKM)",
+      "title": "Utredningsperson",
+      "unit": "-"
+     },
+     "svId": 21182,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "05b8f96d330f9ea1b67628b535575e1c9c6fd8f70e912cda2c80e2f270e38a37",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6869": {
+  "key": "6869",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21969,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21969,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Alueet ja kasvupalvelut -osasto",
+      "id": 21967,
+      "name": "Tiina Korhonen",
+      "organization": "Työ- ja elinkeinoministeriö (TEM)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 21967,
+     "hash": "e12d64198cfccf7286e64c3240b032c0",
+     "id": 6869,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Regioner och tillväxttjänster",
+      "id": 21968,
+      "name": "Tiina Korhonen",
+      "organization": "Arbets- och näringsministeriet (ANM)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 21968,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "710a97e1365717a3656e3fa40518b5fb83637643baf3ad0723fa0b8d1d13ce15",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6912": {
+  "key": "6912",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21798,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21798,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Euroatlanttinen osasto",
+      "id": 21796,
+      "name": "Sari Rautio",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 21796,
+     "hash": "50a1ad83d229e5716f2ffa36c93f8c69",
+     "id": 6912,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Euroatlantiska avdelningen",
+      "id": 21797,
+      "name": "Sari Rautio",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 21797,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "6dfe9685968faf029beba475fc08ff3215ee2249b3e46fcbd6b0ec300570a273",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7003": {
+  "key": "7003",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22071,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22071,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Strategiaosasto",
+      "id": 22069,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "Hallituspolitiikan yksikkö"
+     },
+     "fiId": 22069,
+     "hash": "e7492afe9e5516c3037c748d6b64c132",
+     "id": 7003,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Strategiavdelningen",
+      "id": 22070,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "Enheten för regeringspolitik"
+     },
+     "svId": 22070,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "06e4920d6b0f0c5b8d2a454710cf633897778ef437c2839e507457a05d8845ca",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7044": {
+  "key": "7044",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22344,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22344,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "EU- ja kansainväliset asiat -toiminto",
+      "id": 22342,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "Kansainväliset rahoitusasiat -yksikkö"
+     },
+     "fiId": 22342,
+     "hash": "483b3481590ebb1e05344f1dfa5d4332",
+     "id": 7044,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Funktionen för EU-ärenden och internationella ärenden",
+      "id": 22343,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "Enheten för internationella finansiella frågor"
+     },
+     "svId": 22343,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "82cbba76693baaff0da9828fe28bd22d993bc265296f59e435f0ea5b9182013c",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7064": {
+  "key": "7064",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22404,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22404,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kehittämis- ja hallintotoiminto",
+      "id": 22402,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "Henkilöstöyksikkö"
+     },
+     "fiId": 22402,
+     "hash": "36d25b5124700693c79186dd0b6c3271",
+     "id": 7064,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Utvecklings- och förvaltningsfunktionen",
+      "id": 22403,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "Personalförvaltning"
+     },
+     "svId": 22403,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "cc9a5733198d3a7fb6b93a90946796149e43922b1fc9c41106d3baf6430f6b4e",
     "observedVia": "live"
    }
   ]

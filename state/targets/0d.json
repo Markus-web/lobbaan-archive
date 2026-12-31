@@ -3491,7 +3491,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "a0dd2ea1d9f368a2b186508132b6be5c93c02cbe9efed47b209e25d7f124c781",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20025,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20025,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Tieto- ja turvallisuusosasto",
+      "id": 20023,
+      "name": "-",
+      "organization": "Liikenne- ja viestintäministeriö (LVM)",
+      "title": "-",
+      "unit": "Tieliikenne ja kuljetusketjut -yksikkö"
+     },
+     "fiId": 20023,
+     "hash": "4ca53350a0362ce40f7d208986fa6372",
+     "id": 5803,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för information och säkerhet",
+      "id": 20024,
+      "name": "-",
+      "organization": "Kommunikationsministeriet (KM)",
+      "title": "-",
+      "unit": "Enheten för vägtrafik och transportkedjor"
+     },
+     "svId": 20024,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "f0a771b4a6d1525bc306237dc47fce467556737e7f9401bd1b6563a0cba669c3",
+    "observedVia": "live"
    }
   ]
  },
@@ -3721,7 +3771,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "9f174edc7e6b6fae8ffb01ba663150876b14d49be4b97b574689e5c0368b1b3a",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20190,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20190,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Aasian ja Oseanian osasto",
+      "id": 20188,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Itä-Aasian ja Oseanian yksikkö"
+     },
+     "fiId": 20188,
+     "hash": "8b50f6ca573381c4f10060a25db851aa",
+     "id": 6079,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för Asien och Oceanien",
+      "id": 20189,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för östra Asien och Oceanien"
+     },
+     "svId": 20189,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "78b36b8a6c64d0b9a866e52deca27739903a5b760becc94c78ce157abf88a0a7",
+    "observedVia": "live"
    }
   ]
  },
@@ -3813,6 +3913,332 @@
     },
     "firstSeen": "2026-12-30",
     "hash": "e3cc25b04485d63fccac390b827454276cc87154530c7a90df23a867780a6eab",
+    "observedVia": "live",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-12-29",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20235,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20235,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20233,
+      "name": "Marja Koskela",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "Diplomaattiavustaja",
+      "unit": "-"
+     },
+     "fiId": 20233,
+     "hash": "9a4ab1c2cb65bcbfc5cd4199c998d591",
+     "id": 6340,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20234,
+      "name": "Marja Koskela",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "Diplomatisk rådgivare",
+      "unit": "-"
+     },
+     "svId": 20234,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b601d17d8bf40552c80b7a74f7968e10f9bec6b616d07f833abfa0734f59b838",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6345": {
+  "key": "6345",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20247,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20247,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20245,
+      "name": "Mikael Koillinen",
+      "organization": "Eduskunnan kanslia",
+      "title": "Vs. eduskunnan pääsihteeri",
+      "unit": "-"
+     },
+     "fiId": 20245,
+     "hash": "4f158cd12f02abc71a2c05f44bc74494",
+     "id": 6345,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20246,
+      "name": "Mikael Koillinen",
+      "organization": "Riksdagens kansli",
+      "title": "Tf. riksdagens generalsekreterare",
+      "unit": "-"
+     },
+     "svId": 20246,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "8783a241ce60ee02097cd72c6766b22a8af5e5ebae95f44e3664322f1746fb02",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6706": {
+  "key": "6706",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21330,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21330,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Verkko- ja palveluosasto",
+      "id": 21328,
+      "name": "-",
+      "organization": "Liikenne- ja viestintäministeriö (LVM)",
+      "title": "-",
+      "unit": "Verkkojen hallinta- ja avaruusyksikkö"
+     },
+     "fiId": 21328,
+     "hash": "e91e756df4e2688b51be5b88f7f031cc",
+     "id": 6706,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för nät och tjänster",
+      "id": 21329,
+      "name": "-",
+      "organization": "Kommunikationsministeriet (KM)",
+      "title": "-",
+      "unit": "Enheten för nätförvaltning och rymden"
+     },
+     "svId": 21329,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "f81a8387c1c01f92ebf85cd0607bebfc4d62999134ebfc320b084d9870711f99",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6731": {
+  "key": "6731",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21405,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21405,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Maa- ja kalatalouselinkeino-osasto",
+      "id": 21403,
+      "name": "-",
+      "organization": "Maa- ja metsätalousministeriö (MMM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 21403,
+     "hash": "dfef279ae8e419648810e0c13e945242",
+     "id": 6731,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelning för jordbruks- och fiskerinäring",
+      "id": 21404,
+      "name": "-",
+      "organization": "Jord- och skogsbruksministeriet (JSM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 21404,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "eb4c6dd0503cfc2ed9acc6e21c361d9d87cb8e79a8da28b24c228d02adf71a85",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6853": {
+  "key": "6853",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21921,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21921,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21919,
+      "name": "Joel Salminen",
+      "organization": "Työ- ja elinkeinoministeriö (TEM)",
+      "title": "Selvityshenkilö",
+      "unit": "-"
+     },
+     "fiId": 21919,
+     "hash": "4aa755e4861d11226e0a30532c713e2f",
+     "id": 6853,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21920,
+      "name": "Joel Salminen",
+      "organization": "Arbets- och näringsministeriet (ANM)",
+      "title": "Utredningsperson",
+      "unit": "-"
+     },
+     "svId": 21920,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "83200d523ac93e3a5becd844dfb39bf6a7da196230de588c1388f7a32ea4fe7f",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6855": {
+  "key": "6855",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21927,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21927,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21925,
+      "name": "Lotta Laitinen",
+      "organization": "Työ- ja elinkeinoministeriö (TEM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 21925,
+     "hash": "ea3f06c06038b43da21d42fcd2b1e4a5",
+     "id": 6855,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21926,
+      "name": "Lotta Laitinen",
+      "organization": "Arbets- och näringsministeriet (ANM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 21926,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "d158d759b68877a9a53e2146ce87d815ecc69430779797ed2dead8f19d9743eb",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7083": {
+  "key": "7083",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22461,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22461,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valtionhallinnon kehittämisosasto",
+      "id": 22459,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "Rakennepolitiikka"
+     },
+     "fiId": 22459,
+     "hash": "73402e77ab9964c4b95fded7fa48faa3",
+     "id": 7083,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för utveckling av statsförvaltningen",
+      "id": 22460,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "Strukturpolitiken"
+     },
+     "svId": 22460,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "abec99398a7e36fad63d25d63129b43f4e7279ee135b13d84fcdc6f28bb189c4",
     "observedVia": "live"
    }
   ]

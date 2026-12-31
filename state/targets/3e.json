@@ -3307,7 +3307,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "04978b50adff9f0d59527e71beb7fe7560ca089a191426a62b87e6d4ea639b49",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20037,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20037,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Verkko- ja palveluosasto",
+      "id": 20035,
+      "name": "-",
+      "organization": "Liikenne- ja viestintäministeriö (LVM)",
+      "title": "-",
+      "unit": "Liikennepalveluyksikkö"
+     },
+     "fiId": 20035,
+     "hash": "77b5c85f4b77334dc6a9d4024dbe0d89",
+     "id": 5808,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för nät och tjänster",
+      "id": 20036,
+      "name": "-",
+      "organization": "Kommunikationsministeriet (KM)",
+      "title": "-",
+      "unit": "Enheten för trafiktjänster"
+     },
+     "svId": 20036,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "0b1022c7c93b2d3d377b0e04dea91c055c41b95197ea5dcdfb584bb01f77287c",
+    "observedVia": "live"
    }
   ]
  },
@@ -3588,6 +3638,466 @@
     "firstSeen": "2026-08-07",
     "hash": "7c362bde207ec209b804953ef32f069dd0cab53eb5b0909f7ca6767f0648528b",
     "observedVia": "local-snapshot:2026-08-07"
+   }
+  ]
+ },
+ "6433": {
+  "key": "6433",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20511,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20511,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Perussuomalaisten eduskuntaryhmä",
+      "id": 20509,
+      "name": "Sakari Puisto",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20509,
+     "hash": "8c2bb43ca3c2bb1638e179c4729792cc",
+     "id": 6433,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Sannfinländarnas riksdagsgrupp",
+      "id": 20510,
+      "name": "Sakari Puisto",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20510,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b6bc156f6fe0cc330cd4902414ce0ff24d5342944fc148e940f827e8789a0d1b",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6448": {
+  "key": "6448",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20571,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20571,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosialidemokraattinen eduskuntaryhmä",
+      "id": 20567,
+      "name": "Ville Merinen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20567,
+     "hash": "60091690c87aa88c1cb5f75ab16492ba",
+     "id": 6448,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Socialdemokratiska riksdagsgruppen",
+      "id": 20569,
+      "name": "Ville Merinen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20569,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "25d9122f78e390433471dc7c647bc4c42f5f48a77acc9a99c8a82ee0749d8031",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6495": {
+  "key": "6495",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20847,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20847,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Keskustan eduskuntaryhmä",
+      "id": 20845,
+      "name": "Olga Oinas-Panuma",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20845,
+     "hash": "11dccf2911f29bf9ef3052589d02aa87",
+     "id": 6495,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Centerns riksdagsgrupp",
+      "id": 20846,
+      "name": "Olga Oinas-Panuma",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20846,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b6ec3dfea411184db0da9c17c4ddb7b0dfc804352c0ff4f3d458945b2b7366bb",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6505": {
+  "key": "6505",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20877,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20877,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20875,
+      "name": "Ben Zyskowicz",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20875,
+     "hash": "0e53b26db65f66f1e5b06f4525394823",
+     "id": 6505,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20876,
+      "name": "Ben Zyskowicz",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20876,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "f90dc3f88525e53b60bed51a2b7f542227ba6e22b84573433036f8ad8735ebd7",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6592": {
+  "key": "6592",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20838,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20838,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosialidemokraattinen eduskuntaryhmä",
+      "id": 20836,
+      "name": "Tarja Filatov",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20836,
+     "hash": "03daab43510020eb51a7b61e6c0c7724",
+     "id": 6592,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Socialdemokratiska riksdagsgruppen",
+      "id": 20837,
+      "name": "Tarja Filatov",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20837,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "d5f15dd76dca85bec476070b72526ff686749dfc3aa867b47d62328c58e4d000",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6627": {
+  "key": "6627",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21093,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21093,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21091,
+      "name": "Anita Westerholm",
+      "organization": "Opetus- ja kulttuuriministeriö (OKM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 21091,
+     "hash": "bf832f5b4e8994caf6bddcaebc3dbca3",
+     "id": 6627,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21092,
+      "name": "Anita Westerholm",
+      "organization": "Undervisnings- och kulturministeriet (UKM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 21092,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "015f5d93b9750e8effd0ccbe94fdd0b43c28729a84c9c79417085b803012f258",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6778": {
+  "key": "6778",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21546,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21546,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Hallinto- ja kehittämisosasto",
+      "id": 21544,
+      "name": "-",
+      "organization": "Sisäministeriö (SM)",
+      "title": "-",
+      "unit": "Konsernipalvelut"
+     },
+     "fiId": 21544,
+     "hash": "d478f7f370e1756f87ad146c39476b9a",
+     "id": 6778,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Förvaltnings- och utvecklingsavdelningen",
+      "id": 21545,
+      "name": "-",
+      "organization": "Inrikesministeriet (IM)",
+      "title": "-",
+      "unit": "Koncerntjänster"
+     },
+     "svId": 21545,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "bf00cfda9055ea3d081eeb72e2e6d48596f9520389e7f0b50ab1b6ada09edd9e",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7090": {
+  "key": "7090",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22482,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22482,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Vero-osasto",
+      "id": 22480,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "Arvonlisäverotusyksikkö"
+     },
+     "fiId": 22480,
+     "hash": "083599400a7af1a6da98b939a9cf4ab0",
+     "id": 7090,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Skatteavdelningen",
+      "id": 22481,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "Enheten för mervärdesbeskattning"
+     },
+     "svId": 22481,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "8fd157a3dd39d50ef086b97183ff8b72f264fe7e6dda0609ddd2833fe880e5e4",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7101": {
+  "key": "7101",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22515,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22515,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22513,
+      "name": "Sari Multala",
+      "organization": "Ympäristöministeriö (YM)",
+      "title": "Ympäristö- ja ilmastoministeri, kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 22513,
+     "hash": "b784220da05604ec2a88867621f2c7a3",
+     "id": 7101,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22514,
+      "name": "Sari Multala",
+      "organization": "Miljöministeriet (MM)",
+      "title": "Miljö- och klimatminister, riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 22514,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "d7bf2a431ebdd2f290f9a8466c25ad79e4dd1764f44957989047b943a155dc74",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7107": {
+  "key": "7107",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22533,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22533,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Ilmasto- ja ympäristönsuojeluosasto",
+      "id": 22531,
+      "name": "-",
+      "organization": "Ympäristöministeriö (YM)",
+      "title": "-",
+      "unit": "Päästöt ja ympäristöriskit"
+     },
+     "fiId": 22531,
+     "hash": "e31d1288bd1e2e48a2901528ea257d72",
+     "id": 7107,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Klimat- och miljöskyddsavdelningen",
+      "id": 22532,
+      "name": "-",
+      "organization": "Miljöministeriet (MM)",
+      "title": "-",
+      "unit": "Utsläpp och miljörisker"
+     },
+     "svId": 22532,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "4a97dc91f4664691321d5dabb79148c8a30c1db62a19676df6c2eb3f0bc186d7",
+    "observedVia": "live"
    }
   ]
  }

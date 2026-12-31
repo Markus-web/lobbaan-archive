@@ -2893,7 +2893,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "3fdb8f0b5820bbd8a4a2ded04d135eab8c6253331253f87960534c30cdb275b6",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20223,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20223,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "EU-asioiden osasto",
+      "id": 20221,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "EU-politiikkayksikkö"
+     },
+     "fiId": 20221,
+     "hash": "e01db8a10a0f8447f524171d7f69c85c",
+     "id": 6166,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för EU-ärenden",
+      "id": 20222,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "Enheten för EU-politik"
+     },
+     "svId": 20222,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "386b0547f738495cb7ff5bf52823f2b74835fa58b8fd22e1a927dda1eb1f01fd",
+    "observedVia": "live"
    }
   ]
  },
@@ -2940,6 +2990,512 @@
     "firstSeen": "2026-08-07",
     "hash": "5059c708933c9679422f9a03fdaef96b131124ba8821e8f77922f6c08755292e",
     "observedVia": "local-snapshot:2026-08-07"
+   }
+  ]
+ },
+ "6392": {
+  "key": "6392",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20388,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20388,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Keskustan eduskuntaryhmä",
+      "id": 20386,
+      "name": "Mika Riipi",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20386,
+     "hash": "430be31c753b498a918987490a2dda7a",
+     "id": 6392,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Centerns riksdagsgrupp",
+      "id": 20387,
+      "name": "Mika Riipi",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20387,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "6232d07bc8fe82d1ba937522515f646357973a7e581048a925ce230513dd030a",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6489": {
+  "key": "6489",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20701,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20701,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Konserniosasto",
+      "id": 20699,
+      "name": "Olli-Pekka Rantala",
+      "organization": "Liikenne- ja viestintäministeriö (LVM)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 20699,
+     "hash": "c9a8b29c4e660e29d2b1e8a119f34984",
+     "id": 6489,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Koncernavdelningen",
+      "id": 20700,
+      "name": "Olli-Pekka Rantala",
+      "organization": "Kommunikationsministeriet (KM)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 20700,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "388212d3466e5f02ce692fefba74d842688bda330b0e430e453d8270e89f11a6",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6550": {
+  "key": "6550",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20582,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20582,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Ruotsalainen eduskuntaryhmä",
+      "id": 20578,
+      "name": "Mats Löfström",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20578,
+     "hash": "3aa0f874f32f3f93f5fc498c87f1551e",
+     "id": 6550,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Svenska riksdagsgruppen",
+      "id": 20580,
+      "name": "Mats Löfström",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20580,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "cc8608273977deb639e926d939f29fe5f6b6ecf4dd81c0656cffc186857e523c",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6625": {
+  "key": "6625",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21087,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21087,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21085,
+      "name": "Anders Adlercreutz",
+      "organization": "Opetus- ja kulttuuriministeriö (OKM)",
+      "title": "Opetusministeri, kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 21085,
+     "hash": "ae6d9bab31948d479719b7ffe06cb37e",
+     "id": 6625,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21086,
+      "name": "Anders Adlercreutz",
+      "organization": "Undervisnings- och kulturministeriet (UKM)",
+      "title": "Undervisningsminister, riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 21086,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "387928631fd4bc9c6a6b979a616cb82a08eae724a532c55b2db865b435625e93",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6824": {
+  "key": "6824",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21684,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21684,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosiaali- ja terveydenhuollon ohjausosasto",
+      "id": 21682,
+      "name": "-",
+      "organization": "Sosiaali- ja terveysministeriö (STM)",
+      "title": "-",
+      "unit": "Digitalisaation ja tiedonhallinnan yksikkö"
+     },
+     "fiId": 21682,
+     "hash": "389cc50fa89cb583553b7220d1e4638a",
+     "id": 6824,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för styrning av social- och hälsovården",
+      "id": 21683,
+      "name": "-",
+      "organization": "Social- och hälsovårdsministeriet (SHM)",
+      "title": "-",
+      "unit": "Enheten för digitalisering och informationshantering"
+     },
+     "svId": 21683,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "6dd9eff3a95ee053259afb798a90882987a8901bbefe326bbe0bfcecc7bfa789",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6850": {
+  "key": "6850",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21912,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21912,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21910,
+      "name": "Antti Neimala",
+      "organization": "Työ- ja elinkeinoministeriö (TEM)",
+      "title": "Selvityshenkilö",
+      "unit": "-"
+     },
+     "fiId": 21910,
+     "hash": "bb625eddf44205e267664492c652dbb0",
+     "id": 6850,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21911,
+      "name": "Antti Neimala",
+      "organization": "Arbets- och näringsministeriet (ANM)",
+      "title": "Utredningsperson",
+      "unit": "-"
+     },
+     "svId": 21911,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "d5f903313b3ba25cfa96bdb1467c35a4e66880cba46b7661252eeaa0415ce303",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6973": {
+  "key": "6973",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22281,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22281,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22279,
+      "name": "Elisa Tarkiainen",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "Pääministerin erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 22279,
+     "hash": "2c2d29d6c4f26e157b180fed17121149",
+     "id": 6973,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22280,
+      "name": "Elisa Tarkiainen",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "Statsministerns specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 22280,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "0733f790c607688fa5459cf521a47a4e4c3cbc3e2d99f67e4196ab43e057ece3",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7017": {
+  "key": "7017",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22113,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22113,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Viestintäosasto",
+      "id": 22111,
+      "name": "Päivi Anttikoski",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 22111,
+     "hash": "b74aca4825312a2f2180adec932f4d17",
+     "id": 7017,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Kommunikationsavdelningen",
+      "id": 22112,
+      "name": "Päivi Anttikoski",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 22112,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b0f27bedfcfa864314ea8dc1ea7c410df201cdac248bc3e9bd016136d37b8ba3",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7040": {
+  "key": "7040",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22182,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22182,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Budjettiosasto",
+      "id": 22180,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "Rakenneyksikkö"
+     },
+     "fiId": 22180,
+     "hash": "4bb422ee8d7eac2a76c5c02462b95364",
+     "id": 7040,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Budgetavdelningen",
+      "id": 22181,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "Strukturenheten"
+     },
+     "svId": 22181,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "113294ca69dfcbe6bfeff5e309750bd0e3cf31944a86f5a876e2f3f0e8accdd0",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7049": {
+  "key": "7049",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22359,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22359,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Hyvinvointialueosasto",
+      "id": 22357,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "Tieto- ja analytiikkayksikkö"
+     },
+     "fiId": 22357,
+     "hash": "ad56ecf6e9e6922e517d01f3c68c172a",
+     "id": 7049,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Välfärdsområdesavdelningen",
+      "id": 22358,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "Informationsenheten"
+     },
+     "svId": 22358,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "f859c8f87ff8862e663ed5c97b0530f4977f15f9948ecbc2eb65ee91961136e6",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7076": {
+  "key": "7076",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22440,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22440,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Rahoitusmarkkinaosasto",
+      "id": 22438,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "Pankki- ja infrastruktuuriyksikkö"
+     },
+     "fiId": 22438,
+     "hash": "8123ebde2ecfa091a25b93b602e758c2",
+     "id": 7076,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Finansmarknadsavdelningen",
+      "id": 22439,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "Enheten för banker och infrastrukturen"
+     },
+     "svId": 22439,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "388b9d2ee0bec3549a412cb28b4d452d42082f7498a2c954c8376b1a2dd3a561",
+    "observedVia": "live"
    }
   ]
  }

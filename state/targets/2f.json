@@ -3449,7 +3449,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "51bf19405e38ebd944083734f5181b0ffed8fc5b28187de5104033876f59b130",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20196,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20196,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Euroatlanttinen osasto",
+      "id": 20194,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 20194,
+     "hash": "b1924b1ae8990371c916eba8b906dec3",
+     "id": 6087,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Euroatlantiska avdelningen",
+      "id": 20195,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 20195,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "5a77281faeb2837ccbb9128e78ef3f9068fe90e0f3e0d425ed61fd892fbe92ef",
+    "observedVia": "live"
    }
   ]
  },
@@ -3541,7 +3591,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "5239d6e3e6e0e5beb31d990bd7062cac0721c192c117b970c01eacb8b238cf5d",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20241,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20241,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20239,
+      "name": "Petteri Orpo",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "Pääministeri, kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20239,
+     "hash": "d07683306137fb6285e3de3ed93902f9",
+     "id": 6153,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20240,
+      "name": "Petteri Orpo",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "Statsminister, riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20240,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "608439bfa991f15ce0d5b4d3bd06f6b0df514658fb5e70f3defd13ee2cea86a0",
+    "observedVia": "live"
    }
   ]
  },
@@ -3633,6 +3733,282 @@
     },
     "firstSeen": "2026-10-29",
     "hash": "7908a15e2c6eb3b30775f2d27000eca1e5f0e6bb54e3cbc50e83414469fdeb2c",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6494": {
+  "key": "6494",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20716,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20716,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Konserniosasto",
+      "id": 20714,
+      "name": "-",
+      "organization": "Liikenne- ja viestintäministeriö (LVM)",
+      "title": "-",
+      "unit": "Valmius- ja tietohallintoyksikkö"
+     },
+     "fiId": 20714,
+     "hash": "9feead71979b1b524fcfdfb44e0674cb",
+     "id": 6494,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Koncernavdelningen",
+      "id": 20715,
+      "name": "-",
+      "organization": "Kommunikationsministeriet (KM)",
+      "title": "-",
+      "unit": "Enheten för beredskap och informationsförvaltning"
+     },
+     "svId": 20715,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "244d6eafba3354be52812e1c109ef4abc09924d10e1632f72f3420d585fa767e",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6540": {
+  "key": "6540",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20982,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20982,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20980,
+      "name": "Timo Heinonen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20980,
+     "hash": "7c0881c9d409f5d26c51228d07a9ccc3",
+     "id": 6540,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20981,
+      "name": "Timo Heinonen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20981,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "8645091926bcfabddeb42b62d7b8bc6b0327197dbdcb2e8de951390e89a5d694",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6611": {
+  "key": "6611",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21045,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21045,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Hallinto- ja ohjausosasto",
+      "id": 21043,
+      "name": "-",
+      "organization": "Oikeusministeriö (OM)",
+      "title": "-",
+      "unit": "Ohjausyksikkö"
+     },
+     "fiId": 21043,
+     "hash": "47f141057f925abb22ec5e965e6a121a",
+     "id": 6611,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Förvaltnings- och styrningsavdelningen",
+      "id": 21044,
+      "name": "-",
+      "organization": "Justitieministeriet (JM)",
+      "title": "-",
+      "unit": "Styrningsenheten"
+     },
+     "svId": 21044,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "fd608dd1c353c77f146ef1aa99b4ab506e91dda06aad3888e51f78abfca593b9",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6617": {
+  "key": "6617",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21063,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21063,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kriminaalipolitiikka- ja rikosoikeusosasto",
+      "id": 21061,
+      "name": "-",
+      "organization": "Oikeusministeriö (OM)",
+      "title": "-",
+      "unit": "Rikosprosessiyksikkö"
+     },
+     "fiId": 21061,
+     "hash": "f5c172a5f054d6161aac366c211595e2",
+     "id": 6617,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för kriminalpolitik och straffrätt",
+      "id": 21062,
+      "name": "-",
+      "organization": "Justitieministeriet (JM)",
+      "title": "-",
+      "unit": "Enheten för straffprocess"
+     },
+     "svId": 21062,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "2708c0ffaeed906218282ab64d07155de1a59714cd2bda41939f96d253edfd0b",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6827": {
+  "key": "6827",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21693,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21693,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosiaaliturva- ja vakuutusosasto",
+      "id": 21691,
+      "name": "Liisa Siika-aho",
+      "organization": "Sosiaali- ja terveysministeriö (STM)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 21691,
+     "hash": "bfebfd0244e641e3b9d2ecfc2bcf0f3b",
+     "id": 6827,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för social trygghet och försäkringar",
+      "id": 21692,
+      "name": "Liisa Siika-aho",
+      "organization": "Social- och hälsovårdsministeriet (SHM)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 21692,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b8e44721e91f25fa5bc4a5d1a0f9751eaa6aa103fabf0a4298379885bee51c86",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7050": {
+  "key": "7050",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22362,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22362,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Julkisen hallinnon tieto- ja viestintätekninen osasto",
+      "id": 22360,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 22360,
+     "hash": "26d8744579a6abeccf03d3936abc2ae8",
+     "id": 7050,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Den offentliga förvaltningens informations- och kommunikationstekniska avdelning",
+      "id": 22361,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 22361,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "ca73d1f8fa9089c00cb8eba7f31ea711f85546a0ff7c039931190c0dcd51e1dd",
     "observedVia": "live"
    }
   ]

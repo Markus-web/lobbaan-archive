@@ -2893,7 +2893,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "357cb159195d7acc87fe94e8d24ea2b1512a2e9643e16210e953872d89045790",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20094,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20094,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20092,
+      "name": "Frans Vihmakoski",
+      "organization": "Oikeusministeriö (OM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 20092,
+     "hash": "62c9a20035fc126a7cc2bedb8e524c4e",
+     "id": 5847,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20093,
+      "name": "Frans Vihmakoski",
+      "organization": "Justitieministeriet (JM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 20093,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "bc9fca296c122613e0686cacdad4e995cc30dcc14cb214dac293062e9ceef695",
+    "observedVia": "live"
    }
   ]
  },
@@ -3357,6 +3407,563 @@
     },
     "firstSeen": "2026-12-30",
     "hash": "b05438bf0a729cbd7809eebaad65f3e8bc7b79aa3cfa3344251212264cfffd7c",
+    "observedVia": "live",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "hash",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-12-29",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20232,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20232,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20230,
+      "name": "Barbara D'Ambrogi-Olan",
+      "organization": "Sosiaali- ja terveysministeriö (STM)",
+      "title": "Selvityshenkilö",
+      "unit": "-"
+     },
+     "fiId": 20230,
+     "hash": "e3cf82b2c869dc14d46cbb218d6a3c27",
+     "id": 6322,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 20231,
+      "name": "Barbara D'Ambrogi-Olan",
+      "organization": "Social- och hälsovårdsministeriet (SHM)",
+      "title": "Utredningsperson",
+      "unit": "-"
+     },
+     "svId": 20231,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "c4e54359d2b61d837f67e5656320f45b1f49be7df4eb55555dbb95006212da25",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6368": {
+  "key": "6368",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20316,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20316,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valiokuntasihteeristö",
+      "id": 20314,
+      "name": "-",
+      "organization": "Eduskunnan kanslia",
+      "title": "-",
+      "unit": "Valtiovarainvaliokunta"
+     },
+     "fiId": 20314,
+     "hash": "f82872bb9862f24a96c756a8c75f5c17",
+     "id": 6368,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Utskottssekretariatet",
+      "id": 20315,
+      "name": "-",
+      "organization": "Riksdagens kansli",
+      "title": "-",
+      "unit": "Finansutskottet"
+     },
+     "svId": 20315,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "f508342902332d1a79ab820f8c787ee57fa9df39772e8e16e429c10e71d30586",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6379": {
+  "key": "6379",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20349,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20349,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Keskustan eduskuntaryhmä",
+      "id": 20347,
+      "name": "Antti Kurvinen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20347,
+     "hash": "1568ad8f84f9847af45b0a7abc558a11",
+     "id": 6379,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Centerns riksdagsgrupp",
+      "id": 20348,
+      "name": "Antti Kurvinen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20348,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "4df3cfc88ebacfdf24c89c10495972fcfbccb84eb0cb49e7c63f413fff05a988",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6553": {
+  "key": "6553",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20721,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20721,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Ruotsalainen eduskuntaryhmä",
+      "id": 20719,
+      "name": "Sandra Bergqvist",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20719,
+     "hash": "0332bd1e60e7b798cdab89acf80bbe8b",
+     "id": 6553,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Svenska riksdagsgruppen",
+      "id": 20720,
+      "name": "Sandra Bergqvist",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20720,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "027908a9bd727d6b696080993b0db3ed8b5ad254eb01019028909fc22506b2d9",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6623": {
+  "key": "6623",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21081,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21081,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Yksityisoikeus- ja oikeudenhoito-osasto",
+      "id": 21079,
+      "name": "-",
+      "organization": "Oikeusministeriö (OM)",
+      "title": "-",
+      "unit": "Yksityisoikeus- ja maksukyvyttömyysyksikkö"
+     },
+     "fiId": 21079,
+     "hash": "9405a941d4f5503279fcd1b46edc9bb4",
+     "id": 6623,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för privaträtt och rättsvård",
+      "id": 21080,
+      "name": "-",
+      "organization": "Justitieministeriet (JM)",
+      "title": "-",
+      "unit": "Privaträtt och insolvens"
+     },
+     "svId": 21080,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "9602b7e77e230785a956731290f1c0cd0480c18dfe085ab7ad147f279af7437f",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6640": {
+  "key": "6640",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21132,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21132,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21130,
+      "name": "Lotta Pennala",
+      "organization": "Opetus- ja kulttuuriministeriö (OKM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 21130,
+     "hash": "28ed8cfa82167afd3a55ecf7d4937172",
+     "id": 6640,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21131,
+      "name": "Lotta Pennala",
+      "organization": "Undervisnings- och kulturministeriet (UKM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 21131,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "297256bfd5d811bd435766657ca06590c537a983413eac2e9f9366e64dcc87f9",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6711": {
+  "key": "6711",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21345,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21345,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21343,
+      "name": "Kari Kivikko",
+      "organization": "Maa- ja metsätalousministeriö (MMM)",
+      "title": "Selvityshenkilö",
+      "unit": "-"
+     },
+     "fiId": 21343,
+     "hash": "8caf455248f9bf2b1b42561a9b78c70b",
+     "id": 6711,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21344,
+      "name": "Kari Kivikko",
+      "organization": "Jord- och skogsbruksministeriet (JSM)",
+      "title": "Utredningsperson",
+      "unit": "-"
+     },
+     "svId": 21344,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "5a069291e64883db433a86afbfe5e3c1b3da7fef33b4249c96cb80a4c79d9cc6",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6875": {
+  "key": "6875",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21987,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21987,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Työllisyys ja toimivat markkinat -osasto",
+      "id": 21985,
+      "name": "Jan Hjelt",
+      "organization": "Työ- ja elinkeinoministeriö (TEM)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 21985,
+     "hash": "e5c315431f6f445886d070d86d283dba",
+     "id": 6875,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Sysselsättning och fungerande marknader",
+      "id": 21986,
+      "name": "Jan Hjelt",
+      "organization": "Arbets- och näringsministeriet (ANM)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 21986,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "59a69489d43ae6a05e05b5d9de1c58144ddf795f0fa92481a2b01e8e966d5b4a",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6902": {
+  "key": "6902",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21768,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21768,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Aasian ja Oseanian osasto",
+      "id": 21766,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Etelä- ja Kaakkois-Aasian yksikkö"
+     },
+     "fiId": 21766,
+     "hash": "61ac3bacda66ad89358cbcb8125ff19b",
+     "id": 6902,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för Asien och Oceanien",
+      "id": 21767,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för Sydasien och Sydostasien"
+     },
+     "svId": 21767,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "e2d6e7014db18af7ade39c3ecb85de5b49c004f033a2bbf9c3582179f7125f25",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6906": {
+  "key": "6906",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21780,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21780,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Afrikan, Lähi-idän ja Latinalaisen Amerikan osasto",
+      "id": 21778,
+      "name": "Anna-Kaisa Heikkinen",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 21778,
+     "hash": "caaa766d93f6669cac94360d84774eee",
+     "id": 6906,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för Afrika, Mellanöstern och Latinamerika",
+      "id": 21779,
+      "name": "Anna-Kaisa Heikkinen",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 21779,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b20c8eedc14d158dedf5ec743d861d236ab93a339aa919aaa5ddca9716feaf37",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6933": {
+  "key": "6933",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21861,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21861,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kansainvälisen kaupan osasto",
+      "id": 21859,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Teknologian ja kestävän siirtymän yksikkö"
+     },
+     "fiId": 21859,
+     "hash": "ce14860041b33cc1b2e9980cb99dc758",
+     "id": 6933,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för internationell handel",
+      "id": 21860,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för teknologi och hållbarhet"
+     },
+     "svId": 21860,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "e2cd059d148f9b4fa460f79073a6dc6a0095762d0e838c5992619e0bb5a1149b",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6987": {
+  "key": "6987",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22323,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22323,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22321,
+      "name": "Veera Svahn",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "Pääministerin erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 22321,
+     "hash": "81e853073050ca05655bc670c47c4a80",
+     "id": 6987,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22322,
+      "name": "Veera Svahn",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "Statsministerns specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 22322,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b53ad41a8dd7ebbf761b8cf9c1994164499cf9980fb262075d244e43691d796d",
     "observedVia": "live"
    }
   ]

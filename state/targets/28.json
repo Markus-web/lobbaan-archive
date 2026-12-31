@@ -2617,12 +2617,63 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "bfa050f0502673dc06265cbcbdd4bb8fd355269a8f6c8e9ae15ba3839415bc25",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20187,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20187,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Aasian ja Oseanian osasto",
+      "id": 20185,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Etelä- ja Kaakkois-Aasian yksikkö"
+     },
+     "fiId": 20185,
+     "hash": "61ac3bacda66ad89358cbcb8125ff19b",
+     "id": 6078,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för Asien och Oceanien",
+      "id": 20186,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för Sydasien och Sydostasien"
+     },
+     "svId": 20186,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "cbff26a7b57f8082916beb42388b9590a5a13fe29487b284a83f55cd84885333",
+    "observedVia": "live"
    }
   ]
  },
  "6144": {
   "key": "6144",
+  "removedAt": "2026-12-31",
   "versions": [
    {
     "data": {
@@ -2663,7 +2714,8 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "5b4286f3a23163453856ea31f988bacf4931806cf6f0cdd5e50ac0a30bcbcb49",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
    }
   ]
  },
@@ -2709,7 +2761,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "7c2dd502770ed3a181f20cb3eda4c184d6d9d576420837eaa8aa5375c807dac2",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20163,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20163,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valtioneuvoston hallintoyksikkö",
+      "id": 20161,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "Tietotuki- ja julkaisuyksikkö"
+     },
+     "fiId": 20161,
+     "hash": "8174882153eb71e936a472708dff4910",
+     "id": 6183,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Statsrådets förvaltningsenhet",
+      "id": 20162,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "Enheten för informationsstöd och publikationer"
+     },
+     "svId": 20162,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "e8ba375a850e718738939f8a48b9b3b82ce58619fed05d051ce13669de4d0e3d",
+    "observedVia": "live"
    }
   ]
  },
@@ -2802,6 +2904,374 @@
     "firstSeen": "2026-08-07",
     "hash": "24b8197973f5a63fef9a6e562609c20b2533259a252238db85e3836a9dbbbb01",
     "observedVia": "local-snapshot:2026-08-07"
+   }
+  ]
+ },
+ "6351": {
+  "key": "6351",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20265,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20265,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valiokuntasihteeristö",
+      "id": 20263,
+      "name": "Anna Sorto",
+      "organization": "Eduskunnan kanslia",
+      "title": "Eduskunnan apulaispääsihteeri",
+      "unit": "-"
+     },
+     "fiId": 20263,
+     "hash": "7484d4c375360193b893a45ec46827df",
+     "id": 6351,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Utskottssekretariatet",
+      "id": 20264,
+      "name": "Anna Sorto",
+      "organization": "Riksdagens kansli",
+      "title": "Riksdagens biträdande generalsekreterare",
+      "unit": "-"
+     },
+     "svId": 20264,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "224d11c8c70454c307ae3fd02cf5538021776ee344e441f1d3461f63a7909793",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6355": {
+  "key": "6355",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20277,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20277,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valiokuntasihteeristö",
+      "id": 20275,
+      "name": "-",
+      "organization": "Eduskunnan kanslia",
+      "title": "-",
+      "unit": "Liikenne- ja viestintävaliokunta"
+     },
+     "fiId": 20275,
+     "hash": "afb52da470ccef9108a72fbde9877a29",
+     "id": 6355,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Utskottssekretariatet",
+      "id": 20276,
+      "name": "-",
+      "organization": "Riksdagens kansli",
+      "title": "-",
+      "unit": "Kommunikationsutskottet"
+     },
+     "svId": 20276,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "823123ee3ca2b2148e8e8fabd4bf715e8cb29ff147fb1531b667d3a3a9cf20d9",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6500": {
+  "key": "6500",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20862,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20862,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20860,
+      "name": "-",
+      "organization": "Eduskunta",
+      "title": "Henkilöstö (pl. kansanedustajat ja kansanedustajan avustajat)",
+      "unit": "-"
+     },
+     "fiId": 20860,
+     "hash": "aa057f624972c30affbab3670701159d",
+     "id": 6500,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20861,
+      "name": "-",
+      "organization": "Riksdagen",
+      "title": "Personal (exkl. riksdagsledamöter och ledamotsassistenter)",
+      "unit": "-"
+     },
+     "svId": 20861,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "8a39c922e3ab19358f874250b4eeafbeb8a34276fc8b6cc68e5799f12ba9b7cd",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6556": {
+  "key": "6556",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20730,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20730,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosialidemokraattinen eduskuntaryhmä",
+      "id": 20728,
+      "name": "Aki Lindén",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20728,
+     "hash": "581c5fd2b14418e987dc109f3c4336a5",
+     "id": 6556,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Socialdemokratiska riksdagsgruppen",
+      "id": 20729,
+      "name": "Aki Lindén",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20729,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "29e145d15df00002091ec48310d0eaffc2eb9baf52b01771f6bcd4912460fc3e",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6650": {
+  "key": "6650",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21162,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21162,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21160,
+      "name": "-",
+      "organization": "Opetus- ja kulttuuriministeriö (OKM)",
+      "title": "-",
+      "unit": "Kansainvälisten asiain sihteeristö"
+     },
+     "fiId": 21160,
+     "hash": "1017eb472ac2615ce397aeab66a5bdda",
+     "id": 6650,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21161,
+      "name": "-",
+      "organization": "Undervisnings- och kulturministeriet (UKM)",
+      "title": "-",
+      "unit": "Internationella sekretariatet"
+     },
+     "svId": 21161,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "075f1edb037f58b61603825cdc56170223590ce9bc5a0044ed21a56fedb42b53",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6795": {
+  "key": "6795",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21597,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21597,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Poliisiosasto",
+      "id": 21595,
+      "name": "-",
+      "organization": "Sisäministeriö (SM)",
+      "title": "-",
+      "unit": "Poliisitoiminnan ohjausyksikkö"
+     },
+     "fiId": 21595,
+     "hash": "bd3a530f9e27044ace036f1d229c7e67",
+     "id": 6795,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Polisavdelningen",
+      "id": 21596,
+      "name": "-",
+      "organization": "Inrikesministeriet (IM)",
+      "title": "-",
+      "unit": "Enheten för styrning av polisverksamheten"
+     },
+     "svId": 21596,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "fbd414c3470475c1026ba89f4dee42343cb39ad408a96fdcfc564e5d994e6be6",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6889": {
+  "key": "6889",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22029,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22029,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22027,
+      "name": "Pirjo Tulokas",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "Alivaltiosihteeri, sisäiset ja ulkoiset palvelut",
+      "unit": "-"
+     },
+     "fiId": 22027,
+     "hash": "8ce638c377db7388d61deec58ed8626f",
+     "id": 6889,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22028,
+      "name": "Pirjo Tulokas",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "Understatssekreterare, interna och externa tjänster",
+      "unit": "-"
+     },
+     "svId": 22028,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "ead928dbbcbcdb9641db2c9578a82165d188ee603242322a2166da7f1e6f1517",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7008": {
+  "key": "7008",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22086,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22086,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valtioneuvoston hallintoyksikkö",
+      "id": 22084,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "Kielipalveluiden tukiyksikkö"
+     },
+     "fiId": 22084,
+     "hash": "6bb26230fe2f4c056b095eaf5c6171a1",
+     "id": 7008,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Statsrådets förvaltningsenhet",
+      "id": 22085,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "Stödenheten för språktjänster"
+     },
+     "svId": 22085,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b5b9fec9a6d88900dcf94f0bac44612897155e18983e3554d839c553f30e8ee9",
+    "observedVia": "live"
    }
   ]
  }

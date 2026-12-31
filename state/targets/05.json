@@ -3541,7 +3541,517 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "dfaa83ca3e9262c23122b100c84373897331110f7b5c7292e982848a9628ccfa",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20076,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20076,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Afrikan, Lähi-idän ja Latinalaisen Amerikan osasto",
+      "id": 20074,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Itäisen ja eteläisen Afrikan yksikkö"
+     },
+     "fiId": 20074,
+     "hash": "cf90bed7b6c6a834151ed5f9084e6482",
+     "id": 6083,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för Afrika, Mellanöstern och Latinamerika",
+      "id": 20075,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för östra och södra Afrika"
+     },
+     "svId": 20075,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "f541ad734cfeb46e806a0bc1ad26d4cd13c04041a0189f1a70d351204053d728",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6361": {
+  "key": "6361",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20295,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20295,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valiokuntasihteeristö",
+      "id": 20293,
+      "name": "-",
+      "organization": "Eduskunnan kanslia",
+      "title": "-",
+      "unit": "Suuri valiokunta"
+     },
+     "fiId": 20293,
+     "hash": "9c52adcdf4c3f4fd1bd52c071af04ce5",
+     "id": 6361,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Utskottssekretariatet",
+      "id": 20294,
+      "name": "-",
+      "organization": "Riksdagens kansli",
+      "title": "-",
+      "unit": "Stora utskottet"
+     },
+     "svId": 20294,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "c2666dabd6d4dc41b9cef668f44beb02012a8d3500337aebb735cbfdda2b4fbf",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6477": {
+  "key": "6477",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20668,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20668,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Vihreä eduskuntaryhmä",
+      "id": 20666,
+      "name": "Tiina Elo",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20666,
+     "hash": "d0d6b7792bb2c1cedc78cf16419d0230",
+     "id": 6477,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Gröna riksdagsgruppen",
+      "id": 20667,
+      "name": "Tiina Elo",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20667,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "80d5e172c2896d76d216bedca7b564c6dacb0e8a522237f94e4fab6af9668d94",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6513": {
+  "key": "6513",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20901,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20901,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20899,
+      "name": "Juha Hänninen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20899,
+     "hash": "b945be3e78a2a064bdca81dd083fbb10",
+     "id": 6513,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20900,
+      "name": "Juha Hänninen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20900,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "71e3a02eaf4bcf0b483b24767bfd95da1db065d8d0709d63c19a1ac66c42b434",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6575": {
+  "key": "6575",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20787,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20787,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosialidemokraattinen eduskuntaryhmä",
+      "id": 20785,
+      "name": "Lauri Lyly",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20785,
+     "hash": "50b6116c1f6bb88a36025b3209552a7d",
+     "id": 6575,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Socialdemokratiska riksdagsgruppen",
+      "id": 20786,
+      "name": "Lauri Lyly",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20786,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "90bf06039a9ac41ba1a9011aac14146a141978ee82aba05193efe7c5c549f9a6",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6749": {
+  "key": "6749",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21459,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21459,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Hallintopoliittinen osasto",
+      "id": 21457,
+      "name": "Anu Nousiainen",
+      "organization": "Puolustusministeriö (PLM)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 21457,
+     "hash": "9a5e0a7586f0625b63196ae5cde48e51",
+     "id": 6749,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Förvaltningspolitiska avdelningen",
+      "id": 21458,
+      "name": "Anu Nousiainen",
+      "organization": "Försvarsministeriet (FöM)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 21458,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "93b65606bd12bb7a6a26e320cd57f6fd716a4e3cb9c75d42a939eaeb0e6fcb22",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6809": {
+  "key": "6809",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21639,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21639,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21637,
+      "name": "Nuutti Hyttinen",
+      "organization": "Sosiaali- ja terveysministeriö (STM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 21637,
+     "hash": "c8d241adc4c05f092ddfd9cdd1b12871",
+     "id": 6809,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21638,
+      "name": "Nuutti Hyttinen",
+      "organization": "Social- och hälsovårdsministeriet (SHM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 21638,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "29aeb1f4f7b2e3b9eabc377bb4ed3984895ee4aef296db06a48ed70af460bd4a",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6842": {
+  "key": "6842",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21738,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21738,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Työ- ja tasa-arvo-osasto",
+      "id": 21736,
+      "name": "-",
+      "organization": "Sosiaali- ja terveysministeriö (STM)",
+      "title": "-",
+      "unit": "Valvonta- ja ohjausyksikkö"
+     },
+     "fiId": 21736,
+     "hash": "9388aad80614beb8633e5e1488e32d61",
+     "id": 6842,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för arbete och jämställdhet",
+      "id": 21737,
+      "name": "-",
+      "organization": "Social- och hälsovårdsministeriet (SHM)",
+      "title": "-",
+      "unit": "Tillsyns- och styrenheten"
+     },
+     "svId": 21737,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "3ffb37e3772928b9e92046c0bad975a666c11c3253dde6a47deb9a87160cdfc6",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6845": {
+  "key": "6845",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21897,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21897,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Yhteisöt ja toimintakyky -osasto",
+      "id": 21895,
+      "name": "-",
+      "organization": "Sosiaali- ja terveysministeriö (STM)",
+      "title": "-",
+      "unit": "Sosiaali- ja terveysjärjestöjen avustuskeskus"
+     },
+     "fiId": 21895,
+     "hash": "0fb372b0934b0d2ea2550117ffb492a1",
+     "id": 6845,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för gemenskaper, organisationer och funktionsförmåga",
+      "id": 21896,
+      "name": "-",
+      "organization": "Social- och hälsovårdsministeriet (SHM)",
+      "title": "-",
+      "unit": "Social- och hälsoorganisationernas understödscentral"
+     },
+     "svId": 21896,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "05077cf9bb8382b5248d68bc75947ac549718166bd9f87f15b8387ec620911c6",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6858": {
+  "key": "6858",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21936,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21936,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21934,
+      "name": "Mika Nykänen",
+      "organization": "Työ- ja elinkeinoministeriö (TEM)",
+      "title": "Valtiosihteeri",
+      "unit": "-"
+     },
+     "fiId": 21934,
+     "hash": "cf7354eaa1f5b17e4cc8e0ea6bf98e8c",
+     "id": 6858,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21935,
+      "name": "Mika Nykänen",
+      "organization": "Arbets- och näringsministeriet (ANM)",
+      "title": "Statssekreterare",
+      "unit": "-"
+     },
+     "svId": 21935,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "940ef3e2fd89d96c21778e582755a3bc23b88c0794d971aacf45e63df45b1376",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6893": {
+  "key": "6893",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22041,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22041,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22039,
+      "name": "Ville Tavio",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "Kehitysyhteistyö- ja ulkomaankauppaministeri, kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 22039,
+     "hash": "af9cc599f7a6a072ee4886d497aababa",
+     "id": 6893,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22040,
+      "name": "Ville Tavio",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "Utrikeshandels- och utvecklingsminister, riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 22040,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "bb9783c8f07148cad8bd5e1bfbc8198fab70c6fba39e4d72b761c0b2e7e915eb",
+    "observedVia": "live"
    }
   ]
  }

@@ -2899,6 +2899,7 @@
  },
  "6151": {
   "key": "6151",
+  "removedAt": "2026-12-31",
   "versions": [
    {
     "data": {
@@ -2939,7 +2940,8 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "61e96a71192dbcdc1961638cf996a919796bd4b24a9bc17f4779115dc2f16f31",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
    }
   ]
  },
@@ -2986,6 +2988,604 @@
     "firstSeen": "2026-08-07",
     "hash": "e390330fb69832b077f25b3b90a79dd2da5bb36181d3419c0958c996dea0535d",
     "observedVia": "local-snapshot:2026-08-07"
+   }
+  ]
+ },
+ "6492": {
+  "key": "6492",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20710,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20710,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Konserniosasto",
+      "id": 20708,
+      "name": "-",
+      "organization": "Liikenne- ja viestintäministeriö (LVM)",
+      "title": "-",
+      "unit": "Strategia- ja ohjausyksikkö"
+     },
+     "fiId": 20708,
+     "hash": "2f9e8088a2e2f41f4bd54026975552af",
+     "id": 6492,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Koncernavdelningen",
+      "id": 20709,
+      "name": "-",
+      "organization": "Kommunikationsministeriet (KM)",
+      "title": "-",
+      "unit": "Strategi- och styrningsenheten"
+     },
+     "svId": 20709,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "8dabe5cc5d0aa6fb9680660aeec6c8cb007e29f1c4b8d3eebb0270d7e97a9041",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6510": {
+  "key": "6510",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20892,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20892,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20890,
+      "name": "Janne Jukkola",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20890,
+     "hash": "0947e00f954671dcd7bf7343ac30cd9b",
+     "id": 6510,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20891,
+      "name": "Janne Jukkola",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20891,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "75517216a95c6dd51d433ccf54ec6151505d681c13a7453097b3a4389edce06e",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6511": {
+  "key": "6511",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20895,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20895,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20893,
+      "name": "Jarmo Lindberg",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20893,
+     "hash": "1cb44d5c26de119eb207e7d518d8f188",
+     "id": 6511,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20894,
+      "name": "Jarmo Lindberg",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20894,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "5ebf1adf56a73894713910704a2d1ddad94b09b449dfd82100553590afa3f684",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6576": {
+  "key": "6576",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20790,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20790,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosialidemokraattinen eduskuntaryhmä",
+      "id": 20788,
+      "name": "Lotta Hamari",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20788,
+     "hash": "e8822be3eec45cfa3eaf3677d52113fc",
+     "id": 6576,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Socialdemokratiska riksdagsgruppen",
+      "id": 20789,
+      "name": "Lotta Hamari",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20789,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "7244b9720f06b02fb27b02b71ddcb004f4d3c97ff416af35f7e595c01d75fba7",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6610": {
+  "key": "6610",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21042,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21042,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Hallinto- ja ohjausosasto",
+      "id": 21040,
+      "name": "-",
+      "organization": "Oikeusministeriö (OM)",
+      "title": "-",
+      "unit": "Henkilöstöyksikkö"
+     },
+     "fiId": 21040,
+     "hash": "60dddf88a1b3b05e627689c93f6fbc68",
+     "id": 6610,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Förvaltnings- och styrningsavdelningen",
+      "id": 21041,
+      "name": "-",
+      "organization": "Justitieministeriet (JM)",
+      "title": "-",
+      "unit": "Personalenheten"
+     },
+     "svId": 21041,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "882e1048dbccdeb9fb4ecca95b39070b542d4b7c0b7d308f20ff4a5ebb0a06a9",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6689": {
+  "key": "6689",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21279,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21279,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21277,
+      "name": "Antti Vesala",
+      "organization": "Puolustusministeriö (PLM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 21277,
+     "hash": "384086cf162abdd81c6bd8bdbfcb8319",
+     "id": 6689,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21278,
+      "name": "Antti Vesala",
+      "organization": "Försvarsministeriet (FöM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 21278,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b278145b82741ef1fb513e1ce05e4b371e7587b1c12994f71226d807001e5867",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6748": {
+  "key": "6748",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21456,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21456,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Hallintopoliittinen osasto",
+      "id": 21454,
+      "name": "-",
+      "organization": "Puolustusministeriö (PLM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 21454,
+     "hash": "55187a168709e1b0c4ca7d21e2afa5ba",
+     "id": 6748,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Förvaltningspolitiska avdelningen",
+      "id": 21455,
+      "name": "-",
+      "organization": "Försvarsministeriet (FöM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 21455,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "20729f163e5dddb5641ec16a31b8c3ced95c5990baca9ea04ac1dfeacae36cfb",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6839": {
+  "key": "6839",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21729,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21729,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Työ- ja tasa-arvo-osasto",
+      "id": 21727,
+      "name": "-",
+      "organization": "Sosiaali- ja terveysministeriö (STM)",
+      "title": "-",
+      "unit": "Säädösyksikkö"
+     },
+     "fiId": 21727,
+     "hash": "5fb7d42d0d861a7f286468dee0015bdb",
+     "id": 6839,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för arbete och jämställdhet",
+      "id": 21728,
+      "name": "-",
+      "organization": "Social- och hälsovårdsministeriet (SHM)",
+      "title": "-",
+      "unit": "Lagstiftningsenheten"
+     },
+     "svId": 21728,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "e1f29ca42ecc0f724f3051bb2533d68ea4ab5610a1e38681c565aad1c4327c1b",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6885": {
+  "key": "6885",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22017,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22017,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22015,
+      "name": "Matilda af Hällström",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 22015,
+     "hash": "2a41318d2c9b236745a06ef258a47087",
+     "id": 6885,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22016,
+      "name": "Matilda af Hällström",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 22016,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "22673fc71d440e8d7051e361e3e79e406ad758aca74a89e88f6e9f6efe25194d",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6899": {
+  "key": "6899",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21759,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21759,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Aasian ja Oseanian osasto",
+      "id": 21757,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 21757,
+     "hash": "9987f65aea68ba7049cbc8cd0a455b4b",
+     "id": 6899,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för Asien och Oceanien",
+      "id": 21758,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 21758,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "f4e6bc5220933f233e1a114afb17a1b6d4cf094eebb04f2d440d72e086b47e52",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6935": {
+  "key": "6935",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21867,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21867,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kansainvälisen kaupan osasto",
+      "id": 21865,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Vientivalvontayksikkö"
+     },
+     "fiId": 21865,
+     "hash": "48e979696f0030a59c97151b126159da",
+     "id": 6935,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för internationell handel",
+      "id": 21866,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för exportkontroll"
+     },
+     "svId": 21866,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "892b8b716d3bd4317f4ea8cf9fb4413d9bcbe765bfe624d053c14ce1fe0f9c96",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6950": {
+  "key": "6950",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22212,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22212,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Konsulipalvelut",
+      "id": 22210,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Passi- ja notaaripalvelujen yksikkö"
+     },
+     "fiId": 22210,
+     "hash": "7e20c5048a59ca996241e9f60a6f865b",
+     "id": 6950,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Konsulära tjänster",
+      "id": 22211,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för passtjänster och notariella tjänster"
+     },
+     "svId": 22211,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b5fe4ef8c07ec1f22b34fb3a5f1f0d89aac8deb7549b68b8948b7c7eb3f92596",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7033": {
+  "key": "7033",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22161,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22161,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22159,
+      "name": "Sakari Puisto",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "Elinkeinoministeri, kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 22159,
+     "hash": "011754916de3fcae22f6cdb8d00dd795",
+     "id": 7033,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22160,
+      "name": "Sakari Puisto",
+      "organization": "Finansministeriet (FM)",
+      "title": "Näringsminister, riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 22160,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "ac3af1af4c376545af73542d056eaa73406564b271ebdd7adc0b8ebda2575c6a",
+    "observedVia": "live"
    }
   ]
  }

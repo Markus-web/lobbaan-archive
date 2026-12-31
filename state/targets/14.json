@@ -3081,7 +3081,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "9169911a53a38fa98e3e17cedbe48808e1ba9dabf048ae64936f1280cb08d8e9",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20106,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20106,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Yhteisöt ja toimintakyky -osasto",
+      "id": 20104,
+      "name": "-",
+      "organization": "Sosiaali- ja terveysministeriö (STM)",
+      "title": "-",
+      "unit": "Sosiaali- ja terveysjärjestöjen avustuskeskus"
+     },
+     "fiId": 20104,
+     "hash": "0fb372b0934b0d2ea2550117ffb492a1",
+     "id": 5976,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för gemenskaper, organisationer och funktionsförmåga",
+      "id": 20105,
+      "name": "-",
+      "organization": "Social- och hälsovårdsministeriet (SHM)",
+      "title": "-",
+      "unit": "Social- och hälsoorganisationernas understödscentral"
+     },
+     "svId": 20105,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "d7e93466ebd070a2162a99aff2f67f00c741599ca0db08af5cae5566a53439e3",
+    "observedVia": "live"
    }
   ]
  },
@@ -3361,6 +3411,512 @@
     },
     "firstSeen": "2026-10-29",
     "hash": "9ea5bbfa75032e24ae6ab45d2b6b256d3c622a43deee17026be542d09bd0dadd",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6360": {
+  "key": "6360",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20292,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20292,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valiokuntasihteeristö",
+      "id": 20290,
+      "name": "-",
+      "organization": "Eduskunnan kanslia",
+      "title": "-",
+      "unit": "Sosiaali- ja terveysvaliokunta"
+     },
+     "fiId": 20290,
+     "hash": "67f49d39472ac66039c29d827dc2e1a1",
+     "id": 6360,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Utskottssekretariatet",
+      "id": 20291,
+      "name": "-",
+      "organization": "Riksdagens kansli",
+      "title": "-",
+      "unit": "Social- och hälsovårdsutskottet"
+     },
+     "svId": 20291,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "cefa54205128dfda92bda07d833ad86ded67534d7aa4723b2f769c170b5ee82d",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6428": {
+  "key": "6428",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20496,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20496,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Perussuomalaisten eduskuntaryhmä",
+      "id": 20494,
+      "name": "Pekka Aittakumpu",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20494,
+     "hash": "2bd1b652b688306d159ebc4960292b75",
+     "id": 6428,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Sannfinländarnas riksdagsgrupp",
+      "id": 20495,
+      "name": "Pekka Aittakumpu",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20495,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "3dbe633c78166e00c5c678452f0364cb91c2358c828ad75b343b488d02890580",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6462": {
+  "key": "6462",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20623,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20623,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Vasemmistoliiton eduskuntaryhmä",
+      "id": 20621,
+      "name": "Veronika Honkasalo",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20621,
+     "hash": "335abe46dd385b8307d1d42355222602",
+     "id": 6462,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Vänsterförbundets riksdagsgrupp",
+      "id": 20622,
+      "name": "Veronika Honkasalo",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20622,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "406536fa14eb9e4edca98a6c646665389813bc64ba4e719feed9f48762963d42",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6519": {
+  "key": "6519",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20919,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20919,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20917,
+      "name": "Marko Kilpi",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20917,
+     "hash": "913a29bcfac7be48b1140b666db879d2",
+     "id": 6519,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20918,
+      "name": "Marko Kilpi",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20918,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "c9ddb16489daea25d9de7569140710228b11cd9ea9a383e378b4ef6356863fea",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6524": {
+  "key": "6524",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20934,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20934,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20932,
+      "name": "Noora Fagerström",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20932,
+     "hash": "fc75e82b377bb565e8cdebbf8167bc05",
+     "id": 6524,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20933,
+      "name": "Noora Fagerström",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20933,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b206e1446e4ab7eaeb3fa026d240bc13532edd0f30ccaf831af90f66ed36c919",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6589": {
+  "key": "6589",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20829,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20829,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosialidemokraattinen eduskuntaryhmä",
+      "id": 20827,
+      "name": "Saku Nikkanen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20827,
+     "hash": "151c472675f65d94ebc55ce9a0b6b7c1",
+     "id": 6589,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Socialdemokratiska riksdagsgruppen",
+      "id": 20828,
+      "name": "Saku Nikkanen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20828,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "20192b08e373aca3aca992f89e8a8d837ed9de0433a1757390018adf8cea105a",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6995": {
+  "key": "6995",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22047,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22047,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "EU-asioiden osasto",
+      "id": 22045,
+      "name": "-",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "-",
+      "unit": "EU-politiikkayksikkö"
+     },
+     "fiId": 22045,
+     "hash": "e01db8a10a0f8447f524171d7f69c85c",
+     "id": 6995,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för EU-ärenden",
+      "id": 22046,
+      "name": "-",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "-",
+      "unit": "Enheten för EU-politik"
+     },
+     "svId": 22046,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "48bd635316be7f54bc7c1f0ef339868f950d89450905e8b689b315aea623dd0f",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7063": {
+  "key": "7063",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22401,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22401,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kehittämis- ja hallintotoiminto",
+      "id": 22399,
+      "name": "Karri Safo",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "Hallinto- ja kehitysjohtaja, ylijohtaja",
+      "unit": "-"
+     },
+     "fiId": 22399,
+     "hash": "0c57d5f946b6690d449aae8be2f4bf34",
+     "id": 7063,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Utvecklings- och förvaltningsfunktionen",
+      "id": 22400,
+      "name": "Karri Safo",
+      "organization": "Finansministeriet (FM)",
+      "title": "Förvaltnings- och utvecklingsdirektör, överdirektör",
+      "unit": "-"
+     },
+     "svId": 22400,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "cb208e2de6dfc326dcb54e67c7cc691fa1b720a342101c94f87cfb40cca58f2f",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7071": {
+  "key": "7071",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22425,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22425,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kunta- ja alueosasto",
+      "id": 22423,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "Hallinto ja talous"
+     },
+     "fiId": 22423,
+     "hash": "6425f5e26bc42cf8879b403b9b3a4062",
+     "id": 7071,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Kommun- och regionavdelningen",
+      "id": 22424,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "Enheten för förvaltning och ekonomi"
+     },
+     "svId": 22424,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "0f772be42c996fe62117a7747b82e76ebf57ada17ad8f7f58729617ebd56a5ac",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7082": {
+  "key": "7082",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22458,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22458,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valtionhallinnon kehittämisosasto",
+      "id": 22456,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "Henkilöstöpolitiikka"
+     },
+     "fiId": 22456,
+     "hash": "b35aa8addc470861787aff54251b6237",
+     "id": 7082,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för utveckling av statsförvaltningen",
+      "id": 22457,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "Personalpolitiken"
+     },
+     "svId": 22457,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "2954fdee79070edbbcc0ae0381403a54e43626e3f3b23cc78c173d98c52ab14c",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7100": {
+  "key": "7100",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22512,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22512,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22510,
+      "name": "Mika Nykänen",
+      "organization": "Ympäristöministeriö (YM)",
+      "title": "Valtiosihteeri",
+      "unit": "-"
+     },
+     "fiId": 22510,
+     "hash": "b601089b4848dec0d6132f883de61604",
+     "id": 7100,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 22511,
+      "name": "Mika Nykänen",
+      "organization": "Miljöministeriet (MM)",
+      "title": "Statssekreterare",
+      "unit": "-"
+     },
+     "svId": 22511,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "04b74ec01b2c5af542100be1ea67c1df23c14506c285608ca4ca0c50eb7368f1",
     "observedVia": "live"
    }
   ]

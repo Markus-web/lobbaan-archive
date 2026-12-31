@@ -2755,7 +2755,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "6054fbaec505b9c873719857a5b1cb241e41d04000f3b5a190c585f35b6e223d",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20238,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20238,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Resurssipoliittinen osasto",
+      "id": 20236,
+      "name": "-",
+      "organization": "Puolustusministeriö (PLM)",
+      "title": "-",
+      "unit": "Infrastruktuuri- ja ympäristöyksikkö"
+     },
+     "fiId": 20236,
+     "hash": "3dc50c5436437518b6eff46c51b6b0c7",
+     "id": 5747,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Resurspolitiska avdelningen",
+      "id": 20237,
+      "name": "-",
+      "organization": "Försvarsministeriet (FöM)",
+      "title": "-",
+      "unit": "Infrastruktur- och miljöenheten"
+     },
+     "svId": 20237,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "8f4fb420a42fdf1e6f0e864a20af6d487a67477dd063a98b98adffd08fd6a381",
+    "observedVia": "live"
    }
   ]
  },
@@ -2986,6 +3036,604 @@
     "firstSeen": "2026-08-07",
     "hash": "53cd31ab95a19300facb98c0164fc80c9fde16da2b04b15dd2a703178cf9a249",
     "observedVia": "local-snapshot:2026-08-07"
+   }
+  ]
+ },
+ "6419": {
+  "key": "6419",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20469,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20469,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Perussuomalaisten eduskuntaryhmä",
+      "id": 20467,
+      "name": "Kaisa Juuso",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20467,
+     "hash": "0781e0123a89136b4494c14eb4570495",
+     "id": 6419,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Sannfinländarnas riksdagsgrupp",
+      "id": 20468,
+      "name": "Kaisa Juuso",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20468,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "3b078b2130f7fa409503fc94f169362230ed6e447ec186afe68cbf5e88e3287a",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6471": {
+  "key": "6471",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20650,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20650,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Vihreä eduskuntaryhmä",
+      "id": 20648,
+      "name": "Jenni Pitko",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20648,
+     "hash": "9b5cdd7b9fede86a460d8b1c2ba47c56",
+     "id": 6471,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Gröna riksdagsgruppen",
+      "id": 20649,
+      "name": "Jenni Pitko",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20649,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "eec43976af8a74c899d53c82b73335947d821951d85479a87ac2250c4027440c",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6498": {
+  "key": "6498",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20856,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20856,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Keskustan eduskuntaryhmä",
+      "id": 20854,
+      "name": "Tuomas Kettunen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20854,
+     "hash": "5a45eb11ba93a4d04cd68fe71ecfbf2a",
+     "id": 6498,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Centerns riksdagsgrupp",
+      "id": 20855,
+      "name": "Tuomas Kettunen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20855,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "e1a9cbcb234508baf6faf824229f5e9446d8e3ddf1cb21953a584b7473005104",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6501": {
+  "key": "6501",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20865,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20865,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20863,
+      "name": "-",
+      "organization": "Eduskunta",
+      "title": "Kansanedustajan avustaja",
+      "unit": "-"
+     },
+     "fiId": 20863,
+     "hash": "872f4450c3ad225ffbf235837f4bb45f",
+     "id": 6501,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20864,
+      "name": "-",
+      "organization": "Riksdagen",
+      "title": "Ledamotsassistent",
+      "unit": "-"
+     },
+     "svId": 20864,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "488335acd66ba8825fb37413e72b1a0b3f70e828b2a56d8c3e99acca19188b86",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6507": {
+  "key": "6507",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20883,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20883,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20881,
+      "name": "Heikki Vestman",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20881,
+     "hash": "b31c2750a385d36792de475dee9daadc",
+     "id": 6507,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20882,
+      "name": "Heikki Vestman",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20882,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "3111821cc6f99f30951df8bd858d0519458ed1b8f234637caa37c6ed5bf2384a",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6558": {
+  "key": "6558",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20736,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20736,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosialidemokraattinen eduskuntaryhmä",
+      "id": 20734,
+      "name": "Anna-Kristiina Mikkonen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20734,
+     "hash": "4edc0568502752423cc7148f454ec430",
+     "id": 6558,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Socialdemokratiska riksdagsgruppen",
+      "id": 20735,
+      "name": "Anna-Kristiina Mikkonen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20735,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b15e6457da74a1c3f8f554adcc92f9709ec6e844083d866eb6d3f6b5b16afdd4",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6591": {
+  "key": "6591",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20835,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20835,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosialidemokraattinen eduskuntaryhmä",
+      "id": 20833,
+      "name": "Suna Kymäläinen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20833,
+     "hash": "b46b3917be54f455f9c011d302b3c8e9",
+     "id": 6591,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Socialdemokratiska riksdagsgruppen",
+      "id": 20834,
+      "name": "Suna Kymäläinen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20834,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "e1860d6319da8ff61b2f04948b818503884a4b589794dbcebc69c0fbf3fef9e1",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6638": {
+  "key": "6638",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21126,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21126,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21124,
+      "name": "Laura Ollila",
+      "organization": "Opetus- ja kulttuuriministeriö (OKM)",
+      "title": "Erityisavustaja",
+      "unit": "-"
+     },
+     "fiId": 21124,
+     "hash": "be3db8c9ebe77cc3ebef485eb9f94744",
+     "id": 6638,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21125,
+      "name": "Laura Ollila",
+      "organization": "Undervisnings- och kulturministeriet (UKM)",
+      "title": "Specialmedarbetare",
+      "unit": "-"
+     },
+     "svId": 21125,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "d8df65bc5c52a2462cf668cb1ff98765229405c62b856ea432478060ffbfaca6",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6692": {
+  "key": "6692",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21288,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21288,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21286,
+      "name": "Janne Kuusela",
+      "organization": "Puolustusministeriö (PLM)",
+      "title": "Kansliapäällikkö",
+      "unit": "-"
+     },
+     "fiId": 21286,
+     "hash": "d36c0361825235254a3f7d1f5cf8b472",
+     "id": 6692,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21287,
+      "name": "Janne Kuusela",
+      "organization": "Försvarsministeriet (FöM)",
+      "title": "Kanslichef",
+      "unit": "-"
+     },
+     "svId": 21287,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "8c78da953658637cef99c3c1c84c548bd5a49fe4505b03566197707ec1ef4012",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6800": {
+  "key": "6800",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21612,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21612,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21610,
+      "name": "Barbara D'Ambrogi-Olan",
+      "organization": "Sosiaali- ja terveysministeriö (STM)",
+      "title": "Selvityshenkilö",
+      "unit": "-"
+     },
+     "fiId": 21610,
+     "hash": "e3cf82b2c869dc14d46cbb218d6a3c27",
+     "id": 6800,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21611,
+      "name": "Barbara D'Ambrogi-Olan",
+      "organization": "Social- och hälsovårdsministeriet (SHM)",
+      "title": "Utredningsperson",
+      "unit": "-"
+     },
+     "svId": 21611,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "9070315812cc69f53c47caa0349eee537cbba536bc13fabc392dcf3f9938ea1a",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6804": {
+  "key": "6804",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21624,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21624,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21622,
+      "name": "Janne Metsämäki",
+      "organization": "Sosiaali- ja terveysministeriö (STM)",
+      "title": "Selvityshenkilö",
+      "unit": "-"
+     },
+     "fiId": 21622,
+     "hash": "1668b2df3e2b1b81367a84bf36ed8546",
+     "id": 6804,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21623,
+      "name": "Janne Metsämäki",
+      "organization": "Social- och hälsovårdsministeriet (SHM)",
+      "title": "Utredningsperson",
+      "unit": "-"
+     },
+     "svId": 21623,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "932324564e2bdb54874af1e8e7aaad65fe668e0eaaad7b4fd41cc96d41757718",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6905": {
+  "key": "6905",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21777,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21777,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Afrikan, Lähi-idän ja Latinalaisen Amerikan osasto",
+      "id": 21775,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 21775,
+     "hash": "ac89433f133f71212879f84bb6a0b9ec",
+     "id": 6905,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för Afrika, Mellanöstern och Latinamerika",
+      "id": 21776,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 21776,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "c9aecc61e56602b9ab834894af7a7d6f2c69e840e8e5072b7ad8de6340a91c3a",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7120": {
+  "key": "7120",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22572,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22572,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Vesi- ja luontoympäristöosasto",
+      "id": 22570,
+      "name": "-",
+      "organization": "Ympäristöministeriö (YM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 22570,
+     "hash": "2a153878e47f097a26e68970d595bcf2",
+     "id": 7120,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Vatten- och naturmiljöavdelningen",
+      "id": 22571,
+      "name": "-",
+      "organization": "Miljöministeriet (MM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 22571,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "ba5ad4f72fd5564fd02ffdb75d500b3957fae972a0ce240fa2a768ba3863d9ac",
+    "observedVia": "live"
    }
   ]
  }

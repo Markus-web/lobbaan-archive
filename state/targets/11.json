@@ -2943,7 +2943,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "50875a60f06f6b3c6a3a685eef9c1e10459905233ca8fd9cdad90d79d29a7230",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20067,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20067,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Yksityisoikeus- ja oikeudenhoito-osasto",
+      "id": 20065,
+      "name": "-",
+      "organization": "Oikeusministeriö (OM)",
+      "title": "-",
+      "unit": "Oikeudenhoitoyksikkö"
+     },
+     "fiId": 20065,
+     "hash": "4a701af005e1116e35286a6c02b177a0",
+     "id": 5878,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för privaträtt och rättsvård",
+      "id": 20066,
+      "name": "-",
+      "organization": "Justitieministeriet (JM)",
+      "title": "-",
+      "unit": "Enheten för rättsvård"
+     },
+     "svId": 20066,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "0702d2b6dfd141c6ddcb50be366d0e2155bfbbd78da1501db0034b8760b7f991",
+    "observedVia": "live"
    }
   ]
  },
@@ -3127,7 +3177,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "74ccd5109c24870b53c403f70167409eac8ab598b9db27d1ff6050f8b2f5e8cd",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20202,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20202,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Euroatlanttinen osasto",
+      "id": 20200,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Itä-Euroopan yksikkö"
+     },
+     "fiId": 20200,
+     "hash": "ca8a94995331d551567ccf56acd1f1f6",
+     "id": 6089,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Euroatlantiska avdelningen",
+      "id": 20201,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för Östeuropa"
+     },
+     "svId": 20201,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "c8d2308318534b0decca1d628708abf1254a2d825de8d76f19057809cb665632",
+    "observedVia": "live"
    }
   ]
  },
@@ -3403,6 +3503,420 @@
     },
     "firstSeen": "2026-10-29",
     "hash": "9d89dde47d76c25546300aec28567100ed535a14eaa3810ac4433eb38d2c575e",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6364": {
+  "key": "6364",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20304,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20304,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valiokuntasihteeristö",
+      "id": 20302,
+      "name": "-",
+      "organization": "Eduskunnan kanslia",
+      "title": "-",
+      "unit": "Tiedusteluvalvontavaliokunta"
+     },
+     "fiId": 20302,
+     "hash": "a4236d4a8378b371b98226ff5e5b5b55",
+     "id": 6364,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Utskottssekretariatet",
+      "id": 20303,
+      "name": "-",
+      "organization": "Riksdagens kansli",
+      "title": "-",
+      "unit": "Underrättelsetillsynsutskottet"
+     },
+     "svId": 20303,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "e2bbd7400c8ad64c1b18272de2e4c3ceef16e7e0d47df255f6904612a10f2e82",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6508": {
+  "key": "6508",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20886,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20886,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kokoomuksen eduskuntaryhmä",
+      "id": 20884,
+      "name": "Henrik Vuornos",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20884,
+     "hash": "d5d9ee39b3e8f50c163c761f521b358e",
+     "id": 6508,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Samlingspartiets riksdagsgrupp",
+      "id": 20885,
+      "name": "Henrik Vuornos",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20885,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "c38b03a9ba40649434aebc386643d039135bd1174bc7d00ed41944640bbb6ff8",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6570": {
+  "key": "6570",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20772,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20772,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosialidemokraattinen eduskuntaryhmä",
+      "id": 20770,
+      "name": "Joona Räsänen",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20770,
+     "hash": "26958e4ad0130c7f3a3f14c4a314b51c",
+     "id": 6570,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Socialdemokratiska riksdagsgruppen",
+      "id": 20771,
+      "name": "Joona Räsänen",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20771,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "3572cd4787faeceb4ea6e004cc48a70d7b9198f6d2b1926d23d3fe7f57bbdfe4",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6658": {
+  "key": "6658",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21186,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21186,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kulttuuri- ja taidepolitiikan osasto",
+      "id": 21184,
+      "name": "-",
+      "organization": "Opetus- ja kulttuuriministeriö (OKM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 21184,
+     "hash": "9de035e0cc62a4ecb6c2777a7e6c08c6",
+     "id": 6658,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Kultur- och konstpolitiska avdelningen",
+      "id": 21185,
+      "name": "-",
+      "organization": "Undervisnings- och kulturministeriet (UKM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 21185,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "92432df17b37ea23ff12769105bd63d05af1ba74854a39cdd32bcb494b35c545",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6705": {
+  "key": "6705",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21327,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21327,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Verkko- ja palveluosasto",
+      "id": 21325,
+      "name": "-",
+      "organization": "Liikenne- ja viestintäministeriö (LVM)",
+      "title": "-",
+      "unit": "Liikennepalveluyksikkö"
+     },
+     "fiId": 21325,
+     "hash": "77b5c85f4b77334dc6a9d4024dbe0d89",
+     "id": 6705,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för nät och tjänster",
+      "id": 21326,
+      "name": "-",
+      "organization": "Kommunikationsministeriet (KM)",
+      "title": "-",
+      "unit": "Enheten för trafiktjänster"
+     },
+     "svId": 21326,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "385652ae916267062e9b028128973da7181a59f77af180fc484765769d02a169",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6741": {
+  "key": "6741",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21435,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21435,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Ruoka- ja tutkimusosasto",
+      "id": 21433,
+      "name": "-",
+      "organization": "Maa- ja metsätalousministeriö (MMM)",
+      "title": "-",
+      "unit": "Markkinayksikkö"
+     },
+     "fiId": 21433,
+     "hash": "ae25d055fa74ae35327e6d78ce1ede86",
+     "id": 6741,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelning för livsmedel och forskning",
+      "id": 21434,
+      "name": "-",
+      "organization": "Jord- och skogsbruksministeriet (JSM)",
+      "title": "-",
+      "unit": "Marknadsenheten"
+     },
+     "svId": 21434,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "3cb8984639d3f6443234806e4217d679dfcf81662810ef23bd6cc938ad43a32e",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6835": {
+  "key": "6835",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21717,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21717,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Turvallisuus ja terveys -osasto",
+      "id": 21715,
+      "name": "-",
+      "organization": "Sosiaali- ja terveysministeriö (STM)",
+      "title": "-",
+      "unit": "Hyvinvoinnin ja terveyden suojelu -yksikkö"
+     },
+     "fiId": 21715,
+     "hash": "9698429e27587b14dbdbf046ba0e28d5",
+     "id": 6835,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för säkerhet och hälsa",
+      "id": 21716,
+      "name": "-",
+      "organization": "Social- och hälsovårdsministeriet (SHM)",
+      "title": "-",
+      "unit": "Enheten för skydd av välfärd och hälsa"
+     },
+     "svId": 21716,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "fb4b9ebe6bab29ae18138834b667b5e9653c025fabcc641ead310f71b081203b",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6956": {
+  "key": "6956",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22230,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22230,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Oikeuspalvelu",
+      "id": 22228,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Pakoteyksikkö"
+     },
+     "fiId": 22228,
+     "hash": "f29ef6acbeedeceae584af1249611983",
+     "id": 6956,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Rättstjänsten",
+      "id": 22229,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för sanktioner"
+     },
+     "svId": 22229,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b948183b4c4036c6ba3f30907dfbfa2053db1a56005e171d02211681731ff30b",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7061": {
+  "key": "7061",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22395,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22395,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kehittämis- ja hallintotoiminto",
+      "id": 22393,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 22393,
+     "hash": "40c0a5209bda9898c3d6c1fb7ade493f",
+     "id": 7061,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Utvecklings- och förvaltningsfunktionen",
+      "id": 22394,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 22394,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "97cc0d572938733aaa29d4510bf41ce3543c0c13221cb3097d324497454aec64",
     "observedVia": "live"
    }
   ]

@@ -3215,7 +3215,57 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "1a15b9dbb1bc8e402ab8a2e74d4dd6990ba393f2f56384957bd19742e313ed2e",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2026-12-31"
+   },
+   {
+    "changedFields": [
+     "en",
+     "enId",
+     "fi",
+     "fiId",
+     "sv",
+     "svId"
+    ],
+    "data": {
+     "createdAt": "2026-06-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20022,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20022,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Tieto- ja turvallisuusosasto",
+      "id": 20020,
+      "name": "-",
+      "organization": "Liikenne- ja viestintäministeriö (LVM)",
+      "title": "-",
+      "unit": "Digitaalinen luottamus -yksikkö"
+     },
+     "fiId": 20020,
+     "hash": "8d0fe38c792070bfe6e3c3c0d74ee93c",
+     "id": 5802,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för information och säkerhet",
+      "id": 20021,
+      "name": "-",
+      "organization": "Kommunikationsministeriet (KM)",
+      "title": "-",
+      "unit": "Enheten för digitalt förtroende"
+     },
+     "svId": 20021,
+     "termId": 6
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "bb57a0090541da0cc08f9a6feb12bdd4290313f2e70d68bf566ae34540c51ba6",
+    "observedVia": "live"
    }
   ]
  },
@@ -3400,6 +3450,604 @@
     "firstSeen": "2026-08-07",
     "hash": "86828a3a76734c83ce111572de49f65d584803567bbaab65997eaafec130ca2b",
     "observedVia": "local-snapshot:2026-08-07"
+   }
+  ]
+ },
+ "6544": {
+  "key": "6544",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20546,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20546,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Ruotsalainen eduskuntaryhmä",
+      "id": 20543,
+      "name": "-",
+      "organization": "Eduskunta",
+      "title": "Henkilöstö (pl. kansanedustajat ja kansanedustajan avustajat)",
+      "unit": "-"
+     },
+     "fiId": 20543,
+     "hash": "37bca64f2b126ade22d0969a458f5fbb",
+     "id": 6544,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Svenska riksdagsgruppen",
+      "id": 20544,
+      "name": "-",
+      "organization": "Riksdagen",
+      "title": "Personal (exkl. riksdagsledamöter och ledamotsassistenter)",
+      "unit": "-"
+     },
+     "svId": 20544,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "0d5a31fc7a6e7660620470de735a9921b194f00e160b6e668607e36d409b740e",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6557": {
+  "key": "6557",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 20733,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 20733,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Sosialidemokraattinen eduskuntaryhmä",
+      "id": 20731,
+      "name": "Anette Karlsson",
+      "organization": "Eduskunta",
+      "title": "Kansanedustaja",
+      "unit": "-"
+     },
+     "fiId": 20731,
+     "hash": "7e6d1f2261f169d6094d24fef34497dc",
+     "id": 6557,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Socialdemokratiska riksdagsgruppen",
+      "id": 20732,
+      "name": "Anette Karlsson",
+      "organization": "Riksdagen",
+      "title": "Riksdagsledamot",
+      "unit": "-"
+     },
+     "svId": 20732,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "abbd2e9d3d318fa7b8e51c5c442479e694e8fd1aa7f31eb95b98e8b2d159565d",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6615": {
+  "key": "6615",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21057,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21057,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Kriminaalipolitiikka- ja rikosoikeusosasto",
+      "id": 21055,
+      "name": "-",
+      "organization": "Oikeusministeriö (OM)",
+      "title": "-",
+      "unit": "Rikoksentorjunta ja seuraamukset -yksikkö"
+     },
+     "fiId": 21055,
+     "hash": "bd125087f4fab80c2e4b2e3002ee3ce0",
+     "id": 6615,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för kriminalpolitik och straffrätt",
+      "id": 21056,
+      "name": "-",
+      "organization": "Justitieministeriet (JM)",
+      "title": "-",
+      "unit": "Enheten för brottsbekämpning och påföljder"
+     },
+     "svId": 21056,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "0ac21d34d4bb4cd73e7f36664820fcc937f689badb8d350aa6e8da67c2ba71f0",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6647": {
+  "key": "6647",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21153,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21153,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21151,
+      "name": "Tomi Voutilainen",
+      "organization": "Opetus- ja kulttuuriministeriö (OKM)",
+      "title": "Selvityshenkilö",
+      "unit": "-"
+     },
+     "fiId": 21151,
+     "hash": "a1a626f192f96d47a4dc715370564167",
+     "id": 6647,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21152,
+      "name": "Tomi Voutilainen",
+      "organization": "Undervisnings- och kulturministeriet (UKM)",
+      "title": "Utredningsperson",
+      "unit": "-"
+     },
+     "svId": 21152,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "0bfb4a7725a417864938d5a8be91fb1331c5c490ef00c0222db68e69a509cc38",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6730": {
+  "key": "6730",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21402,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21402,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Luonnonvaraosasto",
+      "id": 21400,
+      "name": "-",
+      "organization": "Maa- ja metsätalousministeriö (MMM)",
+      "title": "-",
+      "unit": "Vesitalousyksikkö"
+     },
+     "fiId": 21400,
+     "hash": "fe7e81178d05e8e1b72de9e79905ea8b",
+     "id": 6730,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Naturresursavdelningen",
+      "id": 21401,
+      "name": "-",
+      "organization": "Jord- och skogsbruksministeriet (JSM)",
+      "title": "-",
+      "unit": "Enheten för vattenhushållning"
+     },
+     "svId": 21401,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "b599c69ab140a8d983292845423a100450616835a8ac54d45511e5d52737ac3d",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6732": {
+  "key": "6732",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21408,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21408,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Maa- ja kalatalouselinkeino-osasto",
+      "id": 21406,
+      "name": "Minna-Mari Kaila",
+      "organization": "Maa- ja metsätalousministeriö (MMM)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 21406,
+     "hash": "a36ce2c826b63b8a44ce4678b4383f04",
+     "id": 6732,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelning för jordbruks- och fiskerinäring",
+      "id": 21407,
+      "name": "Minna-Mari Kaila",
+      "organization": "Jord- och skogsbruksministeriet (JSM)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 21407,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "806f831e2473d1e6dab23989e407661f1ec772ad5ee9a91f4314b21ff8dfce6f",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6734": {
+  "key": "6734",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21414,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21414,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Maa- ja kalatalouselinkeino-osasto",
+      "id": 21412,
+      "name": "-",
+      "organization": "Maa- ja metsätalousministeriö (MMM)",
+      "title": "-",
+      "unit": "Koordinaatioyksikkö"
+     },
+     "fiId": 21412,
+     "hash": "df3134df467e152a48791645ad9f45ac",
+     "id": 6734,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelning för jordbruks- och fiskerinäring",
+      "id": 21413,
+      "name": "-",
+      "organization": "Jord- och skogsbruksministeriet (JSM)",
+      "title": "-",
+      "unit": "Samordningsenheten"
+     },
+     "svId": 21413,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "73a92e705878a5bfbcc09a519d367a87530b3ec0f34a4229555219e5e40deba1",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6743": {
+  "key": "6743",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21441,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21441,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21439,
+      "name": "-",
+      "organization": "Oikeusministeriö (OM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "fiId": 21439,
+     "hash": "78621ae1c9e8d5279bdbac34cbeb44d6",
+     "id": 6743,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21440,
+      "name": "-",
+      "organization": "Justitieministeriet (JM)",
+      "title": "-",
+      "unit": "-"
+     },
+     "svId": 21440,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "817a29ac37fb2625bf4e260f6c681e408e3371acc11d5d0375aa4e6bfdc9c609",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6768": {
+  "key": "6768",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21516,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21516,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21514,
+      "name": "Heikki Tamminen",
+      "organization": "Sisäministeriö (SM)",
+      "title": "Valtiosihteeri",
+      "unit": "-"
+     },
+     "fiId": 21514,
+     "hash": "17a25b57ef42a50a1495faa8555ae9b5",
+     "id": 6768,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "-",
+      "id": 21515,
+      "name": "Heikki Tamminen",
+      "organization": "Inrikesministeriet (IM)",
+      "title": "Statssekreterare",
+      "unit": "-"
+     },
+     "svId": 21515,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "d62ef05e462d7087efbd06986f516f7215365cce4c0c37f978f569b629dffe1a",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "6903": {
+  "key": "6903",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 21771,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 21771,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Aasian ja Oseanian osasto",
+      "id": 21769,
+      "name": "-",
+      "organization": "Ulkoministeriö (UM)",
+      "title": "-",
+      "unit": "Itä-Aasian ja Oseanian yksikkö"
+     },
+     "fiId": 21769,
+     "hash": "8b50f6ca573381c4f10060a25db851aa",
+     "id": 6903,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för Asien och Oceanien",
+      "id": 21770,
+      "name": "-",
+      "organization": "Utrikesministeriet (UM)",
+      "title": "-",
+      "unit": "Enheten för östra Asien och Oceanien"
+     },
+     "svId": 21770,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "aa0c3c1e843f97d6c39147234362db9ccb08fcdeb800caa595b57caf8168a2cf",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7002": {
+  "key": "7002",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22068,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22068,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Strategiaosasto",
+      "id": 22066,
+      "name": "Harri Martikainen",
+      "organization": "Valtioneuvoston kanslia (VNK)",
+      "title": "Osastopäällikkö",
+      "unit": "-"
+     },
+     "fiId": 22066,
+     "hash": "3679c3ac4824e6c705260f7dc427ec9c",
+     "id": 7002,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Strategiavdelningen",
+      "id": 22067,
+      "name": "Harri Martikainen",
+      "organization": "Statsrådets kansli (SRK)",
+      "title": "Avdelningschef",
+      "unit": "-"
+     },
+     "svId": 22067,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "babe903fb886622acef7f562bf18df52fcce7a7ab5fc7c93102122b3cc2e3c52",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7086": {
+  "key": "7086",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22470,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22470,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Valtiovarain controller -toiminto",
+      "id": 22468,
+      "name": "-",
+      "organization": "Valtiovarainministeriö (VM)",
+      "title": "-",
+      "unit": "Tarkastusviranomaisyksikkö"
+     },
+     "fiId": 22468,
+     "hash": "852bab2ef42ce6e134f3daf924ea9d6b",
+     "id": 7086,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Finanscontrollerfunktionen",
+      "id": 22469,
+      "name": "-",
+      "organization": "Finansministeriet (FM)",
+      "title": "-",
+      "unit": "Revisionsmyndighetsenheten"
+     },
+     "svId": 22469,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "d5c2401c78e6bb91a87bdbc813f2585094abebf864aa4c133a0a2c4786229156",
+    "observedVia": "live"
+   }
+  ]
+ },
+ "7118": {
+  "key": "7118",
+  "versions": [
+   {
+    "data": {
+     "createdAt": "2026-12-30",
+     "en": {
+      "createdAt": "2026-12-30",
+      "department": "",
+      "id": 22566,
+      "name": "",
+      "organization": "",
+      "title": "",
+      "unit": ""
+     },
+     "enId": 22566,
+     "fi": {
+      "createdAt": "2026-12-30",
+      "department": "Konserniohjaus ja kansainväliset asiat -osasto",
+      "id": 22564,
+      "name": "-",
+      "organization": "Ympäristöministeriö (YM)",
+      "title": "-",
+      "unit": "Talous ja rahoitus"
+     },
+     "fiId": 22564,
+     "hash": "c937a374be06eb0280c314d013608113",
+     "id": 7118,
+     "sv": {
+      "createdAt": "2026-12-30",
+      "department": "Avdelningen för koncernstyrning och internationella ärenden",
+      "id": 22565,
+      "name": "-",
+      "organization": "Miljöministeriet (MM)",
+      "title": "-",
+      "unit": "Ekonomi och finansiering"
+     },
+     "svId": 22565,
+     "termId": 7
+    },
+    "firstSeen": "2026-12-31",
+    "hash": "e7e660abbd63266491ec26442e0739ec031cfa09ccd0f3ebeab469174c9fff39",
+    "observedVia": "live"
    }
   ]
  }
