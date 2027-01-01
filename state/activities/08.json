@@ -638,6 +638,49 @@
     },
     "firstSeen": "2026-12-30",
     "hash": "0627c0d99c5b5aea04c97a5022973bad53b03facf0e1e17d337c07b4cc3aab20",
+    "observedVia": "live",
+    "until": "2027-01-01"
+   },
+   {
+    "changedFields": [
+     "term"
+    ],
+    "data": {
+     "activityAmount": "none",
+     "activityNotificationDate": "2026-12-21",
+     "companyId": "3431646-8",
+     "companyName": "Bucket Agency Oy",
+     "companyType": "company_id",
+     "createdAt": "2026-12-21",
+     "diaryNumber": "BUC-26-8579-T",
+     "id": 8579,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Suhdetoiminta ja viestintä",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": "2026-12-21T08:25:21.317Z",
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 6,
+      "reportingEndDate": "2026-12-31T00:00:00.000Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2026-07-01T00:00:00.000Z",
+      "signUpEndDate": "2027-02-28T00:00:00.000Z",
+      "signUpStartDate": "2027-01-01T00:00:00.000Z",
+      "status": "open"
+     },
+     "termId": 6,
+     "topics": [],
+     "useForExit": true
+    },
+    "firstSeen": "2027-01-01",
+    "formatOnly": true,
+    "hash": "084f785b3e9cb595e0e71fcfbdcf5b5a5d2d1ead8360d1f7c598f9a5243f875f",
     "observedVia": "live"
    }
   ]

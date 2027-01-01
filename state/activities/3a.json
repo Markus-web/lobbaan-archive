@@ -15958,7 +15958,50 @@
     },
     "firstSeen": "2026-08-07",
     "hash": "ba34f88f50187a300f3534f7b0f481b23f1557451a798da777e55d35c35e26fd",
-    "observedVia": "local-snapshot:2026-08-07"
+    "observedVia": "local-snapshot:2026-08-07",
+    "until": "2027-01-01"
+   },
+   {
+    "changedFields": [
+     "term"
+    ],
+    "data": {
+     "activityAmount": "none",
+     "activityNotificationDate": "2026-07-02",
+     "companyId": "2918721-9",
+     "companyName": "Kivra Oy",
+     "companyType": "company_id",
+     "createdAt": "2026-07-02",
+     "diaryNumber": "KIV-26-6552-T",
+     "id": 6552,
+     "isEdited": false,
+     "isOnlyFinancials": false,
+     "isOverdue": false,
+     "mainIndustry": "Ohjelmistojen suunnittelu ja valmistus",
+     "otherCompanyId": null,
+     "previousYearFinancials": null,
+     "reportingEndDate": "2026-07-02T11:01:31.677Z",
+     "reportingStartDate": null,
+     "supplementaryCompanyNames": [],
+     "term": {
+      "collectFinancials": false,
+      "createdAt": "2024-06-20",
+      "id": 6,
+      "reportingEndDate": "2026-12-31T00:00:00.000Z",
+      "reportingPeriodOngoing": false,
+      "reportingStartDate": "2026-07-01T00:00:00.000Z",
+      "signUpEndDate": "2027-02-28T00:00:00.000Z",
+      "signUpStartDate": "2027-01-01T00:00:00.000Z",
+      "status": "open"
+     },
+     "termId": 6,
+     "topics": [],
+     "useForExit": true
+    },
+    "firstSeen": "2027-01-01",
+    "formatOnly": true,
+    "hash": "b05ddb00db88b01f4f2ba30dbb218c0e88ef8f57a4c3434c9a0525d7e3506089",
+    "observedVia": "live"
    }
   ]
  },

@@ -355,6 +355,41 @@
     },
     "firstSeen": "2026-10-29",
     "hash": "0e73143f50a0894af7a3df2dd8f1f2259630aa757a3fc9d9a9c55452b77dbbfd",
+    "observedVia": "live",
+    "until": "2027-01-01"
+   },
+   {
+    "changedFields": [
+     "votingInProgress"
+    ],
+    "data": {
+     "acceptanceIdentifier": null,
+     "endDate": "2027-07-01",
+     "financialSupport": false,
+     "financialSupportURL": null,
+     "id": "https://www.kansalaisaloite.fi/api/v1/initiatives/18186",
+     "name": {
+      "fi": "ILMOITTAJANSUOJALAKI",
+      "sv": null
+     },
+     "primaryLanguage": "fi",
+     "proposalType": "LAW",
+     "startDate": "2027-01-01",
+     "state": "ACCEPTED",
+     "stateDate": "2026-10-14T08:51:23+03:00",
+     "supportStatementsInWeb": false,
+     "supportStatementsOnPaper": false,
+     "supportStatementsRemoved": null,
+     "url": {
+      "fi": "https://www.kansalaisaloite.fi/fi/aloite/18186",
+      "sv": "https://www.kansalaisaloite.fi/sv/initiativ/18186"
+     },
+     "verificationPassed": false,
+     "verified": null,
+     "votingInProgress": true
+    },
+    "firstSeen": "2027-01-01",
+    "hash": "d877ba994cda734da8fbf8900b063cb75add0ad00d8350ae97880192f0ecf852",
     "observedVia": "live"
    }
   ]
