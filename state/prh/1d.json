@@ -3503,6 +3503,338 @@
     },
     "firstSeen": "2026-11-08",
     "hash": "cbd204042a79fa67cb05d689d0c13071b352bab2ef332e82ec6201bd6ce99df2",
+    "observedVia": "live",
+    "until": "2027-01-01"
+   },
+   {
+    "changedFields": [
+     "lastModified",
+     "names",
+     "registeredEntries"
+    ],
+    "data": {
+     "addresses": [
+      {
+       "apartmentIdSuffix": "",
+       "apartmentNumber": "",
+       "buildingNumber": "3",
+       "co": "",
+       "entrance": "",
+       "postCode": "35600",
+       "postOffices": [
+        {
+         "city": "HALLI",
+         "languageCode": "1",
+         "municipalityCode": "182"
+        },
+        {
+         "city": "HALLI",
+         "languageCode": "2",
+         "municipalityCode": "182"
+        }
+       ],
+       "registrationDate": "2021-02-01",
+       "source": "0",
+       "street": "Lentokonetehtaantie",
+       "type": 1
+      },
+      {
+       "apartmentIdSuffix": "",
+       "apartmentNumber": "",
+       "buildingNumber": "3",
+       "co": "",
+       "entrance": "",
+       "postCode": "35600",
+       "postOfficeBox": "",
+       "postOffices": [
+        {
+         "city": "HALLI",
+         "languageCode": "1",
+         "municipalityCode": "182"
+        },
+        {
+         "city": "HALLI",
+         "languageCode": "2",
+         "municipalityCode": "182"
+        }
+       ],
+       "registrationDate": "2021-02-01",
+       "source": "0",
+       "street": "Lentokonetehtaantie",
+       "type": 2
+      }
+     ],
+     "businessId": "0869036-8",
+     "companyForms": [
+      {
+       "descriptions": [
+        {
+         "description": "Aktiebolag",
+         "languageCode": "2"
+        },
+        {
+         "description": "Limited company",
+         "languageCode": "3"
+        },
+        {
+         "description": "Osakeyhtiö",
+         "languageCode": "1"
+        }
+       ],
+       "registrationDate": "1991-12-04",
+       "source": "1",
+       "type": "16",
+       "version": 1
+      }
+     ],
+     "companySituations": [],
+     "euId": {
+      "source": "1",
+      "value": "FIFPRO.0869036-8"
+     },
+     "lastModified": "2026-12-31T09:14:25",
+     "mainBusinessLine": {
+      "descriptions": [
+       {
+        "description": "Manufacture of instruments and appliances for measuring, testing and navigation",
+        "languageCode": "3"
+       },
+       {
+        "description": "Mittaus-, testaus- ja navigointivälineiden ja -laitteiden valmistus",
+        "languageCode": "1"
+       },
+       {
+        "description": "Tillverkning av instrument och apparater för mätning, provning och navigering",
+        "languageCode": "2"
+       }
+      ],
+      "registrationDate": "2026-01-01",
+      "source": "2",
+      "type": "26510",
+      "typeCodeSet": "TOIMI4"
+     },
+     "names": [
+      {
+       "name": "Jämsän Hekohalli",
+       "registrationDate": "2026-03-31",
+       "source": "1",
+       "type": "3",
+       "version": 1
+      },
+      {
+       "name": "Patria Aerostructures",
+       "registrationDate": "2026-12-31",
+       "source": "1",
+       "type": "3",
+       "version": 1
+      },
+      {
+       "name": "Patria Aviation Oy",
+       "registrationDate": "2002-10-01",
+       "source": "1",
+       "type": "1",
+       "version": 1
+      },
+      {
+       "name": "Patricomp",
+       "registrationDate": "2026-12-31",
+       "source": "1",
+       "type": "3",
+       "version": 1
+      },
+      {
+       "name": "Nordic Drones",
+       "registrationDate": "2026-03-31",
+       "source": "1",
+       "type": "3",
+       "version": 1
+      },
+      {
+       "endDate": "2002-09-30",
+       "name": "Patria Finavitec Oy",
+       "registrationDate": "1997-11-27",
+       "source": "1",
+       "type": "1",
+       "version": 2
+      },
+      {
+       "name": "Jämsän Komposiittihalli",
+       "registrationDate": "2026-12-31",
+       "source": "1",
+       "type": "3",
+       "version": 1
+      }
+     ],
+     "registeredEntries": [
+      {
+       "authority": "2",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "register": "1",
+       "registrationDate": "1991-12-04",
+       "type": "1"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "register": "5",
+       "registrationDate": "1995-03-01",
+       "type": "55"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Liiketoiminnasta arvonlisäverovelvollinen",
+         "languageCode": "1"
+        },
+        {
+         "description": "Momsskyldig för rörelseverksamhet",
+         "languageCode": "2"
+        },
+        {
+         "description": "VAT-liable for business activity",
+         "languageCode": "3"
+        }
+       ],
+       "register": "6",
+       "registrationDate": "1994-06-01",
+       "type": "80"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "För överlåtelse av nyttjanderätten till en fastighet",
+         "languageCode": "2"
+        },
+        {
+         "description": "Kiinteistön käyttöoikeuden luovuttamisesta",
+         "languageCode": "1"
+        },
+        {
+         "description": "VAT-obliged for the transfer of rights to use immovable property",
+         "languageCode": "3"
+        }
+       ],
+       "register": "6",
+       "registrationDate": "2001-02-13",
+       "type": "82"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "register": "7",
+       "registrationDate": "1992-01-01",
+       "type": "41"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "endDate": "2007-06-30",
+       "register": "8",
+       "registrationDate": "2001-07-01",
+       "type": "32"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "endDate": "1999-12-31",
+       "register": "8",
+       "registrationDate": "1992-01-01",
+       "type": "32"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "register": "4",
+       "registrationDate": "1991-12-05",
+       "type": "1"
+      }
+     ],
+     "registrationDate": "1991-12-04",
+     "status": "2",
+     "tradeRegisterStatus": "1"
+    },
+    "firstSeen": "2027-01-01",
+    "hash": "15f967f27729313432f6de751d9021659c00decc6935e1174d6bc7c3515d5c86",
     "observedVia": "live"
    }
   ]

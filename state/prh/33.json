@@ -4305,6 +4305,288 @@
     },
     "firstSeen": "2026-11-15",
     "hash": "24268acc2c91001071b43ae1d31d0f51790e605f44af0994fa975a7cf0e4716d",
+    "observedVia": "live",
+    "until": "2027-01-01"
+   },
+   {
+    "changedFields": [
+     "companyForms",
+     "endDate",
+     "euId",
+     "lastModified",
+     "names",
+     "registeredEntries",
+     "tradeRegisterStatus"
+    ],
+    "data": {
+     "addresses": [
+      {
+       "apartmentIdSuffix": "",
+       "apartmentNumber": "",
+       "buildingNumber": "3",
+       "co": "",
+       "entrance": "",
+       "postCode": "35600",
+       "postOfficeBox": "",
+       "postOffices": [
+        {
+         "city": "HALLI",
+         "languageCode": "1",
+         "municipalityCode": "182"
+        },
+        {
+         "city": "HALLI",
+         "languageCode": "2",
+         "municipalityCode": "182"
+        }
+       ],
+       "registrationDate": "2006-02-03",
+       "source": "0",
+       "street": "Lentokonetehtaantie",
+       "type": 1
+      },
+      {
+       "apartmentIdSuffix": "",
+       "apartmentNumber": "",
+       "buildingNumber": "3",
+       "co": "",
+       "entrance": "",
+       "postCode": "35600",
+       "postOfficeBox": "",
+       "postOffices": [
+        {
+         "city": "HALLI",
+         "languageCode": "1",
+         "municipalityCode": "182"
+        },
+        {
+         "city": "HALLI",
+         "languageCode": "2",
+         "municipalityCode": "182"
+        }
+       ],
+       "registrationDate": "2006-02-03",
+       "source": "0",
+       "street": "Lentokonetehtaantie",
+       "type": 2
+      }
+     ],
+     "businessId": "2017619-3",
+     "companyForms": [
+      {
+       "descriptions": [
+        {
+         "description": "Aktiebolag",
+         "languageCode": "2"
+        },
+        {
+         "description": "Limited company",
+         "languageCode": "3"
+        },
+        {
+         "description": "Osakeyhtiö",
+         "languageCode": "1"
+        }
+       ],
+       "endDate": "2026-12-31",
+       "registrationDate": "2006-02-10",
+       "source": "1",
+       "type": "16",
+       "version": 1
+      }
+     ],
+     "companySituations": [],
+     "endDate": "2026-12-31",
+     "lastModified": "2026-12-31T00:04:07",
+     "mainBusinessLine": {
+      "descriptions": [
+       {
+        "description": "Manufacture of metal structures and parts of structures",
+        "languageCode": "3"
+       },
+       {
+        "description": "Metallirakenteiden ja niiden osien valmistus",
+        "languageCode": "1"
+       },
+       {
+        "description": "Tillverkning av metallstommar och delar därav",
+        "languageCode": "2"
+       }
+      ],
+      "registrationDate": "2026-01-01",
+      "source": "2",
+      "type": "25110",
+      "typeCodeSet": "TOIMI4"
+     },
+     "names": [
+      {
+       "endDate": "2026-12-31",
+       "name": "Patricomp Oy",
+       "registrationDate": "2006-02-10",
+       "source": "1",
+       "type": "1",
+       "version": 1
+      },
+      {
+       "endDate": "2026-12-31",
+       "name": "Patricomp Ltd",
+       "registrationDate": "2006-02-10",
+       "source": "1",
+       "type": "2",
+       "version": 1
+      }
+     ],
+     "registeredEntries": [
+      {
+       "authority": "2",
+       "descriptions": [
+        {
+         "description": "Oregistrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisteröimätön",
+         "languageCode": "1"
+        },
+        {
+         "description": "Unregistered",
+         "languageCode": "3"
+        }
+       ],
+       "endDate": "2006-02-09",
+       "register": "1",
+       "registrationDate": "2006-02-03",
+       "type": "0"
+      },
+      {
+       "authority": "2",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "endDate": "2026-12-30",
+       "register": "1",
+       "registrationDate": "2006-02-10",
+       "type": "1"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "register": "4",
+       "registrationDate": "2006-02-16",
+       "type": "1"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "register": "5",
+       "registrationDate": "2006-03-01",
+       "type": "55"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Liiketoiminnasta arvonlisäverovelvollinen",
+         "languageCode": "1"
+        },
+        {
+         "description": "Momsskyldig för rörelseverksamhet",
+         "languageCode": "2"
+        },
+        {
+         "description": "VAT-liable for business activity",
+         "languageCode": "3"
+        }
+       ],
+       "register": "6",
+       "registrationDate": "2006-03-01",
+       "type": "80"
+      },
+      {
+       "authority": "1",
+       "descriptions": [
+        {
+         "description": "Registered",
+         "languageCode": "3"
+        },
+        {
+         "description": "Registrerad",
+         "languageCode": "2"
+        },
+        {
+         "description": "Rekisterissä",
+         "languageCode": "1"
+        }
+       ],
+       "endDate": "2024-12-31",
+       "register": "7",
+       "registrationDate": "2006-03-01",
+       "type": "41"
+      },
+      {
+       "authority": "2",
+       "descriptions": [
+        {
+         "description": "Ceased",
+         "languageCode": "3"
+        },
+        {
+         "description": "Lakannut",
+         "languageCode": "1"
+        },
+        {
+         "description": "Upphört",
+         "languageCode": "2"
+        }
+       ],
+       "register": "1",
+       "registrationDate": "2026-12-31",
+       "type": "4"
+      }
+     ],
+     "registrationDate": "2006-02-10",
+     "status": "2",
+     "tradeRegisterStatus": "4"
+    },
+    "firstSeen": "2027-01-01",
+    "hash": "04b3cba2ef3d1d215d7fc8664f73f032fb1de216d868256b34d7f271bb3d397a",
     "observedVia": "live"
    }
   ]
